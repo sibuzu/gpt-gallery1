@@ -1,6 +1,56 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress",
+    "src": "images/Dress/水晶幻彩-05.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-05",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-11-30T08:19:51.945767+00:00",
+    "addedOrder": 5
+  },
+  {
+    "category": "Dress",
+    "src": "images/Dress/水晶幻彩-04.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-04",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-11-30T08:19:50.997744+00:00",
+    "addedOrder": 4
+  },
+  {
+    "category": "Dress",
+    "src": "images/Dress/水晶幻彩-03.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-03",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-11-30T08:19:50.997739+00:00",
+    "addedOrder": 3
+  },
+  {
+    "category": "Dress",
+    "src": "images/Dress/水晶幻彩-02.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-02",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-11-30T08:19:50.997731+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress",
+    "src": "images/Dress/水晶幻彩-01.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-01",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-11-30T08:19:46.232172+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress",
     "src": "images/Dress/泡泡服-02.png",
     "hasDescription": true,
     "title": "泡泡服-02",
