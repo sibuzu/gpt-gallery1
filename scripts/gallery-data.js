@@ -1,6 +1,16 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress",
+    "src": "images/Dress/水晶幻彩-17.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-17",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-11-30T09:52:20.384917+00:00",
+    "addedOrder": 17
+  },
+  {
+    "category": "Dress",
     "src": "images/Dress/水晶幻彩-16.png",
     "hasDescription": true,
     "title": "水晶幻彩-16",

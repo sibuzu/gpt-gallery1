@@ -2125,6 +2125,12 @@
       "source": "import:chatgpt-share-6b0d456b.json",
       "sha256": "c8cb3dfc7fc6f9832645265f32d8519fed4f785abeef2ea902038cf95c6c3d51"
     },
+    "images/Dress/水晶幻彩-17.png": {
+      "addedAt": "2026-11-30T09:52:20.384917+00:00",
+      "addedOrder": 17,
+      "source": "import:chatgpt-share-6b0d4716.json",
+      "sha256": "ebc1ccf73ce57a18fb96d7276328c53f96ffeaf53fa1d5e2704f664ceaf0c380"
+    },
     "images/Dress/水母a-01.png": {
       "addedAt": "2026-11-02T06:33:38.000000+00:00",
       "addedOrder": 0,
