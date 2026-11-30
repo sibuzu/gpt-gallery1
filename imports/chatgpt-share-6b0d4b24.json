@@ -1,0 +1,64 @@
+{
+  "source": "https://chatgpt.com/share/6b0d4b24-866c-83ee-823b-324e560661d5",
+  "shareId": "6b0d4b24-866c-83ee-823b-324e560661d5",
+  "title": "日系海邊人像提示詞",
+  "category": "Dress",
+  "basename": "一字領裙_寬鬆",
+  "sourceJsonSHA256": "37cb4b186c21d4ab1935f38b5e72fd50537bde6e5de64ac7ebbaccd5d424a87c",
+  "sourceFetchedAt": "2026-11-30T10:09:30.016277+00:00",
+  "taskId": "t_2fd522a324644be299d6",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 1,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": {
+    "index": 1,
+    "sha256": "861c40b2e679dd4040eb54015dc81978765c787b931ff3d68520b9aa90483958",
+    "duplicateOf": "images/Dress/一字領裙_寬鬆-93.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000070c81f8b17fb3d582bc2093",
+      "messageId": "ebc8a98c-a5f1-44f8-aed5-86bb801b93ef",
+      "promptMessageId": "9d836a5e-5078-4632-ba74-1e4f2fd6e52f",
+      "prompt": "一位氣質甜美活潑、胸部圓潤的成年日本年輕女性，人物笑容甜美，神情輕鬆自然，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。\n\n寬鬆白色一字領迷你連身裙，腹腰部露空，簡約不失時尚，每一道曲線，都是極致的精簡時尚奇蹟。\n\n海邊音樂亭的晨風\n\n姿勢：開心歡呼：雙手高舉，雙膝略彎，胸口打開，露出燦爛笑容。。\n拍攝角度：對角線動態構圖：鏡頭選擇能讓人物身體沿畫面左下至右上、或右下至左上延伸的角度，強調動作方向與張力。\n\n電影級構圖，細膩華麗，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b0d4b24-866c-83ee-823b-324e560661d5/file/file_00000000070c81f8b17fb3d582bc2093",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2592423,
+      "sha256": "861c40b2e679dd4040eb54015dc81978765c787b931ff3d68520b9aa90483958",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-11-30T10:09:35.117670+00:00",
+      "status": "duplicate_skipped",
+      "duplicateOf": "images/Dress/一字領裙_寬鬆-93.png"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ad5c82309a3f233fd2476202",
+      "messageId": "0d18ad37-2129-4339-9f3a-eaaeff70d58d",
+      "promptMessageId": "6bf20e74-c1dc-41d3-9313-cf6a30f59827",
+      "prompt": "一位氣質甜美活潑、胸部圓潤的成年日本年輕女性，人物笑容甜美，神情輕鬆自然，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。\n\n寬鬆白色一字領迷你連身裙，腹腰部露空，簡約不失時尚，每一道曲線，都是極致的精簡時尚奇蹟。\n\n背靠白墙，坐在深棕色的木地板上。\n\n電影級構圖，細膩華麗，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b0d4b24-866c-83ee-823b-324e560661d5/file/file_00000000ad5c82309a3f233fd2476202",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2148666,
+      "sha256": "61215c204a7f7c9fb4739018fa3e5d8221ef5afeb14f43609468b807986d1b36",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-11-30T10:09:34.028830+00:00",
+      "status": "imported",
+      "image": "images/Dress/一字領裙_寬鬆-94.png",
+      "promptFile": "images/Dress/一字領裙_寬鬆-94.md",
+      "addedAt": "2026-11-30T10:09:35.118074+00:00",
+      "addedOrder": 94
+    }
+  ]
+}
