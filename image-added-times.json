@@ -2059,6 +2059,30 @@
       "source": "import:chatgpt-share-6b0d2aab.json",
       "sha256": "82cb57d5eed0238a8a02569dd7de06a29882c20a8a300b0709d51afd89427bc8"
     },
+    "images/Dress/水晶幻彩-06.png": {
+      "addedAt": "2026-11-30T08:38:10.258086+00:00",
+      "addedOrder": 6,
+      "source": "import:chatgpt-share-6b0d359f.json",
+      "sha256": "e19c4688cf12e7437622e87793c73c8a34672075582ce49fa691607da4ca0416"
+    },
+    "images/Dress/水晶幻彩-07.png": {
+      "addedAt": "2026-11-30T08:38:10.258095+00:00",
+      "addedOrder": 7,
+      "source": "import:chatgpt-share-6b0d359f.json",
+      "sha256": "d4c7f2ca217e6a6636fb84ac798ecfd5f3ba6eca2fa0a14fc5f7126248a1b056"
+    },
+    "images/Dress/水晶幻彩-08.png": {
+      "addedAt": "2026-11-30T08:38:10.258100+00:00",
+      "addedOrder": 8,
+      "source": "import:chatgpt-share-6b0d359f.json",
+      "sha256": "ee1a6e298fe20c6a52142071456c38223b233e4ca90998ef69e1d441a7a0660c"
+    },
+    "images/Dress/水晶幻彩-09.png": {
+      "addedAt": "2026-11-30T08:38:10.258104+00:00",
+      "addedOrder": 9,
+      "source": "import:chatgpt-share-6b0d359f.json",
+      "sha256": "9231e17fca701c073aa7b9e0ac8c5773598538615ed8ef84f061c74dcedfa3b5"
+    },
     "images/Dress/水母a-01.png": {
       "addedAt": "2026-11-02T06:33:38.000000+00:00",
       "addedOrder": 0,
