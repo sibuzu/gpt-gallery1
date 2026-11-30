@@ -2083,6 +2083,18 @@
       "source": "import:chatgpt-share-6b0d359f.json",
       "sha256": "9231e17fca701c073aa7b9e0ac8c5773598538615ed8ef84f061c74dcedfa3b5"
     },
+    "images/Dress/水晶幻彩-10.png": {
+      "addedAt": "2026-11-30T08:51:00.430733+00:00",
+      "addedOrder": 10,
+      "source": "import:chatgpt-share-6b0d38ba.json",
+      "sha256": "8f97b2742e43f00eb33ba34d383b4e7232b754659beb306a717a28b79f9ce144"
+    },
+    "images/Dress/水晶幻彩-11.png": {
+      "addedAt": "2026-11-30T08:51:00.430750+00:00",
+      "addedOrder": 11,
+      "source": "import:chatgpt-share-6b0d38ba.json",
+      "sha256": "e36e35a3a05acf1e6f6af908212ba62f7dd9b54c42ce712255b4d6eef9258c8a"
+    },
     "images/Dress/水母a-01.png": {
       "addedAt": "2026-11-02T06:33:38.000000+00:00",
       "addedOrder": 0,

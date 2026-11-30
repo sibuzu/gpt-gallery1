@@ -1,6 +1,26 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress",
+    "src": "images/Dress/水晶幻彩-11.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-11",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-11-30T08:51:00.430750+00:00",
+    "addedOrder": 11
+  },
+  {
+    "category": "Dress",
+    "src": "images/Dress/水晶幻彩-10.png",
+    "hasDescription": true,
+    "title": "水晶幻彩-10",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-11-30T08:51:00.430733+00:00",
+    "addedOrder": 10
+  },
+  {
+    "category": "Dress",
     "src": "images/Dress/水晶幻彩-09.png",
     "hasDescription": true,
     "title": "水晶幻彩-09",
