@@ -1,0 +1,68 @@
+{
+  "source": "https://chatgpt.com/share/6b13ff07-a3c8-83e8-9d15-cd8278875f32",
+  "shareId": "6b13ff07-a3c8-83e8-9d15-cd8278875f32",
+  "title": "半寫實日系人像人體藝術",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "0289685f087fac49abe434e90f79a71c0193b8978ccd4c8c153345138107bc04",
+  "sourceFetchedAt": "2026-12-05T12:10:55.569633+00:00",
+  "taskId": "t_62ddbe678b9f47b29e20",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000079a882068ab9fe6125fb64a9",
+      "messageId": "b1b183d6-c14f-43bd-b598-bf2855034c68",
+      "promptMessageId": "bbb21379-53ce-4a94-bafa-11a7ef0d4072",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b13ff07-a3c8-83e8-9d15-cd8278875f32/file/file_0000000079a882068ab9fe6125fb64a9",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000e44482069a7fa8c3521e9434"
+      ],
+      "bytes": 2038049,
+      "sha256": "0165012bcf77433c0519075f8c473d779cc1f7e37489803e9fb0dbbbe2588d3c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-05T12:11:42.782479+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-02.png",
+      "addedAt": "2026-12-05T12:11:42.782514+00:00",
+      "addedOrder": 2,
+      "promptFile": "images/Theme/寫實人像-02.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000d3308206bf67f22bed9402ec",
+      "messageId": "e5a8166f-e2c8-4077-8ce4-88866a14f188",
+      "promptMessageId": "bbb2178d-7831-4814-bd03-f06fb83e62c5",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b13ff07-a3c8-83e8-9d15-cd8278875f32/file/file_00000000d3308206bf67f22bed9402ec",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_000000005fbc820691d273119430da02"
+      ],
+      "bytes": 2281320,
+      "sha256": "c8ca05b40f85bb1982053330cf50495a27fee3e7ea5f42e53f0bf86aff34c346",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-05T12:11:42.144838+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-03.png",
+      "addedAt": "2026-12-05T12:11:42.782522+00:00",
+      "addedOrder": 3
+    }
+  ]
+}

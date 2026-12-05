@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b13fe19-6a80-83ec-aa6e-cbbf43cfd472",
+  "shareId": "6b13fe19-6a80-83ec-aa6e-cbbf43cfd472",
+  "title": "夢幻月神仙境人體藝術 prompt",
+  "category": "奇幻",
+  "basename": "夢幻月",
+  "sourceJsonSHA256": "35ce86301158f1d2d03325f9426563ac0947880695bff64a36312cb28e04d33a",
+  "sourceFetchedAt": "2026-12-05T12:06:49.491413+00:00",
+  "taskId": "t_1e82993cfb054915b24d",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000022f881fa9f32aaf75b649832",
+      "messageId": "d061221d-6ed3-4a03-ab42-6900f562f00f",
+      "promptMessageId": "bbb21338-e17c-43c9-837c-fb67233c056c",
+      "prompt": "\n\n9:16直式構圖，極致唯美夢幻的月神仙境，電影級超寫實奇幻人像藝術攝影。\n\n一位24歲成年東亞女性，容貌精緻清秀，柔和鵝蛋臉、自然杏仁眼、粉嫩雙唇、白皙細膩肌膚，深棕黑色雙包包頭，輕薄空氣瀏海與自然垂落的細碎髮絲，佩戴淡紫色水晶花卉髮飾及珍珠流蘇，散發空靈、清純、優雅而微性感的仙女氣質。\n\n【服裝設計】\n\n香檳金與淡紫色琉璃水晶高訂超短禮服，立體花瓣珠寶胸衣、精緻金色浮雕花卉、淡紫色寶石鑲嵌、腰部藝術鏤空、輕盈透明歐根紗垂袖，高衩不對稱超短裙。裙擺由小片虹彩半透明水晶花瓣薄紗立體層疊構成，裙擺前後均僅及大腿上端，不向下延伸，呈現珍珠母貝光澤、細膩折射與夢幻虹彩。赤足搭配水晶花卉腳鍊。\n\n【人物姿勢】\n\n少女優雅地側坐於巨型發光水晶新月之上，一腿屈膝抬起，另一腿自然向下延伸，一手輕撐月牙表面，另一手自然垂放於膝旁。肩頸微微側轉，頭部輕仰，柔和而迷離的目光望向鏡頭，呈現自然放鬆的夢幻姿態。\n\n【奇幻場景】\n\n深藍紫色星空、巨大銀白滿月、漂浮於雲海中的天空城堡、懸浮岩石島嶼、從浮空島垂落的銀藍色瀑布。畫面上方垂掛盛開的淡紫色紫藤花，以及大小不一的透明水晶球吊飾。巨型發光新月環繞人物，形成自然弧形框景，周圍漂浮少量星光與發光花瓣。\n\n【攝影構圖】\n\n低機位微仰拍，35mm電影人像鏡頭，完整全身構圖，利用巨型新月建立弧形視覺引導，前景水晶與花卉、中景少女與精緻水晶超短裙、後景浮空城堡與巨大滿月，建立鮮明的三層空間深度。\n\n【光影與色彩】\n\n珍珠白、薰衣草紫、冰晶藍、香檳金為主要色彩，柔和月光逆光、細膩輪廓光、夢幻體積光、微量星光粒子、水晶折射與虹彩高光，柔和低反差，通透而不過曝。\n\n【影像品質】\n\nPhotorealistic、Cinematic RAW、HDR、超高細節、真實自然五官、細膩皮膚紋理、清晰髮絲、可信人體比例、真實薄紗物理垂墜、水晶光學折射、電影級奇幻藝術攝影、極致夢幻、浪漫唯美、沉浸式童話仙境。\n\n【負面指令】\n\n禁止動漫臉、塑膠皮膚、過度磨皮、廉價CGI感、僵硬姿勢、肢體變形、多餘手指、錯誤關節、雜亂金屬鏈條、蜘蛛網格、過度粒子特效、死白過曝、文字、Logo及浮水印。\n\n禁止長裙、長裙擺、拖尾、前短後長裙、腰臀垂掛薄紗（No long skirt, no train, no cascading skirt panels, no high-low hemline）。\n\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b13fe19-6a80-83ec-aa6e-cbbf43cfd472/file/file_0000000022f881fa9f32aaf75b649832",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2659444,
+      "sha256": "26701ca6d3e31ab1ffea933ede12c079e5a2a70e82c08337ed5d8279f9be75fe",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-05T12:07:29.882444+00:00",
+      "status": "imported",
+      "image": "images/奇幻/夢幻月-02.png",
+      "promptFile": "images/奇幻/夢幻月-02.md",
+      "addedAt": "2026-12-05T12:07:29.882483+00:00",
+      "addedOrder": 2
+    }
+  ]
+}

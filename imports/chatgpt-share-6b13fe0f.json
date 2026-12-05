@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b13fe0f-b32c-83ec-96a3-ac6b828eb3ab",
+  "shareId": "6b13fe0f-b32c-83ec-96a3-ac6b828eb3ab",
+  "title": "夢幻月神人像生成",
+  "category": "奇幻",
+  "basename": "夢幻月",
+  "sourceJsonSHA256": "4871bf84aa410432f9910d0caa6b3835a4ed242ca0cfb6cd6cc5d72d6cbbbaf8",
+  "sourceFetchedAt": "2026-12-05T12:06:49.815416+00:00",
+  "taskId": "t_1e82993cfb054915b24d",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008620820695e88130847a4d9c",
+      "messageId": "419d3a65-76f5-4070-81ea-67712568849f",
+      "promptMessageId": "bbb21a6e-6fe8-47f5-a46c-3871f8ac29b1",
+      "prompt": "9:16直式構圖，極致唯美夢幻的月神仙境，電影級超寫實奇幻人像藝術攝影。\n\n一位24歲成年東亞女性，容貌精緻清秀，柔和鵝蛋臉、自然杏仁眼、粉嫩雙唇、白皙細膩肌膚，深棕黑色雙包包頭，輕薄空氣瀏海與自然垂落的細碎髮絲，佩戴淡紫色水晶花卉髮飾及珍珠流蘇，散發空靈、清純、優雅而微性感的仙女氣質。\n\n【服裝設計】\n香檳金與淡紫色琉璃水晶高訂超短禮服，立體花瓣珠寶胸衣、精緻金色浮雕花卉、淡紫色寶石鑲嵌、腰部藝術鏤空、輕盈透明歐根紗垂袖，高衩不對稱超短裙。裙擺由大片虹彩半透明水晶薄紗構成，如凝固的月光般自然流淌，呈現珍珠母貝光澤、細膩折射與夢幻虹彩。赤足搭配水晶花卉腳鍊。\n\n【人物姿勢】\n少女優雅地側坐於巨型發光水晶新月之上，一腿屈膝抬起，另一腿自然向下延伸，一手輕撐月牙表面，另一手自然垂放於膝旁。肩頸微微側轉，頭部輕仰，柔和而迷離的目光望向鏡頭，呈現自然放鬆的夢幻姿態。\n\n【奇幻場景】\n深藍紫色星空、巨大銀白滿月、漂浮於雲海中的天空城堡、懸浮岩石島嶼、從浮空島垂落的銀藍色瀑布。畫面上方垂掛盛開的淡紫色紫藤花，以及大小不一的透明水晶球吊飾。巨型發光新月環繞人物，形成自然弧形框景，周圍漂浮少量星光與發光花瓣。\n\n【攝影構圖】\n低機位微仰拍，35mm電影人像鏡頭，完整全身構圖，利用巨型新月建立弧形視覺引導，前景水晶與花卉、中景少女與流動裙擺、後景浮空城堡與巨大滿月，建立鮮明的三層空間深度。\n\n【光影與色彩】\n珍珠白、薰衣草紫、冰晶藍、香檳金為主要色彩，柔和月光逆光、細膩輪廓光、夢幻體積光、微量星光粒子、水晶折射與虹彩高光，柔和低反差，通透而不過曝。\n\n【影像品質】\nPhotorealistic、Cinematic RAW、HDR、超高細節、真實自然五官、細膩皮膚紋理、清晰髮絲、可信人體比例、真實薄紗物理垂墜、水晶光學折射、電影級奇幻藝術攝影、極致夢幻、浪漫唯美、沉浸式童話仙境。\n\n【負面指令】\n禁止動漫臉、塑膠皮膚、過度磨皮、廉價CGI感、僵硬姿勢、肢體變形、多餘手指、錯誤關節、雜亂金屬鏈條、蜘蛛網格、過度粒子特效、死白過曝、文字、Logo及浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b13fe0f-b32c-83ec-96a3-ac6b828eb3ab/file/file_000000008620820695e88130847a4d9c",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2983278,
+      "sha256": "7357ecbe9cf53b15f021c4da677288e7dd35885e587559c4fd59b5fbb65f6cf6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-05T12:07:27.602189+00:00",
+      "status": "imported",
+      "image": "images/奇幻/夢幻月-01.png",
+      "promptFile": "images/奇幻/夢幻月-01.md",
+      "addedAt": "2026-12-05T12:07:27.602249+00:00",
+      "addedOrder": 1
+    }
+  ]
+}

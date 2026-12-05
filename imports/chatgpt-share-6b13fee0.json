@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b13fee0-2d70-83ee-a790-43abe1eda77a",
+  "shareId": "6b13fee0-2d70-83ee-a790-43abe1eda77a",
+  "title": "生成半寫實人像",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "d55644d8365ddb59e48adf08e2e8aab050419cbac78b66721dc9ce0f8f67f203",
+  "sourceFetchedAt": "2026-12-05T12:10:55.353942+00:00",
+  "taskId": "t_62ddbe678b9f47b29e20",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cdc4820695b2e575801d6050",
+      "messageId": "1c2070a0-2884-4d07-a23a-c5e90f5b4c52",
+      "promptMessageId": "bbb21df8-09b1-4b8b-aab6-d06713226a82",
+      "prompt": "寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b13fee0-2d70-83ee-a790-43abe1eda77a/file/file_00000000cdc4820695b2e575801d6050",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000667082069ca2f27465a166de"
+      ],
+      "bytes": 2261862,
+      "sha256": "d7e903478fc358226be1233f2047ac1adc9ceba969ce2aeaf0208c3d298f8b2f",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-05T12:11:41.479751+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-01.png",
+      "addedAt": "2026-12-05T12:11:41.479778+00:00",
+      "addedOrder": 1,
+      "promptFile": "images/Theme/寫實人像-01.md"
+    }
+  ]
+}
