@@ -1,6 +1,56 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Theme",
+    "src": "images/Theme/寫實人像-41.png",
+    "hasDescription": true,
+    "title": "寫實人像-41",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-05T14:39:46.720485+00:00",
+    "addedOrder": 41
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-40.png",
+    "hasDescription": true,
+    "title": "寫實人像-40",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-05T14:39:46.720481+00:00",
+    "addedOrder": 40
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-39.png",
+    "hasDescription": true,
+    "title": "寫實人像-39",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-05T14:39:46.720478+00:00",
+    "addedOrder": 39
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-38.png",
+    "hasDescription": true,
+    "title": "寫實人像-38",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-05T14:39:46.720473+00:00",
+    "addedOrder": 38
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-37.png",
+    "hasDescription": true,
+    "title": "寫實人像-37",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-05T14:39:46.720460+00:00",
+    "addedOrder": 37
+  },
+  {
+    "category": "Theme",
     "src": "images/Theme/寫實人像-36.png",
     "hasDescription": true,
     "title": "寫實人像-36",
