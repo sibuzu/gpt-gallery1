@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b1417ad-0dbc-83e8-bf82-a0a957568ced",
+  "shareId": "6b1417ad-0dbc-83e8-bf82-a0a957568ced",
+  "title": "生成日系人像 prompt",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "e51a1655f0eb8cfef17babb6e70dc894870c506497a1ef4a9638c4a896c376b0",
+  "sourceFetchedAt": "2026-12-05T13:56:50.445209+00:00",
+  "taskId": "t_1b51936c13b24a48b485",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000004a3481fab9b4b1626f96819a",
+      "messageId": "e7c1e7b6-e83d-4f79-8189-56f560fd5683",
+      "promptMessageId": "bbb219c0-1404-44c3-9d55-30f3fe77c638",
+      "prompt": "20歲日本年輕女性，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。\n地點： 沐浴的場景。\n主色： 櫻花粉｜輔色： 奶油白｜點綴： 玫瑰金\n迷你裙： 超迷你、中腰、鋸齒裙襬、側開衩、復古丹寧、可拆卸裝飾結構、隱形拉鍊、蓬鬆\n上衣: 泡泡袖上衣。\n表情：羞澀偷笑\n視角：動態構圖\n畫面比例： 9:16\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b1417ad-0dbc-83e8-bf82-a0a957568ced/file/file_000000004a3481fab9b4b1626f96819a",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2643586,
+      "sha256": "a3f3664d6bf97941eec8bc4cb2765469ca1a176dbfbed6eab1a22f0699a9a1a0",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-05T13:57:18.869102+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-26.png",
+      "addedAt": "2026-12-05T13:57:18.869133+00:00",
+      "addedOrder": 26,
+      "promptFile": "images/Theme/寫實人像-26.md"
+    }
+  ]
+}
