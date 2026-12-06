@@ -7381,6 +7381,12 @@
       "source": "import:chatgpt-share-6b143044.json",
       "sha256": "01e73b97787b334628b09cdf0924904b91feb3b1950ab3f6a0e39ef5aa59c180"
     },
+    "images/Theme/寫實人像-52.png": {
+      "addedAt": "2026-12-06T03:26:24.157034+00:00",
+      "addedOrder": 52,
+      "source": "import:chatgpt-share-6b14d394.json",
+      "sha256": "8949761e20ac436eb057a4639ecf9239fca084890f5d00b5e34975af0d60b1a6"
+    },
     "images/Theme/愛琴海a-01.png": {
       "addedAt": "2026-11-02T06:37:34.000000+00:00",
       "addedOrder": 0,

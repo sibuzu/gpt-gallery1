@@ -1,0 +1,59 @@
+{
+  "source": "https://chatgpt.com/share/6b14d394-6ec0-83ee-926c-42ac1fec1807",
+  "shareId": "6b14d394-6ec0-83ee-926c-42ac1fec1807",
+  "title": "內容翻譯摘要",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "6c4959dd0bdc5d9aa59a31fbbc401236b85baaca616cb0041d369d8f2a577ba3",
+  "sourceFetchedAt": "2026-12-06T03:25:54.492611+00:00",
+  "taskId": "t_7237f1ef5f7f4af9b963",
+  "selection": "last generated image only; restriction applies to this link only",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 images remaining after requested removals",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000030208206b5bf2ebe8bfdf543",
+      "messageId": "36b5ba7c-ea3b-4191-bc8a-fa479f1e15ef",
+      "promptMessageId": "bbb217e0-8f12-47ff-9abd-3a8ca5e70aee",
+      "source": "https://chatgpt.com/backend-anon/share/6b14d394-6ec0-83ee-926c-42ac1fec1807/file/file_0000000030208206b5bf2ebe8bfdf543",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_000000000988820699cd82eae6765a01"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000001698820691e463a02bc66332",
+      "messageId": "9d67b8ad-290d-490c-8c74-90d09559beba",
+      "promptMessageId": "bbb21b2d-bc08-4a0f-9f72-46ddcd63c4c0",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14d394-6ec0-83ee-926c-42ac1fec1807/file/file_000000001698820691e463a02bc66332",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_0000000003c4820697bd610091df7ee1"
+      ],
+      "bytes": 2357071,
+      "sha256": "8949761e20ac436eb057a4639ecf9239fca084890f5d00b5e34975af0d60b1a6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:26:24.121324+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-52.png",
+      "addedAt": "2026-12-06T03:26:24.157034+00:00",
+      "addedOrder": 52,
+      "promptFile": "images/Theme/寫實人像-52.md"
+    }
+  ]
+}
