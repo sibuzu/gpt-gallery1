@@ -1,0 +1,1014 @@
+{
+  "source": "https://chatgpt.com/share/6b14da57-4d8c-83ec-94c3-772d23bafa17",
+  "shareId": "6b14da57-4d8c-83ec-94c3-772d23bafa17",
+  "title": "半寫實人像生成",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "6db0056e6c5be7acae94b6c42b199c706bea6a0e6a3fa1d7abdd3b46b5a33990",
+  "sourceFetchedAt": "2026-12-06T03:46:31.817864+00:00",
+  "taskId": "t_802b67c0f5a04254961f",
+  "selection": "all generated images after duplicate boundary, excluding images the user previously removed",
+  "sourceImageReferenceCount": 79,
+  "sourceImageCount": 62,
+  "checkedIndices": [
+    62,
+    61,
+    60,
+    59,
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47,
+    46,
+    45,
+    44,
+    43,
+    42,
+    41,
+    40
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 16,
+  "duplicateSkipped": 1,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 39,
+  "boundary": {
+    "index": 40,
+    "sha256": "d9a5fc0d37413c7e76051e032192e60b69510b9519670aad6ffe111d1e73c8be",
+    "duplicateOf": "images/Theme/寫實人像-45.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000a08081fab84bca05c4a341bf",
+      "messageId": "7ede55ef-a34d-44e5-9dad-5c18996f7a34",
+      "promptMessageId": "bbb2105a-a0a0-4e64-95fb-25937ef07f3e",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000a08081fab84bca05c4a341bf",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000439481fabbc3810fac217045"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000bf7881fa823d179fde09dbe0",
+      "messageId": "bb1f1108-981d-4240-8af3-f26d16ee5b53",
+      "promptMessageId": "bbb2161a-db25-4f09-b522-237901a69296",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000bf7881fa823d179fde09dbe0",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_00000000b07081faa69bb36dd736a71f"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 3,
+      "fileId": "file_000000009b2482068e4210a8c2f55b5e",
+      "messageId": "e1bef4da-597e-462b-a9cf-81a035263123",
+      "promptMessageId": "bbb21993-721c-464c-bc0e-f1298c536be6",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000009b2482068e4210a8c2f55b5e",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_00000000be108206adc6375c91b003df"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 4,
+      "fileId": "file_00000000e5d481faa1b3839b18042209",
+      "messageId": "34329c13-e3ab-4a6c-8954-1495c845efea",
+      "promptMessageId": "bbb21cd7-50d5-44e2-ad76-9216e3cdd818",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000e5d481faa1b3839b18042209",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_00000000125081faaf09119b2ce5a256"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 5,
+      "fileId": "file_00000000c6e881faad288d1854eb48ae",
+      "messageId": "2d39ce86-b7d6-4962-a837-105e02d6f4fb",
+      "promptMessageId": "bbb21bb0-d01a-4e8c-af19-4f4ea77ae279",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000c6e881faad288d1854eb48ae",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 6,
+      "fileId": "file_000000007e4c81fa8466f96074444172",
+      "messageId": "94733916-5662-4d2e-aa26-0817987d1188",
+      "promptMessageId": "bbb21cfc-4a33-4184-ba0d-5dc32565b22f",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000007e4c81fa8466f96074444172",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_00000000c8cc81fa912aaac5f29c8679"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 7,
+      "fileId": "file_00000000331c81fa96d4a7d2a890903e",
+      "messageId": "1e848183-4fa5-4305-a985-5ef81847e3f1",
+      "promptMessageId": "bbb215fd-46a2-4135-abf3-2948112d22c1",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000331c81fa96d4a7d2a890903e",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000f96881fa9154e4a3daa774b4"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 8,
+      "fileId": "file_0000000044a481fabfbdc79527c77366",
+      "messageId": "99414bcd-b6c4-490c-b4ee-d5bdda8ec3f6",
+      "promptMessageId": "bbb21075-0ed6-41d6-a576-09b46101359e",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000044a481fabfbdc79527c77366",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 9,
+      "fileId": "file_0000000006a481fa8f80b07db6622c59",
+      "messageId": "7fdcf0a7-148f-4c4b-b1d7-691f4da41790",
+      "promptMessageId": "bbb21ab2-a751-4666-b888-41e158f2aee7",
+      "prompt": "淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000006a481fa8f80b07db6622c59",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000c92881faa700979a4f22ead9"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 10,
+      "fileId": "file_0000000074d881faa6ce30e964a6ba1a",
+      "messageId": "c5795d55-aa75-46dd-8184-547be4f734a2",
+      "promptMessageId": "bbb21d22-6d59-4b32-ae31-c24b53abdfdc",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000074d881faa6ce30e964a6ba1a",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000657881fa9b8295b808a1d36e"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 11,
+      "fileId": "file_00000000d75481fa8cd90e124586b909",
+      "messageId": "cbaa797d-3994-4868-96f3-307206fa41f6",
+      "promptMessageId": "bbb21c4b-8b88-4a12-9b97-d7529f8ad052",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000d75481fa8cd90e124586b909",
+      "declaredWidth": 1028,
+      "declaredHeight": 1530,
+      "promptReferenceFileIds": [
+        "file_00000000fa2081fa96d10f5fe12bb799"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 12,
+      "fileId": "file_0000000098a481faace9a482dbac8668",
+      "messageId": "b0991b92-8368-4440-b63e-1d2bc08c6ccd",
+      "promptMessageId": "bbb2149c-b501-4875-9e55-25355c77372b",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000098a481faace9a482dbac8668",
+      "declaredWidth": 1028,
+      "declaredHeight": 1530,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 13,
+      "fileId": "file_00000000f76c81faab563cd2eeddfe4c",
+      "messageId": "371cc9e9-cf8c-4e2e-b91d-47b174756df3",
+      "promptMessageId": "bbb21ce2-eb10-4806-b392-ae542994d93f",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000f76c81faab563cd2eeddfe4c",
+      "declaredWidth": 1028,
+      "declaredHeight": 1530,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 14,
+      "fileId": "file_000000008ebc81fa9b878dc9d1913cfe",
+      "messageId": "60a7f7ef-5d80-46da-b921-ec531c6612dc",
+      "promptMessageId": "bbb211de-5ed5-486c-b322-d59c122cb3f1",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000008ebc81fa9b878dc9d1913cfe",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_0000000091d481fa97ee0c0bd05c979b"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 15,
+      "fileId": "file_0000000000c881fa8fce9daf2b081b14",
+      "messageId": "a2f772a4-8f37-4ac4-8ee3-32ba3a670471",
+      "promptMessageId": "bbb2156a-46a2-4474-8062-ebdfc8f05116",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000000c881fa8fce9daf2b081b14",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000059bc81fa8710f639f344c53f"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 16,
+      "fileId": "file_00000000a9a081faac14a7a8a9d08953",
+      "messageId": "1e3d865c-c7eb-4ce5-8aa9-62e5f151d118",
+      "promptMessageId": "bbb2151d-4974-4e46-a9dd-724435f09c2d",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000a9a081faac14a7a8a9d08953",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 17,
+      "fileId": "file_00000000df0481fa98653f26ed10613a",
+      "messageId": "28c209e3-ab5d-48d7-8bc8-1826f741f5f2",
+      "promptMessageId": "bbb218a4-4693-45df-a987-8a3a2614e48b",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000df0481fa98653f26ed10613a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000e1f081fabe347ca63d1d867e"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 18,
+      "fileId": "file_000000002e88820686874ba0e38dfbe6",
+      "messageId": "d2d899d5-1abc-434f-b76a-dbdaf4f1c5d0",
+      "promptMessageId": "bbb21a81-8c40-4e73-9165-1437be71be1e",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000002e88820686874ba0e38dfbe6",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_000000000b1c82069054f39652df34fd"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 19,
+      "fileId": "file_0000000037648206964d6ccc7253248d",
+      "messageId": "6631f314-c9fe-4cb1-a28c-d3a18159077c",
+      "promptMessageId": "bbb2158f-0a44-4c89-947d-f14cc3ce9559",
+      "prompt": "淋浴的場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000037648206964d6ccc7253248d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 20,
+      "fileId": "file_0000000073f88206a102b29fa04463c5",
+      "messageId": "64bd9324-71fa-447d-b9b3-077a9da0d336",
+      "promptMessageId": "bbb21792-7642-4636-8b4a-22fd3c166cc2",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000073f88206a102b29fa04463c5",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 21,
+      "fileId": "file_00000000662c82068a31fb744586fd26",
+      "messageId": "a560f2d8-b756-4fc2-8f72-6d4a263c267b",
+      "promptMessageId": "bbb21f0f-0408-4574-980f-cdb1b0ec2aef",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000662c82068a31fb744586fd26",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_00000000717482069e5576783733d53e"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 22,
+      "fileId": "file_000000004a2c82069e591954128de842",
+      "messageId": "5bd2c558-db1b-4d29-b306-9afbbdb77ccb",
+      "promptMessageId": "bbb21f4c-fded-4273-8953-887d4df336cb",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000004a2c82069e591954128de842",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000f3488206858e8c59ea6101e0"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 23,
+      "fileId": "file_000000007fcc81fa990178fc23f4abec",
+      "messageId": "7934d40a-38fe-42ea-b289-1a0d81e1c027",
+      "promptMessageId": "bbb214dc-853d-4ef3-aa9f-dceb2fdfc7ea",
+      "prompt": "yes ",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000007fcc81fa990178fc23f4abec",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 24,
+      "fileId": "file_00000000008c8211a08b28b7370ebb9e",
+      "messageId": "3e0b6bcb-92b1-41de-9a2a-058c16834ce1",
+      "promptMessageId": "bbb211bb-4691-428b-a75d-d8f9592e3ebe",
+      "prompt": "生圖",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000008c8211a08b28b7370ebb9e",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 25,
+      "fileId": "file_0000000053c082118ac5e6615f98cdc0",
+      "messageId": "ade68076-bda8-4d42-8da2-e20b89c106d9",
+      "promptMessageId": "bbb21795-1fcd-489e-a86a-484f505943ca",
+      "prompt": "淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000053c082118ac5e6615f98cdc0",
+      "declaredWidth": 1312,
+      "declaredHeight": 1199,
+      "promptReferenceFileIds": [
+        "file_00000000eaf08211969c4d11d7b02293"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 26,
+      "fileId": "file_00000000fef481fa8ea37014a80f9eae",
+      "messageId": "d6b05241-c8a4-4a36-bcca-69db3b8b4782",
+      "promptMessageId": "bbb21a32-77a6-48a7-8381-8d373fd79949",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000fef481fa8ea37014a80f9eae",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000030e482119490dc6aac4d17fc"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 27,
+      "fileId": "file_000000003ce0822fbbe887711e0fd9dd",
+      "messageId": "4a690e7b-b7b5-4a0e-a40b-0ba580e71cef",
+      "promptMessageId": "bbb21567-ad32-4950-8718-4aafd0002ef5",
+      "prompt": "生圖 淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000003ce0822fbbe887711e0fd9dd",
+      "declaredWidth": 1178,
+      "declaredHeight": 1335,
+      "promptReferenceFileIds": [
+        "file_0000000059088211bd87b6656ae65a0f"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 28,
+      "fileId": "file_000000001d448211af25b1bab4858d37",
+      "messageId": "4953d154-089e-4dc6-8fbd-62adba1ec6c3",
+      "promptMessageId": "bbb213ce-2fe2-463d-8c5b-56e35d3ed42d",
+      "prompt": "都要",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000001d448211af25b1bab4858d37",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 29,
+      "fileId": "file_000000005f54822f9972b85717223766",
+      "messageId": "eef9855a-8e09-4d29-9c23-1cb51e577027",
+      "promptMessageId": "bbb21234-abb4-47c0-a795-5339dc8dd10a",
+      "prompt": "生圖 淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000005f54822f9972b85717223766",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000004ec821197468e01a382818c"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 30,
+      "fileId": "file_00000000e4f4820b8cbf6fdc17bff104",
+      "messageId": "648f0f62-2a1a-4275-8d9e-a9b8bb813262",
+      "promptMessageId": "bbb21ae6-8c3e-4e68-93b2-5c91c9ccc1b7",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000e4f4820b8cbf6fdc17bff104",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000193c822fb6ceadcd14d9cd7c"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 31,
+      "fileId": "file_000000002b30821185c534709f596452",
+      "messageId": "6673b2a2-4e75-4961-9286-3426c29c072a",
+      "promptMessageId": "bbb21187-27d7-4848-b156-6a97483af12e",
+      "prompt": "ok 生圖",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000002b30821185c534709f596452",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 32,
+      "fileId": "file_000000000e70821194e8fbad6e6adb85",
+      "messageId": "ff8e9d86-bd78-49d3-af80-4fc96f8973a3",
+      "promptMessageId": "bbb21f20-b7a3-4bf5-a63f-0e8ba9266207",
+      "prompt": "淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000000e70821194e8fbad6e6adb85",
+      "declaredWidth": 1196,
+      "declaredHeight": 1315,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 33,
+      "fileId": "file_00000000341c81f8a2a4e63efd653ef2",
+      "messageId": "ebba919b-6681-4510-9d04-14d6bcfc8a2b",
+      "promptMessageId": "bbb21a5d-9b4e-40d8-9e5a-9f5128c5c64e",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000341c81f8a2a4e63efd653ef2",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "promptReferenceFileIds": [
+        "file_000000009a0881fab12265e3d3874d1f"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 34,
+      "fileId": "file_0000000041c88211823c5082efb8d42b",
+      "messageId": "ab1757da-5b26-4dfb-a6a2-db8d314daba6",
+      "promptMessageId": "bbb217ec-f5ad-4855-9930-4fda120017ac",
+      "prompt": "淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000041c88211823c5082efb8d42b",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 35,
+      "fileId": "file_000000001b788211b55585e3e9583738",
+      "messageId": "408ece83-2d98-4710-aa90-823c9ef4cc55",
+      "promptMessageId": "bbb21913-010d-4ab6-a4ec-ecd1ad71b8c9",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000001b788211b55585e3e9583738",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_00000000ce508211957e766f896c83b6"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 36,
+      "fileId": "file_00000000bbd48211b1a9b010b2ad9cc9",
+      "messageId": "5dd631a5-6891-442c-a430-aa9a7937c986",
+      "promptMessageId": "bbb216e8-eeae-4675-af3c-ef42413b854e",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000bbd48211b1a9b010b2ad9cc9",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_0000000093b0821198537d01f3a59e6c"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 37,
+      "fileId": "file_0000000068e08211825853eeea6cc4fa",
+      "messageId": "7fe7a4ed-dfe1-48b3-8c89-6e29e53e4a4b",
+      "promptMessageId": "bbb213d9-bdb3-4f24-9ec1-6e3b1722b6e0",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000068e08211825853eeea6cc4fa",
+      "declaredWidth": 1040,
+      "declaredHeight": 1512,
+      "promptReferenceFileIds": [
+        "file_00000000289082119586c99a8bb40145"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 38,
+      "fileId": "file_0000000095208211b485d9055ddebbeb",
+      "messageId": "c6390af3-7638-40c4-ba31-dd94080d3aca",
+      "promptMessageId": "bbb21f30-3aa6-40fc-8cd5-27b2f069aaa9",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000095208211b485d9055ddebbeb",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_000000008fcc8211a17949bb13ebf885"
+      ],
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 39,
+      "fileId": "file_0000000040048230835ea517e7db832c",
+      "messageId": "82b40289-190c-4b65-b540-bae71003fb1d",
+      "promptMessageId": "bbb2188c-f6ee-4386-94cc-a354cd039186",
+      "prompt": "淋浴的場景，",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000040048230835ea517e7db832c",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 40,
+      "fileId": "file_000000007390821191b59d060d8def27",
+      "messageId": "8047f729-0728-4ac0-80ca-d675eae0b228",
+      "promptMessageId": "bbb2122a-6899-45a9-883f-241bb8e57eee",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000007390821191b59d060d8def27",
+      "declaredWidth": 1040,
+      "declaredHeight": 1512,
+      "promptReferenceFileIds": [
+        "file_00000000f5d08211a67269f01d2483cf"
+      ],
+      "bytes": 1919906,
+      "sha256": "d9a5fc0d37413c7e76051e032192e60b69510b9519670aad6ffe111d1e73c8be",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:59.545596+00:00",
+      "status": "duplicate_skipped",
+      "duplicateOf": "images/Theme/寫實人像-45.png"
+    },
+    {
+      "index": 41,
+      "fileId": "file_00000000007481fa89f10a008d423618",
+      "messageId": "5da1fede-c2af-4d11-89ec-adb564fc8d4b",
+      "promptMessageId": "bbb21c1e-a5d5-4ce2-80ce-a53d116cef41",
+      "prompt": "@生圖 淋浴的場景，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000007481fa89f10a008d423618",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 2238015,
+      "sha256": "bc22ed259724160d14c5b0cf4c37e7c7edb1b54cb6919071028816791e800551",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:58.187671+00:00",
+      "status": "previously_removed"
+    },
+    {
+      "index": 42,
+      "fileId": "file_000000000c1482069f73c8ab3c0052b3",
+      "messageId": "f710799d-c235-4a64-b7c4-d6bf3720721f",
+      "promptMessageId": "bbb21a68-1481-453f-8b31-7ac24acd481c",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000000c1482069f73c8ab3c0052b3",
+      "declaredWidth": 1448,
+      "declaredHeight": 1086,
+      "promptReferenceFileIds": [
+        "file_000000003ad08206bf78d247d93a0a1a"
+      ],
+      "bytes": 2675183,
+      "sha256": "7df296a80ee7a43f3ee9943ccb8d7892160d7842c739a1948adab3d777f5e9af",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:56.654666+00:00",
+      "status": "previously_removed"
+    },
+    {
+      "index": 43,
+      "fileId": "file_0000000027188206be3c6fd031546ff2",
+      "messageId": "530a362c-2dfa-4895-b75b-2830561d53d7",
+      "promptMessageId": "bbb219bc-87e8-4ef2-85f0-68ae1e370942",
+      "prompt": "雨天的場景，",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000027188206be3c6fd031546ff2",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "bytes": 2439424,
+      "sha256": "a80e15537b2b9f49244bf34759f7bc5e89934d8898d46e18f2727a3210a87061",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:55.683603+00:00",
+      "status": "previously_removed"
+    },
+    {
+      "index": 44,
+      "fileId": "file_0000000039708206b119a2d093d755dd",
+      "messageId": "3eeef3f7-f172-4162-a398-e2e565bdc1df",
+      "promptMessageId": "bbb21a61-10d4-412f-b091-5c9f1fbad401",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。迷你裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000039708206b119a2d093d755dd",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2469073,
+      "sha256": "f082a07b8cc50e56a2ce8499a8efa3c0e52067a44de57aabb4a45c824e08124c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:53.601574+00:00",
+      "status": "previously_removed"
+    },
+    {
+      "index": 45,
+      "fileId": "file_000000007ad882068b2079dbfa024c18",
+      "messageId": "b3b2496b-f2d9-4511-b418-3e41fc48d8dc",
+      "promptMessageId": "bbb2174f-9a3c-4544-a8a1-3f6a22de2127",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。迷你裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000007ad882068b2079dbfa024c18",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000009cc8206bdc2281039b23580"
+      ],
+      "bytes": 2529786,
+      "sha256": "c2ea0b363ee050801decdaa0151f23fc0f881281ece0b944fe56e7e928429d77",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:52.591736+00:00",
+      "status": "previously_removed"
+    },
+    {
+      "index": 46,
+      "fileId": "file_00000000656c8206bccab6ddacf81cfe",
+      "messageId": "367aafd3-df77-47e7-af89-adb7fbd36a16",
+      "promptMessageId": "bbb2154f-4807-4ccb-b11e-bf3189f32a24",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。迷你裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000656c8206bccab6ddacf81cfe",
+      "declaredWidth": 1038,
+      "declaredHeight": 1515,
+      "promptReferenceFileIds": [
+        "file_0000000070208206bba4a780f8665aad"
+      ],
+      "bytes": 2031561,
+      "sha256": "01e73b97787b334628b09cdf0924904b91feb3b1950ab3f6a0e39ef5aa59c180",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:51.703421+00:00",
+      "status": "previously_removed"
+    },
+    {
+      "index": 47,
+      "fileId": "file_00000000cfa8820692c1cfb3b34d2822",
+      "messageId": "0ec11e7d-a5a3-49c2-87da-a995b801e3e4",
+      "promptMessageId": "bbb21767-523f-4c31-8a66-d2f83fc6dd0b",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000cfa8820692c1cfb3b34d2822",
+      "declaredWidth": 1039,
+      "declaredHeight": 1514,
+      "promptReferenceFileIds": [
+        "file_000000006674820690f2251e3833a67e"
+      ],
+      "bytes": 2466009,
+      "sha256": "1866b68aaa324462d3d50a5aa73ea33b1967195628262e3b4572a312be8f6ad8",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:50.662744+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-53.png",
+      "addedAt": "2026-12-06T03:46:59.545670+00:00",
+      "addedOrder": 53,
+      "promptFile": "images/Theme/寫實人像-53.md"
+    },
+    {
+      "index": 48,
+      "fileId": "file_000000003610820684eddde881698fa9",
+      "messageId": "c6820f94-5c73-426a-bb98-4c305d115bd4",
+      "promptMessageId": "bbb21b0c-e983-471c-bf73-c0ffa224014d",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000003610820684eddde881698fa9",
+      "declaredWidth": 1038,
+      "declaredHeight": 1515,
+      "promptReferenceFileIds": [
+        "file_000000000bb88206a0d102ccc0244eca"
+      ],
+      "bytes": 2383123,
+      "sha256": "6e9ea9f9d6ffa8df4648cf323030640e4d3fc4ba7a296040c506a1cbf17ac0bf",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:49.622969+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-54.png",
+      "addedAt": "2026-12-06T03:46:59.545674+00:00",
+      "addedOrder": 54,
+      "promptFile": "images/Theme/寫實人像-54.md"
+    },
+    {
+      "index": 49,
+      "fileId": "file_0000000022d88206bb69708c1c601e99",
+      "messageId": "19d43999-a21c-4784-9068-627c7198d3fa",
+      "promptMessageId": "bbb2187a-0060-4971-9ba4-071a4fe4a016",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000022d88206bb69708c1c601e99",
+      "declaredWidth": 1039,
+      "declaredHeight": 1514,
+      "promptReferenceFileIds": [
+        "file_00000000130c8206b332ccafb76d72e4"
+      ],
+      "bytes": 2100530,
+      "sha256": "b3242410d5dc92d741ab1b3df2529426f3330a7c5ec191fd156f8be5e9af9a0c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:48.805875+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-55.png",
+      "addedAt": "2026-12-06T03:46:59.545677+00:00",
+      "addedOrder": 55,
+      "promptFile": "images/Theme/寫實人像-55.md"
+    },
+    {
+      "index": 50,
+      "fileId": "file_00000000fdf88206bd5d3409ce20cb39",
+      "messageId": "96f716ee-8ae8-497d-bcc5-bb18715187a4",
+      "promptMessageId": "bbb21b2f-0fa5-48e3-b29b-e6c86dae8c5a",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000fdf88206bd5d3409ce20cb39",
+      "declaredWidth": 1039,
+      "declaredHeight": 1514,
+      "promptReferenceFileIds": [
+        "file_00000000b5648206ad17ee35080c35f0"
+      ],
+      "bytes": 2080219,
+      "sha256": "2438bc4cb261cb4728d73e684f184ab2f8905b101e57f228284fa19bd2e14e8b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:47.901868+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-56.png",
+      "addedAt": "2026-12-06T03:46:59.545681+00:00",
+      "addedOrder": 56,
+      "promptFile": "images/Theme/寫實人像-56.md"
+    },
+    {
+      "index": 51,
+      "fileId": "file_00000000c2dc8206be985561a02a89d6",
+      "messageId": "9ed07f03-82d6-4b85-a492-e3c41492bbf4",
+      "promptMessageId": "bbb21a38-559a-4a4a-bd08-91686e0cf3df",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。迷你裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000c2dc8206be985561a02a89d6",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_000000005c9c8206a8b486512b6da8c8"
+      ],
+      "bytes": 2862332,
+      "sha256": "9f1cc28ffbdbd441044c4c57650343ec75baedf2a87f638a20764df8720278b8",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:46.928060+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-57.png",
+      "addedAt": "2026-12-06T03:46:59.545684+00:00",
+      "addedOrder": 57,
+      "promptFile": "images/Theme/寫實人像-57.md"
+    },
+    {
+      "index": 52,
+      "fileId": "file_00000000fb9c82068e9464a61480deff",
+      "messageId": "67d258c6-4feb-4e72-9b7d-482a86063215",
+      "promptMessageId": "bbb2164d-93a5-4025-8235-aee96beeea13",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000fb9c82068e9464a61480deff",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_0000000007c88206b85f3d141fbab815"
+      ],
+      "bytes": 1346550,
+      "sha256": "2c1469d564d80237ed0dcc53f8b12c94b604b809177e6c466c53b20c4eb0af5b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:45.930056+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-58.png",
+      "addedAt": "2026-12-06T03:46:59.545688+00:00",
+      "addedOrder": 58,
+      "promptFile": "images/Theme/寫實人像-58.md"
+    },
+    {
+      "index": 53,
+      "fileId": "file_0000000092788206a98289b0ff9ec093",
+      "messageId": "6857ce1e-2279-4e47-ad3f-43daf05f8b52",
+      "promptMessageId": "bbb21928-ab24-4bbc-8e55-c9cef1e86554",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000092788206a98289b0ff9ec093",
+      "declaredWidth": 1039,
+      "declaredHeight": 1514,
+      "promptReferenceFileIds": [
+        "file_000000004f70820685ed0ff45c4b74b7"
+      ],
+      "bytes": 2259117,
+      "sha256": "fdbbb7338a1e48954b97884008abda4500858ba4e7d9e819cf9a388eac0ced07",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:45.124863+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-59.png",
+      "addedAt": "2026-12-06T03:46:59.545691+00:00",
+      "addedOrder": 59,
+      "promptFile": "images/Theme/寫實人像-59.md"
+    },
+    {
+      "index": 54,
+      "fileId": "file_0000000066e48206aa686b37c14d01a4",
+      "messageId": "32c7bbb8-ca95-4cac-83dd-34926a7994dc",
+      "promptMessageId": "bbb21496-4df1-4eab-9641-78680d465ff6",
+      "prompt": "四人沙發場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000066e48206aa686b37c14d01a4",
+      "declaredWidth": 1347,
+      "declaredHeight": 1168,
+      "bytes": 2581326,
+      "sha256": "298e6cc3837db90a1f875cb4df21191ef540bbc5c3b5afd501435b3532703262",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:44.010258+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-60.png",
+      "addedAt": "2026-12-06T03:46:59.545697+00:00",
+      "addedOrder": 60,
+      "promptFile": "images/Theme/寫實人像-60.md"
+    },
+    {
+      "index": 55,
+      "fileId": "file_0000000072c482068af332f5f6ea9835",
+      "messageId": "95c52ac8-876a-424b-9019-167de0266ed8",
+      "promptMessageId": "bbb21b60-d189-4954-b76a-b73b3fc34960",
+      "prompt": "no  backvidw head ",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000072c482068af332f5f6ea9835",
+      "declaredWidth": 1346,
+      "declaredHeight": 1168,
+      "bytes": 2772870,
+      "sha256": "7a153104b229210b239d778f89bbc2391f70f174d90a9e667eefb6e75029fdbe",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:43.258520+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-61.png",
+      "addedAt": "2026-12-06T03:46:59.545700+00:00",
+      "addedOrder": 61,
+      "promptFile": "images/Theme/寫實人像-61.md"
+    },
+    {
+      "index": 56,
+      "fileId": "file_00000000a0888206a32d5319cf99a1b6",
+      "messageId": "4bccb838-ab6d-43c6-ad34-97c7b09c5c77",
+      "promptMessageId": "bbb21892-7ce3-4c30-84da-4a0b6dcdffba",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000a0888206a32d5319cf99a1b6",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_000000003f448206929fc5422d16d981"
+      ],
+      "bytes": 2081505,
+      "sha256": "d8e1544ec1299e58248b1ea5647e6855c11e5bed58958114f9dfa9d6826e50da",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:42.008484+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-62.png",
+      "addedAt": "2026-12-06T03:46:59.545704+00:00",
+      "addedOrder": 62,
+      "promptFile": "images/Theme/寫實人像-62.md"
+    },
+    {
+      "index": 57,
+      "fileId": "file_000000001f588206b22c13649fa32a8a",
+      "messageId": "54f4d3df-c821-47ba-b9a9-17790df422bf",
+      "promptMessageId": "bbb21466-65bd-4eca-9d6c-121aa5426721",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000001f588206b22c13649fa32a8a",
+      "declaredWidth": 1039,
+      "declaredHeight": 1514,
+      "promptReferenceFileIds": [
+        "file_00000000b3408206a2f2aa42a2de9b98"
+      ],
+      "bytes": 1931937,
+      "sha256": "32b15812754fe093b66af0706faf4a6bd02df2658dc799e1916b21b7c8beb14e",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:41.085377+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-63.png",
+      "addedAt": "2026-12-06T03:46:59.545707+00:00",
+      "addedOrder": 63,
+      "promptFile": "images/Theme/寫實人像-63.md"
+    },
+    {
+      "index": 58,
+      "fileId": "file_000000009b70820681e0be3a9ea0ea74",
+      "messageId": "ce5f4231-2fe5-4a70-87ab-7191fd4f7fea",
+      "promptMessageId": "bbb21ad8-8f9c-43bc-ac11-258b3d39cb96",
+      "prompt": "put  two in one @生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_000000009b70820681e0be3a9ea0ea74",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_000000001f0c8206b85a1b7bfb290e26",
+        "file_0000000046a0820692500755a5d40c8f"
+      ],
+      "bytes": 2307169,
+      "sha256": "8b8144182365c018c3515879f60237bcd122c29a3e4d232e919433d217ebf949",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:40.160976+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-64.png",
+      "addedAt": "2026-12-06T03:46:59.545710+00:00",
+      "addedOrder": 64,
+      "promptFile": "images/Theme/寫實人像-64.md"
+    },
+    {
+      "index": 59,
+      "fileId": "file_0000000018088206aec39ea3bf8fdb7b",
+      "messageId": "79d24307-b308-45c0-9118-c9c429f9b58c",
+      "promptMessageId": "bbb2161b-3622-4419-816f-84eefa245684",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_0000000018088206aec39ea3bf8fdb7b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2295552,
+      "sha256": "3a779558b8a946d88d7120dc87e6f82db0b91f1b1379528b9953e57af13095d2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:39.078878+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-65.png",
+      "addedAt": "2026-12-06T03:46:59.545715+00:00",
+      "addedOrder": 65,
+      "promptFile": "images/Theme/寫實人像-65.md"
+    },
+    {
+      "index": 60,
+      "fileId": "file_00000000e19082068193df33ba49cc55",
+      "messageId": "b254dc45-dabd-47db-a19f-9f74adc8a822",
+      "promptMessageId": "bbb21a78-fc2e-48dc-adb0-91190500a93d",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000e19082068193df33ba49cc55",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000042dc82068888444132fc1e6e"
+      ],
+      "bytes": 2528300,
+      "sha256": "13fb49548a77c24a4d312d03d3936b296876b5d6f2211e255ab770cb8130be3c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:38.327933+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-66.png",
+      "addedAt": "2026-12-06T03:46:59.545718+00:00",
+      "addedOrder": 66,
+      "promptFile": "images/Theme/寫實人像-66.md"
+    },
+    {
+      "index": 61,
+      "fileId": "file_00000000a1e8820693c430c4bf176fc5",
+      "messageId": "6c1d249b-d565-4ed7-83e2-02fe5770f7bb",
+      "promptMessageId": "bbb21e6c-3bc4-4f6c-ad5f-e6386d5ae3f6",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000a1e8820693c430c4bf176fc5",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_000000004180820696a30d4dd6f38bd3"
+      ],
+      "bytes": 2497655,
+      "sha256": "97850708f770813fb25e5498641473a5e20676392ec89a8e59dfb2ed0c5e541f",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:37.224300+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-67.png",
+      "addedAt": "2026-12-06T03:46:59.545721+00:00",
+      "addedOrder": 67,
+      "promptFile": "images/Theme/寫實人像-67.md"
+    },
+    {
+      "index": 62,
+      "fileId": "file_00000000288c82068290914d797a7b81",
+      "messageId": "d49c8eab-bf6b-4a5c-bc08-38cd6e1c8509",
+      "promptMessageId": "bbb21691-e7d8-4a59-ad53-9badc0af50cc",
+      "prompt": "@生圖 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。 just one girl ",
+      "source": "https://chatgpt.com/backend-anon/share/6b14da57-4d8c-83ec-94c3-772d23bafa17/file/file_00000000288c82068290914d797a7b81",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 2053073,
+      "sha256": "6e8a9b9d125e8cf5fe350ad3109a909d3baebd45d836f9f7f073d404ebf25c52",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T03:46:36.256223+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-68.png",
+      "addedAt": "2026-12-06T03:46:59.545724+00:00",
+      "addedOrder": 68,
+      "promptFile": "images/Theme/寫實人像-68.md"
+    }
+  ],
+  "previouslyRemovedCount": 6
+}
