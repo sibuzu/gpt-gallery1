@@ -1,0 +1,69 @@
+{
+  "source": "https://chatgpt.com/share/6b1504aa-a940-83ee-87d8-9e9a1b1114fd",
+  "shareId": "6b1504aa-a940-83ee-87d8-9e9a1b1114fd",
+  "title": "半寫實日系人像生成",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "3f02550f509b82446254523614aef86990acb2644bc66f3a0c8c3255e2e8239c",
+  "sourceFetchedAt": "2026-12-06T06:46:25.160750+00:00",
+  "taskId": "t_05ce2cd947ff46b6bdac",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000074788206bedc51d79911930e",
+      "messageId": "da8f1830-aa6a-43fd-b37d-2eab0222bdde",
+      "promptMessageId": "bbb215c5-74e8-470a-80e1-c1b83c73f467",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。no  black  border，no words",
+      "source": "https://chatgpt.com/backend-anon/share/6b1504aa-a940-83ee-87d8-9e9a1b1114fd/file/file_0000000074788206bedc51d79911930e",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_00000000ca6c82068788954f90ac2cbc"
+      ],
+      "bytes": 2028520,
+      "sha256": "0c7f25cfaf928f28aae4a67dc85af65822a44f88335c17e08fec088ebe6e99e7",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:46:29.126316+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-72.png",
+      "addedAt": "2026-12-06T06:46:29.126350+00:00",
+      "addedOrder": 72,
+      "promptFile": "images/Theme/寫實人像-72.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000009b1482069071e9b51e4d03c5",
+      "messageId": "69bb0646-cfff-4637-ae57-fd009626eabe",
+      "promptMessageId": "bbb21707-e995-4ceb-85e8-a9d7632e3a4f",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。no  black  border，no words，1 girl ",
+      "source": "https://chatgpt.com/backend-anon/share/6b1504aa-a940-83ee-87d8-9e9a1b1114fd/file/file_000000009b1482069071e9b51e4d03c5",
+      "declaredWidth": 845,
+      "declaredHeight": 1862,
+      "promptReferenceFileIds": [
+        "file_00000000ee088206bef494a9fda4925e"
+      ],
+      "bytes": 1888585,
+      "sha256": "4a7d8d50f9872216f805440b9e2fe5b0b9914c55f406da6c489b119575d6b20d",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:46:28.528805+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-73.png",
+      "addedAt": "2026-12-06T06:46:29.126357+00:00",
+      "addedOrder": 73,
+      "promptFile": "images/Theme/寫實人像-73.md"
+    }
+  ]
+}

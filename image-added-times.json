@@ -7489,6 +7489,102 @@
       "source": "import:chatgpt-share-6b14dc28.json",
       "sha256": "c5c34e88fd0a15b1b2bedbb7ee667683f32598920ba4b235443a5dac4fd74502"
     },
+    "images/Theme/寫實人像-70.png": {
+      "addedAt": "2026-12-06T06:46:13.861942+00:00",
+      "addedOrder": 70,
+      "source": "import:chatgpt-share-6b150482.json",
+      "sha256": "c69ca2031bd166e885ffc656212672b88e83065ebbeb03db6aeaf991f63c9224"
+    },
+    "images/Theme/寫實人像-71.png": {
+      "addedAt": "2026-12-06T06:46:13.861952+00:00",
+      "addedOrder": 71,
+      "source": "import:chatgpt-share-6b150482.json",
+      "sha256": "1834a45d6c55ca6bbfddcf9ac3eeba01bfb6414ed8d9df9e62382ae9e11e4c5d"
+    },
+    "images/Theme/寫實人像-72.png": {
+      "addedAt": "2026-12-06T06:46:29.126350+00:00",
+      "addedOrder": 72,
+      "source": "import:chatgpt-share-6b1504aa.json",
+      "sha256": "0c7f25cfaf928f28aae4a67dc85af65822a44f88335c17e08fec088ebe6e99e7"
+    },
+    "images/Theme/寫實人像-73.png": {
+      "addedAt": "2026-12-06T06:46:29.126357+00:00",
+      "addedOrder": 73,
+      "source": "import:chatgpt-share-6b1504aa.json",
+      "sha256": "4a7d8d50f9872216f805440b9e2fe5b0b9914c55f406da6c489b119575d6b20d"
+    },
+    "images/Theme/寫實人像-74.png": {
+      "addedAt": "2026-12-06T06:47:00.058173+00:00",
+      "addedOrder": 74,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "ff92fb8e74d2eac2b22e5ccd12fe42f544b22fd1fb317bedc476b9330fe3b268"
+    },
+    "images/Theme/寫實人像-75.png": {
+      "addedAt": "2026-12-06T06:47:00.058181+00:00",
+      "addedOrder": 75,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "b6c2e9d92c28e2e74c1cd147b486509a594300a2e1e736649459aec20dfcbd18"
+    },
+    "images/Theme/寫實人像-76.png": {
+      "addedAt": "2026-12-06T06:47:00.058187+00:00",
+      "addedOrder": 76,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "0ee15cf75bd9a5d69fa5142aad8255637e8b3667b5e307712c2c17b2f863b9d8"
+    },
+    "images/Theme/寫實人像-77.png": {
+      "addedAt": "2026-12-06T06:47:00.058191+00:00",
+      "addedOrder": 77,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "fc5648762c922682254ae16a3a17b4d29e9e674144537e1193f66dca8e1bea1b"
+    },
+    "images/Theme/寫實人像-78.png": {
+      "addedAt": "2026-12-06T06:47:00.058195+00:00",
+      "addedOrder": 78,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "a89be0c494fd38f8b380c9cf1699c384896e2225a5e88dfc89695627d99e32ad"
+    },
+    "images/Theme/寫實人像-79.png": {
+      "addedAt": "2026-12-06T06:47:00.058198+00:00",
+      "addedOrder": 79,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "6c9fb7b35cf79bea9061524f3c08306d6108d9063faf2552386b2c66f0fd94a4"
+    },
+    "images/Theme/寫實人像-80.png": {
+      "addedAt": "2026-12-06T06:47:00.058201+00:00",
+      "addedOrder": 80,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "2e0f1c5eeb22af1918a48b387516618f753d9e07fcb2efe6020d4a7f49027585"
+    },
+    "images/Theme/寫實人像-81.png": {
+      "addedAt": "2026-12-06T06:47:00.058205+00:00",
+      "addedOrder": 81,
+      "source": "import:chatgpt-share-6b1504c1.json",
+      "sha256": "e7c28d62eab2c1cd033d4d4eef57236e8550ed9bfa4ef967d60efbbdae108f6a"
+    },
+    "images/Theme/寫實人像-82.png": {
+      "addedAt": "2026-12-06T06:47:24.522814+00:00",
+      "addedOrder": 82,
+      "source": "import:chatgpt-share-6b1504d7.json",
+      "sha256": "c50771e715c2c96e1ab27d3b9e7fa26f2c4422e1b9ddaccaa597d9f532025ed5"
+    },
+    "images/Theme/寫實人像-83.png": {
+      "addedAt": "2026-12-06T06:47:29.366526+00:00",
+      "addedOrder": 83,
+      "source": "import:chatgpt-share-6b1504e6.json",
+      "sha256": "9a00bf219aa360a61c669c43f23dd51babf63f01fd33f8493674cc40ff6608b6"
+    },
+    "images/Theme/寫實人像-84.png": {
+      "addedAt": "2026-12-06T06:47:29.366534+00:00",
+      "addedOrder": 84,
+      "source": "import:chatgpt-share-6b1504e6.json",
+      "sha256": "20e9b8155bca33e2eb029e3d230ad2ab249e281f69d75004123d4065a2dd5453"
+    },
+    "images/Theme/寫實人像-85.png": {
+      "addedAt": "2026-12-06T06:47:29.366538+00:00",
+      "addedOrder": 85,
+      "source": "import:chatgpt-share-6b1504e6.json",
+      "sha256": "f94a0fe250e3f106826240289db5c98fc25ca28cc98d41bb74668ee3ea88ae12"
+    },
     "images/Theme/愛琴海a-01.png": {
       "addedAt": "2026-11-02T06:37:34.000000+00:00",
       "addedOrder": 0,

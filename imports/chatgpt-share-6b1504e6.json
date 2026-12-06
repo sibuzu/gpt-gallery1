@@ -1,0 +1,92 @@
+{
+  "source": "https://chatgpt.com/share/6b1504e6-5c08-83e8-911f-4738377c79e2",
+  "shareId": "6b1504e6-5c08-83e8-911f-4738377c79e2",
+  "title": "半寫實淋浴人像",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "94bc9ec4691f71b75e41651736ac284b5e3257b3bb6f32da5a8853098ebee625",
+  "sourceFetchedAt": "2026-12-06T06:47:21.062581+00:00",
+  "taskId": "t_05ce2cd947ff46b6bdac",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    3,
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 3,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ec9882069fb89a456df218ac",
+      "messageId": "c89e1a37-892c-4068-8aa8-b456ededc2fb",
+      "promptMessageId": "bbb21d62-1e01-44b7-9382-1691320db861",
+      "prompt": "淋浴的場景， 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1504e6-5c08-83e8-911f-4738377c79e2/file/file_00000000ec9882069fb89a456df218ac",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_0000000059c0820686b85227d3ff63e6"
+      ],
+      "bytes": 2408026,
+      "sha256": "9a00bf219aa360a61c669c43f23dd51babf63f01fd33f8493674cc40ff6608b6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:47:29.366493+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-83.png",
+      "addedAt": "2026-12-06T06:47:29.366526+00:00",
+      "addedOrder": 83,
+      "promptFile": "images/Theme/寫實人像-83.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ebf48206ad4c708d2464d231",
+      "messageId": "7ca5fcc2-2921-4598-8cc9-c8b949bcfb1b",
+      "promptMessageId": "bbb21bb5-7f71-49cb-8dc4-6740f4927e8c",
+      "prompt": "淋浴的場景， 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1504e6-5c08-83e8-911f-4738377c79e2/file/file_00000000ebf48206ad4c708d2464d231",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_000000004d60820682c643971f8abe48"
+      ],
+      "bytes": 2565145,
+      "sha256": "20e9b8155bca33e2eb029e3d230ad2ab249e281f69d75004123d4065a2dd5453",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:47:28.690529+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-84.png",
+      "addedAt": "2026-12-06T06:47:29.366534+00:00",
+      "addedOrder": 84,
+      "promptFile": "images/Theme/寫實人像-84.md"
+    },
+    {
+      "index": 3,
+      "fileId": "file_00000000c30c820688601d031cc7ef82",
+      "messageId": "10f2588d-31be-4195-9445-e64ccc22898e",
+      "promptMessageId": "bbb2115f-d865-4c61-9cce-ba8bd0a43440",
+      "prompt": "淋浴的場景， 半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1504e6-5c08-83e8-911f-4738377c79e2/file/file_00000000c30c820688601d031cc7ef82",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_00000000830c82068b6852c9daaad5d8"
+      ],
+      "bytes": 2600861,
+      "sha256": "f94a0fe250e3f106826240289db5c98fc25ca28cc98d41bb74668ee3ea88ae12",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:47:28.026053+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-85.png",
+      "addedAt": "2026-12-06T06:47:29.366538+00:00",
+      "addedOrder": 85,
+      "promptFile": "images/Theme/寫實人像-85.md"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b150482-1778-83ee-a590-b3f1888ab28c",
+  "shareId": "6b150482-1778-83ee-a590-b3f1888ab28c",
+  "title": "日系動畫人像生成",
+  "category": "Theme",
+  "basename": "寫實人像",
+  "sourceJsonSHA256": "c5f833fb109343e6a8b888515ee043533855b6e2502ef5e89ae6e81c45055af7",
+  "sourceFetchedAt": "2026-12-06T06:46:09.371469+00:00",
+  "taskId": "t_05ce2cd947ff46b6bdac",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000aa3c8206803a9cb6b409c9ab",
+      "messageId": "7654cebe-ba14-4d8d-a9d1-c7697b5a21f2",
+      "promptMessageId": "bbb2199b-29a0-4ab9-bd92-4df60915a4b9",
+      "prompt": "半寫實日系動畫風格人像、細微毛孔與細膩的臉部五官。\n \nmasterpiece, best quality, highly detailed, Korean manhwa style, anime illustration, 1 adult woman, long flowing platinum blonde hair, side-swept bangs, brown eyes, fair skin, blushing cheeks, shy and slightly confused expression, head tilted to one side, curvy figure, dark brown fitted long-sleeved sweater, light blue turtleneck underneath, black mini skirt, black thigh-high stockings, sitting on a rustic wooden chair, hands behind her back, knees apart, front view, slightly low-angle perspective, old brick wall, weathered wooden shutters, rustic interior, soft natural lighting, warm muted color palette, delicate lineart, smooth cel shading, glossy hair highlights, detailed clothing vertical composition, 9:16 aspect ratio, no text, no watermark.",
+      "source": "https://chatgpt.com/backend-anon/share/6b150482-1778-83ee-a590-b3f1888ab28c/file/file_00000000aa3c8206803a9cb6b409c9ab",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2596203,
+      "sha256": "c69ca2031bd166e885ffc656212672b88e83065ebbeb03db6aeaf991f63c9224",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:46:13.861908+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-70.png",
+      "addedAt": "2026-12-06T06:46:13.861942+00:00",
+      "addedOrder": 70,
+      "promptFile": "images/Theme/寫實人像-70.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000088c8206a6b3b17a8cfa254e",
+      "messageId": "b6058b1e-35be-4130-aee8-3dc2fa572091",
+      "promptMessageId": "bbb21249-b4a2-40c3-8e04-b0480761e809",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。no  black  border，no words",
+      "source": "https://chatgpt.com/backend-anon/share/6b150482-1778-83ee-a590-b3f1888ab28c/file/file_00000000088c8206a6b3b17a8cfa254e",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000030748206bd26a6bd9d5dbbcb"
+      ],
+      "bytes": 2164593,
+      "sha256": "1834a45d6c55ca6bbfddcf9ac3eeba01bfb6414ed8d9df9e62382ae9e11e4c5d",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-06T06:46:13.051522+00:00",
+      "status": "imported",
+      "image": "images/Theme/寫實人像-71.png",
+      "addedAt": "2026-12-06T06:46:13.861952+00:00",
+      "addedOrder": 71,
+      "promptFile": "images/Theme/寫實人像-71.md"
+    }
+  ]
+}

@@ -1,6 +1,166 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Theme",
+    "src": "images/Theme/寫實人像-85.png",
+    "hasDescription": true,
+    "title": "寫實人像-85",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-06T06:47:29.366538+00:00",
+    "addedOrder": 85
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-84.png",
+    "hasDescription": true,
+    "title": "寫實人像-84",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-06T06:47:29.366534+00:00",
+    "addedOrder": 84
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-83.png",
+    "hasDescription": true,
+    "title": "寫實人像-83",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-06T06:47:29.366526+00:00",
+    "addedOrder": 83
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-82.png",
+    "hasDescription": true,
+    "title": "寫實人像-82",
+    "width": 1089,
+    "height": 1445,
+    "addedAt": "2026-12-06T06:47:24.522814+00:00",
+    "addedOrder": 82
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-81.png",
+    "hasDescription": true,
+    "title": "寫實人像-81",
+    "width": 846,
+    "height": 1859,
+    "addedAt": "2026-12-06T06:47:00.058205+00:00",
+    "addedOrder": 81
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-80.png",
+    "hasDescription": true,
+    "title": "寫實人像-80",
+    "width": 845,
+    "height": 1860,
+    "addedAt": "2026-12-06T06:47:00.058201+00:00",
+    "addedOrder": 80
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-79.png",
+    "hasDescription": true,
+    "title": "寫實人像-79",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-06T06:47:00.058198+00:00",
+    "addedOrder": 79
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-78.png",
+    "hasDescription": true,
+    "title": "寫實人像-78",
+    "width": 972,
+    "height": 1619,
+    "addedAt": "2026-12-06T06:47:00.058195+00:00",
+    "addedOrder": 78
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-77.png",
+    "hasDescription": true,
+    "title": "寫實人像-77",
+    "width": 972,
+    "height": 1619,
+    "addedAt": "2026-12-06T06:47:00.058191+00:00",
+    "addedOrder": 77
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-76.png",
+    "hasDescription": true,
+    "title": "寫實人像-76",
+    "width": 1035,
+    "height": 1520,
+    "addedAt": "2026-12-06T06:47:00.058187+00:00",
+    "addedOrder": 76
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-75.png",
+    "hasDescription": true,
+    "title": "寫實人像-75",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-06T06:47:00.058181+00:00",
+    "addedOrder": 75
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-74.png",
+    "hasDescription": true,
+    "title": "寫實人像-74",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-06T06:47:00.058173+00:00",
+    "addedOrder": 74
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-73.png",
+    "hasDescription": true,
+    "title": "寫實人像-73",
+    "width": 845,
+    "height": 1862,
+    "addedAt": "2026-12-06T06:46:29.126357+00:00",
+    "addedOrder": 73
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-72.png",
+    "hasDescription": true,
+    "title": "寫實人像-72",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-06T06:46:29.126350+00:00",
+    "addedOrder": 72
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-71.png",
+    "hasDescription": true,
+    "title": "寫實人像-71",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-06T06:46:13.861952+00:00",
+    "addedOrder": 71
+  },
+  {
+    "category": "Theme",
+    "src": "images/Theme/寫實人像-70.png",
+    "hasDescription": true,
+    "title": "寫實人像-70",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-06T06:46:13.861942+00:00",
+    "addedOrder": 70
+  },
+  {
+    "category": "Theme",
     "src": "images/Theme/寫實人像-69.png",
     "hasDescription": true,
     "title": "寫實人像-69",
