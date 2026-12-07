@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16946d-06a0-83ee-821c-078978ac1322",
+  "shareId": "6b16946d-06a0-83ee-821c-078978ac1322",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "6fd0c05f74e8c0e7a74ea8362d3b8bc58bffa0c0caa48e59194b7dc2fd0f69ae",
+  "sourceFetchedAt": "2026-12-07T11:14:20.874761+00:00",
+  "taskId": "t_ed53181b48864cd59611",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000090a081fa8bc06f8b1929e3c2",
+      "messageId": "ac7da446-51fd-4352-89f7-e3d29e092541",
+      "promptMessageId": "0ed88e1e-eaae-4e34-a6f1-4bc225329e2a",
+      "prompt": "@生圖 日系唯美幻想 × 金輝失落聖殿 × 張臂踏浪奔跑\n兩件式深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16946d-06a0-83ee-821c-078978ac1322/file/file_0000000090a081fa8bc06f8b1929e3c2",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 3248721,
+      "sha256": "c5f2b18dddfe0b2a5373f8c2d7d0b1577def094ed808b059f6f4bd6f8fbab9a2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T11:14:23.527275+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-03.png",
+      "addedAt": "2026-12-07T11:14:23.527313+00:00",
+      "addedOrder": 3,
+      "promptFile": "images/Dress3/深V泳裝-03.md"
+    }
+  ]
+}

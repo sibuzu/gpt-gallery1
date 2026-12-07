@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b169586-2554-83ee-818e-1c7b8e1d6118",
+  "shareId": "6b169586-2554-83ee-818e-1c7b8e1d6118",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "fd6319b351fe7c2d50a043ac678e7acaa5795e8ea6f7ea15022341f21afefa83",
+  "sourceFetchedAt": "2026-12-07T11:18:56.854534+00:00",
+  "taskId": "t_67972d24fb794a1f8736",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000006f508211a16f7fb1728a964f",
+      "messageId": "f947fc05-9de3-4cf8-8e10-f4eca39d64fa",
+      "promptMessageId": "f949e90f-0070-4554-b56a-a50c015ace25",
+      "prompt": "@生圖 日系唯美幻想 × 霜月白梅庭園 × 仰身雙臂舒展\n兩件式繡花深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b169586-2554-83ee-818e-1c7b8e1d6118/file/file_000000006f508211a16f7fb1728a964f",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2829091,
+      "sha256": "30f9890403f7d47924be3ed8d28f0f7d185507875dcd638bce9e36c49e24d7aa",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T11:19:07.703284+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-06.png",
+      "addedAt": "2026-12-07T11:19:07.703317+00:00",
+      "addedOrder": 6,
+      "promptFile": "images/Dress3/深V泳裝-06.md"
+    }
+  ]
+}
