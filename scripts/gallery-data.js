@@ -1,16 +1,6 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-53.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-53",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:46:22.837802+00:00",
-    "addedOrder": 53
-  },
-  {
-    "category": "Dress3",
     "src": "images/Dress3/迪士尼公主-52.png",
     "hasDescription": true,
     "title": "迪士尼公主-52",
