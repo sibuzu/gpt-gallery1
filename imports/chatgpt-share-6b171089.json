@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b171089-204c-83e8-b660-fdfdaf8ffa9b",
+  "shareId": "6b171089-204c-83e8-b660-fdfdaf8ffa9b",
+  "title": "生成天使人像人體藝術",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "247a275eede712cf4c58923449dfd5162a2f16a3997ffcaec6c75c4eacce9626",
+  "sourceFetchedAt": "2026-12-07T20:02:15.113502+00:00",
+  "taskId": "t_5cc11c6e79884e1a8d56",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000002f348206b21086f16f4cace2",
+      "messageId": "6a8ffc7f-df5e-4e54-8136-4783816a7c04",
+      "promptMessageId": "66699744-c287-4fd6-ba9b-d43e5a3ce136",
+      "prompt": "A Light Celestial Ascended Angel Without Angel Wings and Halo. \n\n極深V泳裝。半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b171089-204c-83e8-b660-fdfdaf8ffa9b/file/file_000000002f348206b21086f16f4cace2",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2486314,
+      "sha256": "f05b731d4f2d820e49596123516b4c390cdbdcd7d1ccd77f9572c9bf0a2f20b3",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T20:02:17.613216+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-68.png",
+      "addedAt": "2026-12-07T20:02:17.613248+00:00",
+      "addedOrder": 68,
+      "promptFile": "images/Dress3/深V泳裝-68.md"
+    }
+  ]
+}

@@ -1,6 +1,146 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-80.png",
+    "hasDescription": true,
+    "title": "深V泳裝-80",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-07T20:37:44.417386+00:00",
+    "addedOrder": 80
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-79.png",
+    "hasDescription": true,
+    "title": "深V泳裝-79",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T20:36:18.883206+00:00",
+    "addedOrder": 79
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-78.png",
+    "hasDescription": true,
+    "title": "深V泳裝-78",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T20:34:53.551053+00:00",
+    "addedOrder": 78
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-77.png",
+    "hasDescription": true,
+    "title": "深V泳裝-77",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T20:27:11.647486+00:00",
+    "addedOrder": 77
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-76.png",
+    "hasDescription": true,
+    "title": "深V泳裝-76",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T20:22:44.318235+00:00",
+    "addedOrder": 76
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-75.png",
+    "hasDescription": true,
+    "title": "深V泳裝-75",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T20:20:49.834797+00:00",
+    "addedOrder": 75
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-74.png",
+    "hasDescription": true,
+    "title": "深V泳裝-74",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T20:19:19.823921+00:00",
+    "addedOrder": 74
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-73.png",
+    "hasDescription": true,
+    "title": "深V泳裝-73",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T20:17:51.245625+00:00",
+    "addedOrder": 73
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-72.png",
+    "hasDescription": true,
+    "title": "深V泳裝-72",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T20:14:12.339018+00:00",
+    "addedOrder": 72
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-71.png",
+    "hasDescription": true,
+    "title": "深V泳裝-71",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-07T20:10:39.533795+00:00",
+    "addedOrder": 71
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-70.png",
+    "hasDescription": true,
+    "title": "深V泳裝-70",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-07T20:08:26.648257+00:00",
+    "addedOrder": 70
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-69.png",
+    "hasDescription": true,
+    "title": "深V泳裝-69",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T20:04:52.519979+00:00",
+    "addedOrder": 69
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-68.png",
+    "hasDescription": true,
+    "title": "深V泳裝-68",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T20:02:17.613248+00:00",
+    "addedOrder": 68
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-54.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-54",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-07T19:57:18.982037+00:00",
+    "addedOrder": 54
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/迪士尼公主-52.png",
     "hasDescription": true,
     "title": "迪士尼公主-52",

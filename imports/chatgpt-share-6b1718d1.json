@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b1718d1-4e84-83e8-b225-72ccd856d1f4",
+  "shareId": "6b1718d1-4e84-83e8-b225-72ccd856d1f4",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "494ef1ec261d737242a43a26b39fc6ab164257dba4249725b43c8a9a8b295dee",
+  "sourceFetchedAt": "2026-12-07T20:37:41.856212+00:00",
+  "taskId": "t_c271e8ecf9984661b462",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e428820694f390c677a1c89e",
+      "messageId": "6c7711e9-42a3-42d9-8c0c-ac900b38c3ba",
+      "promptMessageId": "f11ec577-eaab-43e8-8369-f6c87c0eeace",
+      "prompt": "@生圖 日系唯美幻想 × 霧光精靈海岸 × 仰首伸掌接光\n極深V三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿.",
+      "source": "https://chatgpt.com/backend-anon/share/6b1718d1-4e84-83e8-b225-72ccd856d1f4/file/file_00000000e428820694f390c677a1c89e",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "bytes": 2532541,
+      "sha256": "dcaa34cd3d18292de8b8344c26ed5e0d4b4671a36ebe1df26c4d24c2b54276f6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T20:37:44.417353+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-80.png",
+      "addedAt": "2026-12-07T20:37:44.417386+00:00",
+      "addedOrder": 80,
+      "promptFile": "images/Dress3/深V泳裝-80.md"
+    }
+  ]
+}

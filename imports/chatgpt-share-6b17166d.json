@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b17166d-4544-83e8-9e08-c5f71ccf7593",
+  "shareId": "6b17166d-4544-83e8-9e08-c5f71ccf7593",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "cd0786b57b1abf29dea35ffd787afe0fe3c7ed22fbe78d7af6a006d2405dabf9",
+  "sourceFetchedAt": "2026-12-07T20:27:08.888861+00:00",
+  "taskId": "t_cde6f108acf44c8592bb",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000108c8206b795c749879080bb",
+      "messageId": "6b3f29a9-bcca-41b1-9408-b7d88eea1086",
+      "promptMessageId": "a3c29392-9263-4fdb-843f-70bd49c1489e",
+      "prompt": "@生圖 日系唯美幻想 × 永晝虹彩瀑布 × 展臂浮游水中\nA Dark Celestial Fallen Angel Without Angel Wings and Halo.\n 極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b17166d-4544-83e8-9e08-c5f71ccf7593/file/file_00000000108c8206b795c749879080bb",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2576036,
+      "sha256": "54ce9ce0b480f35cb668ed59f9e693dc0cb2e8ce5cf1697eab4dffeeae3809a9",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T20:27:11.647439+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-77.png",
+      "addedAt": "2026-12-07T20:27:11.647486+00:00",
+      "addedOrder": 77,
+      "promptFile": "images/Dress3/深V泳裝-77.md"
+    }
+  ]
+}
