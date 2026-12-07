@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b169d21-1974-83ec-82a2-570f448a81a9",
+  "shareId": "6b169d21-1974-83ec-82a2-570f448a81a9",
+  "title": "生成動畫人像提示",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "bbf787b65197fc849e8518acd38ee7a84d4a49835086e893ef89cf67f44bef21",
+  "sourceFetchedAt": "2026-12-07T11:51:50.889768+00:00",
+  "taskId": "t_ac40647cde4d4050a94e",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fb5882118a6377eb9608bd34",
+      "messageId": "913aa745-b06e-441b-819b-4ddc5acedf9d",
+      "promptMessageId": "2465e309-0daa-41a2-a4d0-de6675aa2101",
+      "prompt": "極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b169d21-1974-83ec-82a2-570f448a81a9/file/file_00000000fb5882118a6377eb9608bd34",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2243313,
+      "sha256": "17270848a2380872f672cd83ab40902aa9f6db41a6668764b33b9468c4adc4f2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T11:51:53.445648+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-25.png",
+      "addedAt": "2026-12-07T11:51:53.445705+00:00",
+      "addedOrder": 25,
+      "promptFile": "images/Dress3/深V泳裝-25.md"
+    }
+  ]
+}
