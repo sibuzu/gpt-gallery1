@@ -3,7 +3,7 @@
   "shareId": "6b16e6e4-3658-83ec-a89d-eb776c116192",
   "title": "不知火舞墮天使人體藝術",
   "category": "Dress3",
-  "basename": "迪士尼公主",
+  "basename": "深V泳裝",
   "sourceJsonSHA256": "9f94cc18eb3db3657eafb1134206614145f9a2d920f9a4bc8c0716258f456562",
   "sourceFetchedAt": "2026-12-07T17:04:16.860571+00:00",
   "taskId": "t_ddb3842f4bc2410eadd7",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T17:04:19.374322+00:00",
       "status": "imported",
-      "image": "images/Dress3/迪士尼公主-18.png",
+      "image": "images/Dress3/深V泳裝-65.png",
       "addedAt": "2026-12-07T17:04:19.374358+00:00",
       "addedOrder": 18,
-      "promptFile": "images/Dress3/迪士尼公主-18.md"
+      "promptFile": "images/Dress3/深V泳裝-65.md"
     }
   ]
 }

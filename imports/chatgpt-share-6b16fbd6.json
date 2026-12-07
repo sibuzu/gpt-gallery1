@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16fbd6-458c-83ee-a559-ad24c99671af",
+  "shareId": "6b16fbd6-458c-83ee-a559-ad24c99671af",
+  "title": "角色設計描述",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "afe60a7f3947601c8a8dc69b5330d24c79d5d0da2f308cbe7c9de8aad01a9988",
+  "sourceFetchedAt": "2026-12-07T18:34:10.948949+00:00",
+  "taskId": "t_5d81edcf5bfb4205be45",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000004f348206b0eca7ffecffe958",
+      "messageId": "5d30e989-6eef-4a44-b883-1cd4ff96fcc2",
+      "promptMessageId": "4c58f9b6-15e3-4f0d-8cc6-254ed4203b1d",
+      "prompt": "Pocahontas (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16fbd6-458c-83ee-a559-ad24c99671af/file/file_000000004f348206b0eca7ffecffe958",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2557978,
+      "sha256": "57d4c2129fe1d443a59fb3d5fec68dfcfedb5a7edd1b8dda14e16135b8c124a7",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:34:13.770252+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-29.png",
+      "addedAt": "2026-12-07T18:34:13.770279+00:00",
+      "addedOrder": 29,
+      "promptFile": "images/Dress3/迪士尼公主-29.md"
+    }
+  ]
+}

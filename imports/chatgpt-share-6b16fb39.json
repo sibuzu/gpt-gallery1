@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16fb39-c42c-83ee-b4ea-ebe8d0f3cccb",
+  "shareId": "6b16fb39-c42c-83ee-b4ea-ebe8d0f3cccb",
+  "title": "生成天使人像人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "070608a49ea78ad89ccbf83a9315b978913b7e2b4594547b1baab3def71d6bde",
+  "sourceFetchedAt": "2026-12-07T18:32:16.395478+00:00",
+  "taskId": "t_659e492180ed4c6ead15",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cf9082068f7543793e93dca5",
+      "messageId": "693597d1-2e8f-40c8-bcdd-fba9287f78f8",
+      "promptMessageId": "5f8f8f04-0165-4aee-a862-9d001d4eb150",
+      "prompt": "Jasmine (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16fb39-c42c-83ee-b4ea-ebe8d0f3cccb/file/file_00000000cf9082068f7543793e93dca5",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2457740,
+      "sha256": "10cb4e1127f0d5fb89b97ba3b3fcaee60a38744ddaac1879ef049fc610e78587",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:32:19.013358+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-28.png",
+      "addedAt": "2026-12-07T18:32:19.013390+00:00",
+      "addedOrder": 28,
+      "promptFile": "images/Dress3/迪士尼公主-28.md"
+    }
+  ]
+}
