@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b170ce1-2c3c-83ee-b6c7-d6a9861977fe",
+  "shareId": "6b170ce1-2c3c-83ee-b6c7-d6a9861977fe",
+  "title": "圖像生成描述",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "1b81ad95fd203dd64e26a1ed450a167fc25f110ed7ef2ad99452980fbfcd1770",
+  "sourceFetchedAt": "2026-12-07T19:46:19.874295+00:00",
+  "taskId": "t_344e2d367319459bbbeb",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000787c8206a2211bcc3d451dac",
+      "messageId": "cb44a14f-2fd5-4376-b53f-6f5802b6db72",
+      "promptMessageId": "af25e78a-3914-44c2-beb4-4567c47a1f23",
+      "prompt": "Ariel(adult) as a Light Celestial Ascended Angel Without Angel Wings and Holo. \n\n兩件式簡單紫羅蘭刺繡深V泳裝。半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b170ce1-2c3c-83ee-b6c7-d6a9861977fe/file/file_00000000787c8206a2211bcc3d451dac",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2287332,
+      "sha256": "7b2c5ba7c25b727620974b73b40c567319de6334ff056215ad1ae2d5fe48fc9a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:46:22.837753+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-52.png",
+      "addedAt": "2026-12-07T19:46:22.837793+00:00",
+      "addedOrder": 52,
+      "promptFile": "images/Dress3/迪士尼公主-52.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000f80882068927645cbfe3d4b0",
+      "messageId": "e8293fde-9e7d-4562-a7b0-c9e779b213e3",
+      "promptMessageId": "af25e78a-3914-44c2-beb4-4567c47a1f23",
+      "prompt": "Ariel(adult) as a Light Celestial Ascended Angel Without Angel Wings and Holo. \n\n兩件式簡單紫羅蘭刺繡深V泳裝。半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b170ce1-2c3c-83ee-b6c7-d6a9861977fe/file/file_00000000f80882068927645cbfe3d4b0",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2483839,
+      "sha256": "1668a2bb7fdfe86bba4f0d4740f31bca543e849e753ca1955f753399b8cb8ff2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:46:22.296537+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-53.png",
+      "addedAt": "2026-12-07T19:46:22.837802+00:00",
+      "addedOrder": 53,
+      "promptFile": "images/Dress3/迪士尼公主-53.md"
+    }
+  ]
+}
