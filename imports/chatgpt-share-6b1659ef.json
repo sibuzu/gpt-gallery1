@@ -3,7 +3,7 @@
   "shareId": "6b1659ef-3030-83e8-923f-2d6259846544",
   "title": "日系幻想人像描寫",
   "category": "Dress3",
-  "basename": "深V三角褲",
+  "basename": "深V旗袍",
   "sourceJsonSHA256": "4f426c21d81dc5671bb227a88c4a2e2fdd0dfffed5b740ea2bc0ab1edb6995ea",
   "sourceFetchedAt": "2026-12-07T07:02:32.360276+00:00",
   "taskId": "t_62b557f398e94adbaebf",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T07:02:36.152357+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V三角褲-10.png",
+      "image": "images/Dress3/深V旗袍-27.png",
       "addedAt": "2026-12-07T07:02:36.152412+00:00",
       "addedOrder": 23,
-      "promptFile": "images/Dress3/深V三角褲-10.md"
+      "promptFile": "images/Dress3/深V旗袍-27.md"
     }
   ]
 }

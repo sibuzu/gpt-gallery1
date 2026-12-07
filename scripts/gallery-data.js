@@ -1,6 +1,36 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V三角褲-45.png",
+    "hasDescription": true,
+    "title": "深V三角褲-45",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T10:26:49.182099+00:00",
+    "addedOrder": 45
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V三角褲-44.png",
+    "hasDescription": true,
+    "title": "深V三角褲-44",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T10:23:06.477783+00:00",
+    "addedOrder": 44
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V三角褲-43.png",
+    "hasDescription": true,
+    "title": "深V三角褲-43",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-07T10:19:00.624269+00:00",
+    "addedOrder": 43
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V三角褲-42.png",
     "hasDescription": true,
     "title": "深V三角褲-42",
@@ -351,9 +381,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V三角褲-10.png",
+    "src": "images/Dress3/深V旗袍-27.png",
     "hasDescription": true,
-    "title": "深V三角褲-10",
+    "title": "深V旗袍-27",
     "width": 1199,
     "height": 1312,
     "addedAt": "2026-12-07T07:02:36.152412+00:00",
