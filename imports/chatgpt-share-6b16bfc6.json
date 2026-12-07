@@ -3,7 +3,7 @@
   "shareId": "6b16bfc6-9aa8-83ee-b96b-9edfd7197785",
   "title": "生成角色提示詞",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "ff23173d7072944097ad2f8dad5acb5b43dab61a76cec1fa61b34e2897c9ad3b",
   "sourceFetchedAt": "2026-12-07T14:18:16.315904+00:00",
   "taskId": "t_e274c2b09b1547dbb058",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:18:18.931606+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-52.png",
+      "image": "images/Dress3/深V動漫-03.png",
       "addedAt": "2026-12-07T14:18:18.931649+00:00",
       "addedOrder": 52,
-      "promptFile": "images/Dress3/深V泳裝-52.md"
+      "promptFile": "images/Dress3/深V動漫-03.md"
     }
   ]
 }

@@ -21,7 +21,7 @@
   "boundary": {
     "index": 1,
     "sha256": "4c409da068c2a3c9dd6d7fb63a59397165b0c685ea5d05e294a687159a2c238e",
-    "duplicateOf": "images/Dress3/深V泳裝-62.png"
+    "duplicateOf": "images/Dress3/深V動漫-10.png"
   },
   "images": [
     {
@@ -38,7 +38,7 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T16:41:09.303970+00:00",
       "status": "duplicate_skipped",
-      "duplicateOf": "images/Dress3/深V泳裝-62.png"
+      "duplicateOf": "images/Dress3/深V動漫-10.png"
     }
   ]
 }

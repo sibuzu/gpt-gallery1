@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16fd8a-8768-83ee-8294-74fe61ec977c",
+  "shareId": "6b16fd8a-8768-83ee-8294-74fe61ec977c",
+  "title": "生成角色提示詞",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "c2a75f30a711198004edab24d6ebef7e1569b3b37af8d4ae8a11c511e1c98f05",
+  "sourceFetchedAt": "2026-12-07T18:41:54.980889+00:00",
+  "taskId": "t_dfeb01086bca4a1ba070",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000084b082069bf87d991146e9dc",
+      "messageId": "b42e6eb3-f304-45ca-bceb-8bd651155f07",
+      "promptMessageId": "e3b60502-9ea4-4600-8cb9-2891c7a24fd7",
+      "prompt": "@生圖 Merida (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16fd8a-8768-83ee-8294-74fe61ec977c/file/file_0000000084b082069bf87d991146e9dc",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2421075,
+      "sha256": "ebc6454a8278f83e95b559561f2f0cc5c76594567467e793a268248aa623fd6b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:41:57.404669+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-33.png",
+      "addedAt": "2026-12-07T18:41:57.404699+00:00",
+      "addedOrder": 33,
+      "promptFile": "images/Dress3/迪士尼公主-33.md"
+    }
+  ]
+}

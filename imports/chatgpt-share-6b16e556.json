@@ -3,7 +3,7 @@
   "shareId": "6b16e556-d7e0-83ee-9945-a9fabfd769ae",
   "title": "月野兔角色描述",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "45362f04dce868558e941f54a0dcd12ed4a6a979cdfe9ebabfdc79a9b260c2d4",
   "sourceFetchedAt": "2026-12-07T16:57:36.620119+00:00",
   "taskId": "t_e017e8d758504938856b",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T16:57:39.070543+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-64.png",
+      "image": "images/Dress3/深V動漫-12.png",
       "addedAt": "2026-12-07T16:57:39.070582+00:00",
       "addedOrder": 17,
-      "promptFile": "images/Dress3/深V泳裝-64.md"
+      "promptFile": "images/Dress3/深V動漫-12.md"
     }
   ]
 }

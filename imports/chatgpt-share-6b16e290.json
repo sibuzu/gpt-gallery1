@@ -3,7 +3,7 @@
   "shareId": "6b16e290-e1dc-83ec-87d2-1284e3c85e5d",
   "title": "Ariel海底夢幻人像",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "474df141e7d0c913e7c0c896999b26a7653811799d297040a85071a842ba5bc0",
   "sourceFetchedAt": "2026-12-07T16:45:55.655224+00:00",
   "taskId": "t_ef87d146b48c42c4b31e",
@@ -59,10 +59,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T16:45:58.180316+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-63.png",
+      "image": "images/Dress3/深V動漫-11.png",
       "addedAt": "2026-12-07T16:45:58.180358+00:00",
       "addedOrder": 15,
-      "promptFile": "images/Dress3/深V泳裝-63.md"
+      "promptFile": "images/Dress3/深V動漫-11.md"
     }
   ]
 }

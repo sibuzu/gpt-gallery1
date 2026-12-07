@@ -3,7 +3,7 @@
   "shareId": "6b16d400-7f74-83ee-9f22-1cc88e4b67fd",
   "title": "珊璞天使武術人像",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "5b76a517420e0b9701b7a9e5500e86a6f8af26c2927e2872043db0d1a39f4327",
   "sourceFetchedAt": "2026-12-07T15:43:45.096766+00:00",
   "taskId": "t_76c2a97e56ea4e849e09",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T15:43:47.571072+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-59.png",
+      "image": "images/Dress3/深V動漫-07.png",
       "addedAt": "2026-12-07T15:43:47.571121+00:00",
       "addedOrder": 11,
-      "promptFile": "images/Dress3/深V泳裝-59.md"
+      "promptFile": "images/Dress3/深V動漫-07.md"
     }
   ]
 }

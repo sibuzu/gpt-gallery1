@@ -3,7 +3,7 @@
   "shareId": "6b16c4b7-05e0-83ec-843e-23675a81913d",
   "title": "設計角色人體藝術姿態",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "迪士尼公主",
   "sourceJsonSHA256": "54b6df1aa355b1effff1d2f6ee688fc8be750f57d5eea0a6773717a29492a5c8",
   "sourceFetchedAt": "2026-12-07T14:38:30.327476+00:00",
   "taskId": "t_f0c150b5e59c43dc891f",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:38:32.780122+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-56.png",
+      "image": "images/Dress3/迪士尼公主-32.png",
       "addedAt": "2026-12-07T14:38:32.780164+00:00",
       "addedOrder": 56,
-      "promptFile": "images/Dress3/深V泳裝-56.md"
+      "promptFile": "images/Dress3/迪士尼公主-32.md"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "shareId": "6b16c396-c804-83ec-b1c7-b2b015350d8a",
   "title": "灰姑娘天使人像生成",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "迪士尼公主",
   "sourceJsonSHA256": "c2dd15f9d5b0cd3c9693fc8768423608d11ed528613dbb6dee9fbd790052392c",
   "sourceFetchedAt": "2026-12-07T14:34:41.712807+00:00",
   "taskId": "t_6c371a99c4e04791ba8c",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:34:47.047315+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-55.png",
+      "image": "images/Dress3/迪士尼公主-31.png",
       "addedAt": "2026-12-07T14:34:47.047367+00:00",
       "addedOrder": 55,
-      "promptFile": "images/Dress3/深V泳裝-55.md"
+      "promptFile": "images/Dress3/迪士尼公主-31.md"
     }
   ]
 }

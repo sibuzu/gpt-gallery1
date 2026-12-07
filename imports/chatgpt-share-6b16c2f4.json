@@ -3,7 +3,7 @@
   "shareId": "6b16c2f4-1a7c-83ee-9f18-6cf790dee174",
   "title": "生成角色圖像",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "06c35bc6838c6dd1a1d232666e3e3192792691ee7e661ed968a657a0fb8d5b48",
   "sourceFetchedAt": "2026-12-07T14:34:41.224916+00:00",
   "taskId": "t_6c371a99c4e04791ba8c",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:34:44.234493+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-54.png",
+      "image": "images/Dress3/深V動漫-05.png",
       "addedAt": "2026-12-07T14:34:44.234528+00:00",
       "addedOrder": 54,
-      "promptFile": "images/Dress3/深V泳裝-54.md"
+      "promptFile": "images/Dress3/深V動漫-05.md"
     }
   ]
 }

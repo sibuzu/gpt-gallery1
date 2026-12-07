@@ -3,7 +3,7 @@
   "shareId": "6b16d6e2-78c0-83e8-a31f-ea542d50ed3d",
   "title": "生成珊璞天使人像人體藝術",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "553d99cbfa91cbb50d6302be76dbb4054fe9248db43dcac252fedcff244b499e",
   "sourceFetchedAt": "2026-12-07T15:57:04.210748+00:00",
   "taskId": "t_576954717a3b4a46b497",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T15:57:06.691015+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-62.png",
+      "image": "images/Dress3/深V動漫-10.png",
       "addedAt": "2026-12-07T15:57:06.691055+00:00",
       "addedOrder": 14,
-      "promptFile": "images/Dress3/深V泳裝-62.md"
+      "promptFile": "images/Dress3/深V動漫-10.md"
     }
   ]
 }

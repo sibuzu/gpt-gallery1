@@ -3,7 +3,7 @@
   "shareId": "6b16c082-8ee0-83e8-97e9-c27454328532",
   "title": "角色形象描述",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "深V動漫",
   "sourceJsonSHA256": "f8570c571a476d5d44388dd0168ec95fcb5008627c77b44ade2d990855113b36",
   "sourceFetchedAt": "2026-12-07T14:20:36.169903+00:00",
   "taskId": "t_e3918e337d094467ad04",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:20:38.967085+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-53.png",
+      "image": "images/Dress3/深V動漫-04.png",
       "addedAt": "2026-12-07T14:20:38.967112+00:00",
       "addedOrder": 53,
-      "promptFile": "images/Dress3/深V泳裝-53.md"
+      "promptFile": "images/Dress3/深V動漫-04.md"
     }
   ]
 }
