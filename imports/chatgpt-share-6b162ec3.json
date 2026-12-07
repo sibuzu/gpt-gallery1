@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b162ec3-c4dc-83ec-a562-583c65bfc49d",
+  "shareId": "6b162ec3-c4dc-83ec-a562-583c65bfc49d",
+  "title": "生成人像提示詞",
+  "category": "Dress",
+  "basename": "深V束身連體",
+  "sourceJsonSHA256": "b0726a82d56e744868089f59960bd83c92d55cbdd70d10c1725a2f4f9071acb1",
+  "sourceFetchedAt": "2026-12-07T04:00:11.141390+00:00",
+  "taskId": "t_916634ddba864d1c9e5d",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000010a082068620a2710783861d",
+      "messageId": "0ca2989f-12b3-443b-b076-6e89503074bf",
+      "promptMessageId": "bbb2106b-af00-4fb6-94c2-c9e03de6a43a",
+      "prompt": "成人版 ヨル・フォージャー，露肩深V束身連體衣，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。原世界場景。",
+      "source": "https://chatgpt.com/backend-anon/share/6b162ec3-c4dc-83ec-a562-583c65bfc49d/file/file_0000000010a082068620a2710783861d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2201463,
+      "sha256": "445f439cc077bf43905b9338a9b56e3f0846605f9c326645275aa14b1dd2edf7",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T04:00:14.804625+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-40.png",
+      "addedAt": "2026-12-07T04:00:14.804660+00:00",
+      "addedOrder": 40,
+      "promptFile": "images/Dress/深V束身連體-40.md"
+    }
+  ]
+}

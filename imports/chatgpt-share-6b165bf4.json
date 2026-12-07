@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b165bf4-1454-83ec-890f-61be31a5e869",
+  "shareId": "6b165bf4-1454-83ec-890f-61be31a5e869",
+  "title": "日系唯美幻想人體藝術",
+  "category": "Dress3",
+  "basename": "深V旗袍",
+  "sourceJsonSHA256": "3128f8a9acd3e8b8490170578692a30dc6802d2c511d41e15db07607af55616a",
+  "sourceFetchedAt": "2026-12-07T07:12:35.816591+00:00",
+  "taskId": "t_2da8f4d7898a419a9c37",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000005dac82119108c497ae1c574e",
+      "messageId": "541dcd1d-67d2-44bb-9230-fbc67fa35473",
+      "promptMessageId": "abfbc5be-3af2-4782-93bd-3ad7e8faa929",
+      "prompt": "日系唯美幻想 × 星空遺忘古城 × 閉眼感受微風\n雪紡極深V低胸短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b165bf4-1454-83ec-890f-61be31a5e869/file/file_000000005dac82119108c497ae1c574e",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2679389,
+      "sha256": "3e7a1cefced6ec71f2c0a79f6036eeb8cca08662694c3ee830cdaee3473a27ff",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T07:12:39.671770+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V旗袍-25.png",
+      "addedAt": "2026-12-07T07:12:39.671795+00:00",
+      "addedOrder": 25,
+      "promptFile": "images/Dress3/深V旗袍-25.md"
+    }
+  ]
+}

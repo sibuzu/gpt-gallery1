@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b162b63-d95c-83e8-bf76-b49d49998d64",
+  "shareId": "6b162b63-d95c-83e8-bf76-b49d49998d64",
+  "title": "日系動畫人像人體藝術",
+  "category": "Dress",
+  "basename": "深V束身連體",
+  "sourceJsonSHA256": "2c9b6544714c48b4d286332233e7dfd235769803a9f7432c1fddb2a0b0c0d7ae",
+  "sourceFetchedAt": "2026-12-07T03:44:57.841733+00:00",
+  "taskId": "t_0b1cc3cd9e1444a49945",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000589881fab6d587f19631dc0c",
+      "messageId": "5b49884d-5682-450e-8dd9-e6bae685b3b3",
+      "promptMessageId": "8de60624-ac34-49bb-b63a-04c1414dc9e2",
+      "prompt": "露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。背靠白墙，坐在深棕色的木地板上。",
+      "source": "https://chatgpt.com/backend-anon/share/6b162b63-d95c-83e8-bf76-b49d49998d64/file/file_00000000589881fab6d587f19631dc0c",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2193977,
+      "sha256": "8e17e29af7d5e1aa67c7cdfc4249d506b4c14ed6ef3e6d489932bb1b1d949fb2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T03:45:01.800995+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-01.png",
+      "addedAt": "2026-12-07T03:45:01.801020+00:00",
+      "addedOrder": 1,
+      "promptFile": "images/Dress/深V束身連體-01.md"
+    }
+  ]
+}

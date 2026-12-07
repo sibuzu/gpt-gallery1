@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b164bec-3014-83ee-8c16-c7d50e7436a1",
+  "shareId": "6b164bec-3014-83ee-8c16-c7d50e7436a1",
+  "title": "日系幻想人像描述",
+  "category": "Dress1",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "7020327d8f5bd5ff95c17b890ed83436b3b721199c93e32b2496d5c0fb0fc515",
+  "sourceFetchedAt": "2026-12-07T06:03:29.591042+00:00",
+  "taskId": "t_dd2f824698da4867830b",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000006f7482118177c2e7ec977824",
+      "messageId": "fa969877-57e3-4dfe-9c61-7d44a7e32d77",
+      "promptMessageId": "5c1a9fb2-bfab-4d5b-aedf-df774a486d1c",
+      "prompt": "日系唯美幻想 × 煙雨江南古巷 × 輕扶耳側長髮\n白色雪紡極深V低胸短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164bec-3014-83ee-8c16-c7d50e7436a1/file/file_000000006f7482118177c2e7ec977824",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2564087,
+      "sha256": "69b77a954dc23ca36aff709e6dbe1ab9ea594ab94680be26702323b05f51ced5",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T06:03:34.507457+00:00",
+      "status": "imported",
+      "image": "images/Dress1/深V幻想-44.png",
+      "addedAt": "2026-12-07T06:03:34.507489+00:00",
+      "addedOrder": 44,
+      "promptFile": "images/Dress1/深V幻想-44.md"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b163df8-5580-83ee-8719-a6db42a4fa1c",
+  "shareId": "6b163df8-5580-83ee-8719-a6db42a4fa1c",
+  "title": "日系幻想提示詞",
+  "category": "Dress",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "d235c3937fccefc2e9693fd1d399ebc254ebdf542a0a3a94adfcdb6ebf93850e",
+  "sourceFetchedAt": "2026-12-07T05:04:42.754842+00:00",
+  "taskId": "t_29db527bffea4701960f",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e2788211944103786dbc60bc",
+      "messageId": "5df7bdaf-3446-43b7-a9ec-0aa37abefb67",
+      "promptMessageId": "70127e29-ecab-45ac-ba55-c006ed8e0bdc",
+      "prompt": "日系唯美幻想 × 永夜冰雪王國 × 伸手接住雪花\n主角風格露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b163df8-5580-83ee-8719-a6db42a4fa1c/file/file_00000000e2788211944103786dbc60bc",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2965814,
+      "sha256": "2a059ee7a3939bda2c40c465f90c33f5b9996ed646f3017cd88057476bb867c2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:04:51.134539+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V幻想-20.png",
+      "addedAt": "2026-12-07T05:04:51.134583+00:00",
+      "addedOrder": 20,
+      "promptFile": "images/Dress/深V幻想-20.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000635c8211a3a1c0292371a8b5",
+      "messageId": "f2bcbe94-91b9-4332-b0eb-60fe2228d29f",
+      "promptMessageId": "88a8da7c-32bc-438f-befa-69088b4cbf06",
+      "prompt": "日系唯美幻想 × 冰川幽藍洞穴 × 跳躍濺起水花\n主角風格露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b163df8-5580-83ee-8719-a6db42a4fa1c/file/file_00000000635c8211a3a1c0292371a8b5",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3073916,
+      "sha256": "aec4e40ec153cd22cf59274442dfabd50f13c77091fc2bc95c45d53b223aa09d",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:04:50.218808+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V幻想-21.png",
+      "addedAt": "2026-12-07T05:04:51.134592+00:00",
+      "addedOrder": 21,
+      "promptFile": "images/Dress/深V幻想-21.md"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b16496a-d7c8-83ee-88ce-86ed6f56166c",
+  "shareId": "6b16496a-d7c8-83ee-88ce-86ed6f56166c",
+  "title": "日系幻想人像描述",
+  "category": "Dress2",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "45386387e62479fe661f29996c4287738565e0de45c78d1338bf2250a5116ca2",
+  "sourceFetchedAt": "2026-12-07T05:52:43.955367+00:00",
+  "taskId": "t_b47858648ec44c9cbc9c",
+  "selection": "last generated image only; restriction applies to this link only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000027a481fa8ffef0c31de17fec",
+      "messageId": "455476f1-f839-42f1-b76b-ad9f926b2397",
+      "promptMessageId": "634383ab-2934-40e9-be41-8094ba7530df",
+      "prompt": "日系唯美幻想 × 永夜冰雪王國 × 俯身拾起貝殼\n白色雪紡深V露腹迷你裙，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16496a-d7c8-83ee-88ce-86ed6f56166c/file/file_0000000027a481fa8ffef0c31de17fec",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000000180821186e1f4c428798e01",
+      "messageId": "f956cd25-25f0-4340-8445-0e0a6c47186b",
+      "promptMessageId": "634383ab-2934-40e9-be41-8094ba7530df",
+      "prompt": "日系唯美幻想 × 永夜冰雪王國 × 俯身拾起貝殼\n白色雪紡深V露腹迷你裙，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16496a-d7c8-83ee-88ce-86ed6f56166c/file/file_000000000180821186e1f4c428798e01",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2736854,
+      "sha256": "94474fb560aa82cc6bfe585777f11472dfeff3132e12f300234e5ff8f8c73bc7",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:52:45.358151+00:00",
+      "status": "imported",
+      "image": "images/Dress2/深V幻想-39.png",
+      "addedAt": "2026-12-07T05:52:45.379856+00:00",
+      "addedOrder": 39,
+      "promptFile": "images/Dress2/深V幻想-39.md"
+    }
+  ]
+}

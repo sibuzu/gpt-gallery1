@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b167718-1d54-83ee-92de-2b8affb5dcd8",
+  "shareId": "6b167718-1d54-83ee-92de-2b8affb5dcd8",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V三角褲",
+  "sourceJsonSHA256": "57b3300d7ef364c0457029d9c50ae86bfd59d267ff803f56cb1707872b657756",
+  "sourceFetchedAt": "2026-12-07T09:07:28.010966+00:00",
+  "taskId": "t_0e93f46b961e48db9fc8",
+  "selection": "explicit selection: second generated image only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000000d8c8211bc4b787817b415a5",
+      "messageId": "37c07b23-c83d-4c96-ba53-f5056ef13874",
+      "promptMessageId": "350bb00c-4f12-464e-a93e-4935a0591ffd",
+      "prompt": "@生圖 日系唯美幻想 × 蝶影幻彩花谷 × 抱膝安靜發呆\n深V兩截迷你三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b167718-1d54-83ee-92de-2b8affb5dcd8/file/file_000000000d8c8211bc4b787817b415a5",
+      "declaredWidth": 1217,
+      "declaredHeight": 1292,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ec008211a45a5e491278639a",
+      "messageId": "7cd6e00d-c428-4639-aaf2-d4e11af9680f",
+      "promptMessageId": "350bb00c-4f12-464e-a93e-4935a0591ffd",
+      "prompt": "@生圖 日系唯美幻想 × 蝶影幻彩花谷 × 抱膝安靜發呆\n深V兩截迷你三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b167718-1d54-83ee-92de-2b8affb5dcd8/file/file_00000000ec008211a45a5e491278639a",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "bytes": 2907839,
+      "sha256": "1e7f81178b6264e9a004756994977fdc72a29ddeff394d5210b5060b967e45b6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T09:07:32.364839+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V三角褲-24.png",
+      "addedAt": "2026-12-07T09:07:32.364881+00:00",
+      "addedOrder": 40,
+      "promptFile": "images/Dress3/深V三角褲-24.md"
+    }
+  ]
+}

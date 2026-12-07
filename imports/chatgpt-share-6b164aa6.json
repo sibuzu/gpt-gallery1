@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b164aa6-1f78-83ee-916e-4f44e96eb532",
+  "shareId": "6b164aa6-1f78-83ee-916e-4f44e96eb532",
+  "title": "日系幻想人像生成",
+  "category": "Dress2",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "488b4f840b2334deab4e97a46e7cea5ce503709f43c8bfaa31f9995b11e57dae",
+  "sourceFetchedAt": "2026-12-07T05:57:36.001055+00:00",
+  "taskId": "t_f35681a3aa614cd6bfa7",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fe3081faa3c329d0cec44b6b",
+      "messageId": "0456f037-515b-4ddd-b1b1-dd7e7ed43406",
+      "promptMessageId": "f3cdd7a6-2d10-496f-b9d5-8b9132affd9e",
+      "prompt": "日系唯美幻想 × 星夜沙漠綠洲 × 輕輕晃動雙腳\n白色雪紡深V露腹迷你裙，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164aa6-1f78-83ee-916e-4f44e96eb532/file/file_00000000fe3081faa3c329d0cec44b6b",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2725319,
+      "sha256": "7dfd17ac89911ade9e47198a2acf9a9b527ea529adfdd6f14229300c6c9126cd",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:57:40.060393+00:00",
+      "status": "imported",
+      "image": "images/Dress2/深V幻想-42.png",
+      "addedAt": "2026-12-07T05:57:40.060419+00:00",
+      "addedOrder": 42,
+      "promptFile": "images/Dress2/深V幻想-42.md"
+    }
+  ]
+}

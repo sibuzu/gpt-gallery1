@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b162c33-294c-83ec-a03a-d8c87c6aaf5f",
+  "shareId": "6b162c33-294c-83ec-a03a-d8c87c6aaf5f",
+  "title": "Manga Portrait Description",
+  "category": "Dress",
+  "basename": "深V束身連體",
+  "sourceJsonSHA256": "e9569e3fbae240554452e812ee62266eca45bed64ab1b905c7cf61e8cb9d8c43",
+  "sourceFetchedAt": "2026-12-07T03:47:25.700514+00:00",
+  "taskId": "t_991a2c0b2fb84e7a8147",
+  "selection": "last generated image only; restriction applies to this link only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000032648206883a56bd26d0d2d7",
+      "messageId": "d67ae820-8b9d-43ea-93c5-75a3b88ba24e",
+      "promptMessageId": "bbb21d12-f076-418f-a579-580ccd6ca07e",
+      "prompt": "masterpiece, best quality, black and white manga illustration, monochrome, grayscale, adult woman, long straight black hair, glossy hair highlights, uneven bangs, extreme close-up portrait, face filling the frame, slightly tilted head, half-lidded eyes, thick eyelashes, heavily flushed cheeks, diagonal blush lines, slightly parted glossy lips, small sweat droplets, dreamy expression, direct eye contact, detailed facial features, delicate lineart, bold black ink, high contrast, manga screentone shading, soft stippling, floating heart symbols, handwritten Japanese sound effects, dramatic perspective, authentic Japanese manga panel aesthetic, vertical composition.\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b162c33-294c-83ec-a03a-d8c87c6aaf5f/file/file_0000000032648206883a56bd26d0d2d7",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000001ca08206a674336d3528de2c",
+      "messageId": "3c80ada2-fca8-4291-8203-ca8b390424ac",
+      "promptMessageId": "bbb210ae-2a09-4635-a2cf-7b1b5ac6589e",
+      "prompt": "半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b162c33-294c-83ec-a03a-d8c87c6aaf5f/file/file_000000001ca08206a674336d3528de2c",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2526186,
+      "sha256": "d878532e89667d518376061fdf58c34e85080fb1d2c19b20029d248e9de4f0de",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T03:47:48.269898+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-04.png",
+      "addedAt": "2026-12-07T03:47:48.290775+00:00",
+      "addedOrder": 4,
+      "promptFile": "images/Dress/深V束身連體-04.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16457f-c218-83ee-bb32-a91f3a268b6c",
+  "shareId": "6b16457f-c218-83ee-bb32-a91f3a268b6c",
+  "title": "日系唯美幻想人體藝術",
+  "category": "Dress2",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "a394d83c9c49b5adc5a6539dd5328635f7f5b1f65b91075d9cc072f1e926f447",
+  "sourceFetchedAt": "2026-12-07T05:36:37.368611+00:00",
+  "taskId": "t_da0e6c53435243a68a40",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d05c8211801b5d139d3c0a13",
+      "messageId": "5467d483-94be-4ffa-ba4b-16c980b692c6",
+      "promptMessageId": "6d391ac5-3664-4d54-9840-5820b36dd8e8",
+      "prompt": "日系唯美幻想 × 雨夜街角咖啡 × 伸手接住雪花\n白色雪紡露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16457f-c218-83ee-bb32-a91f3a268b6c/file/file_00000000d05c8211801b5d139d3c0a13",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2765759,
+      "sha256": "de8d95576b1420ffd8450e8662317855504641650c18edc4f2023496def9c5ae",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:36:52.916062+00:00",
+      "status": "imported",
+      "image": "images/Dress2/深V幻想-37.png",
+      "addedAt": "2026-12-07T05:36:52.916103+00:00",
+      "addedOrder": 37,
+      "promptFile": "images/Dress2/深V幻想-37.md"
+    }
+  ]
+}

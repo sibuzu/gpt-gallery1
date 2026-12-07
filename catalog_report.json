@@ -1,0 +1,25 @@
+{
+  "total_categorized": 1051,
+  "category_counts": {
+    "Dress3": 49,
+    "Dress2": 505,
+    "Dress1": 497
+  },
+  "skipped": [
+    {
+      "path": "images/Dress1/迷你裙k-01.png",
+      "duplicate_of": "images/Dress1/迷你裙g-01.png",
+      "reason": "duplicate_hash"
+    },
+    {
+      "path": "images/Dress2/金碧宮廷佳人-41.png",
+      "duplicate_of": "images/Dress2/金碧宮廷佳人-39.png",
+      "reason": "duplicate_hash"
+    },
+    {
+      "path": "images/Dress2/金碧宮廷佳人-47.png",
+      "duplicate_of": "images/Dress2/金碧宮廷佳人-45.png",
+      "reason": "duplicate_hash"
+    }
+  ]
+}

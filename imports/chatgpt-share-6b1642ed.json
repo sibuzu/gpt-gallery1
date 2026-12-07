@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b1642ed-f42c-83ec-99e0-a91716fa035c",
+  "shareId": "6b1642ed-f42c-83ec-99e0-a91716fa035c",
+  "title": "白色雪紡人像 նկար?",
+  "category": "Dress",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "010a82df25cc280c16645fa532fd9ce7fef0478e10f5fe134b54eda6b931b55f",
+  "sourceFetchedAt": "2026-12-07T05:24:41.181291+00:00",
+  "taskId": "t_a11181588bf0441f9c5e",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000004b088211abdec081e0bc5ea3",
+      "messageId": "3b716e07-594c-4158-b026-fb26c6e005f7",
+      "promptMessageId": "43d215b2-2dec-4656-b01b-c03d6b0392d6",
+      "prompt": "**白色雪紡露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b1642ed-f42c-83ec-99e0-a91716fa035c/file/file_000000004b088211abdec081e0bc5ea3",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2223077,
+      "sha256": "3955df023a9f8b2305a084f0134f19001ed9445da54655f13d86ff27aaea36dd",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:24:46.947725+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V幻想-32.png",
+      "addedAt": "2026-12-07T05:24:46.947771+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress/深V幻想-32.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000003b1082118c8440d74a3d694f",
+      "messageId": "86d81be9-6254-482e-86e5-c9ab9ee94934",
+      "promptMessageId": "43d215b2-2dec-4656-b01b-c03d6b0392d6",
+      "prompt": "**白色雪紡露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b1642ed-f42c-83ec-99e0-a91716fa035c/file/file_000000003b1082118c8440d74a3d694f",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2244435,
+      "sha256": "60242dc7d70dff74fc9fc1b75862ed69a923b34d1ef0a38146c5b9e6073fd7df",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:24:45.483181+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V幻想-33.png",
+      "addedAt": "2026-12-07T05:24:46.947780+00:00",
+      "addedOrder": 33,
+      "promptFile": "images/Dress/深V幻想-33.md"
+    }
+  ]
+}

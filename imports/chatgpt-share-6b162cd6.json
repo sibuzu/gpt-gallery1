@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b162cd6-849c-83ee-b8f1-b0f4cca3de9c",
+  "shareId": "6b162cd6-849c-83ee-b8f1-b0f4cca3de9c",
+  "title": "成人版角色圖像生成",
+  "category": "Dress",
+  "basename": "深V束身連體",
+  "sourceJsonSHA256": "80f63b8ab62e1dc04d00ee5871dd11692987c858b55f027903d65ef057493624",
+  "sourceFetchedAt": "2026-12-07T03:50:19.847096+00:00",
+  "taskId": "t_991a2c0b2fb84e7a8147",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e6008206b28a2b0392a9b051",
+      "messageId": "f013f264-56de-4650-a73e-d71ef5c2e529",
+      "promptMessageId": "bbb21ce5-1135-4644-9aaa-e3ca517bcc59",
+      "prompt": "成人版 栗花落カナヲ，露肩極深V束身連體衣，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。原世界場景。原角色代表性動作。",
+      "source": "https://chatgpt.com/backend-anon/share/6b162cd6-849c-83ee-b8f1-b0f4cca3de9c/file/file_00000000e6008206b28a2b0392a9b051",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2540025,
+      "sha256": "068d6a02329222dd7ceac2e5b29e7cc5849cbea7d5b91cc2033c1c2ba4cda6b2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T03:50:25.789278+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-13.png",
+      "addedAt": "2026-12-07T03:50:25.789314+00:00",
+      "addedOrder": 13,
+      "promptFile": "images/Dress/深V束身連體-13.md"
+    }
+  ]
+}

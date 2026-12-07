@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b164e78-4288-83ee-82ac-5e1702dd31b5",
+  "shareId": "6b164e78-4288-83ee-82ac-5e1702dd31b5",
+  "title": "日系幻想場景描寫",
+  "category": "Dress3",
+  "basename": "深V旗袍",
+  "sourceJsonSHA256": "85c22ee34c70821fd6787ec4d7faab1b576d20a60463b3a8f28a07c1af1b5bea",
+  "sourceFetchedAt": "2026-12-07T06:16:29.490254+00:00",
+  "taskId": "t_e21dc368a0014829a2ff",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d724821199b7ea0ba241257a",
+      "messageId": "107a7240-6091-4660-9113-f24c0c0b41e9",
+      "promptMessageId": "0766dd51-1000-4575-9bcc-42f3ff4f9f4f",
+      "prompt": "日系唯美幻想 × 迷霧森林遺跡 × 緩步走入迷霧\n白色雪紡極深V低胸短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164e78-4288-83ee-82ac-5e1702dd31b5/file/file_00000000d724821199b7ea0ba241257a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2513924,
+      "sha256": "c8fbade6e527550c2c0a0b3eb5c2a173697e261904e556d375d4b93f2377e14a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T06:16:36.022687+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V旗袍-03.png",
+      "addedAt": "2026-12-07T06:16:36.022718+00:00",
+      "addedOrder": 3,
+      "promptFile": "images/Dress3/深V旗袍-03.md"
+    }
+  ]
+}

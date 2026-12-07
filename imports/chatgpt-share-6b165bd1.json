@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b165bd1-eeb0-83ee-918a-41dcc35175e0",
+  "shareId": "6b165bd1-eeb0-83ee-918a-41dcc35175e0",
+  "title": "唯美幻想人像生成",
+  "category": "Dress3",
+  "basename": "深V旗袍",
+  "sourceJsonSHA256": "533d73cfff9c8f0f2e449b0cd2c76e73becf1ceea24fa1ecbe1d402216adc84f",
+  "sourceFetchedAt": "2026-12-07T07:11:01.091331+00:00",
+  "taskId": "t_54704f359b264de39cee",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000374c82118fdf5a3851d281da",
+      "messageId": "eddb9004-158d-446b-b6d0-c518de4901a3",
+      "promptMessageId": "7f4b0a8b-2867-4c48-8161-d15b649ab1a0",
+      "prompt": "日系唯美幻想 × 永夜冰雪王國 × 輕輕晃動雙腳\n雪紡極深V低胸短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b165bd1-eeb0-83ee-918a-41dcc35175e0/file/file_00000000374c82118fdf5a3851d281da",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2565715,
+      "sha256": "ad0747dc3d1ee58657236dd4213a2d8db90f9e85ba2b2dfa6d460974bb4e53c1",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T07:11:07.562968+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V旗袍-24.png",
+      "addedAt": "2026-12-07T07:11:07.562998+00:00",
+      "addedOrder": 24,
+      "promptFile": "images/Dress3/深V旗袍-24.md"
+    }
+  ]
+}

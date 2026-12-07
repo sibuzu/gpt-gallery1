@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b0d2aab-0ba8-83ee-a7af-bc7a784bc429",
+  "shareId": "6b0d2aab-0ba8-83ee-a7af-bc7a784bc429",
+  "title": "水晶螺旋迷你裙人體藝術",
+  "category": "Dress",
+  "basename": "水晶幻彩",
+  "sourceJsonSHA256": "a228cb14e99d47583f67a2f6be40e96f07129417ffec94f1aba47d407e368aed",
+  "sourceFetchedAt": "2026-11-30T08:18:57.741499+00:00",
+  "taskId": "t_b3dbb71042154409a697",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000009e508211a2910d6e86361d4b",
+      "messageId": "5a53c874-6958-4341-b15c-3d4a8443d05f",
+      "promptMessageId": "e91b219f-5baf-4ab6-93bd-788dea23e894",
+      "prompt": "亞洲東方成年經女性，\n\n水晶螺旋幻彩迷你裙時裝✨\n以分形幾何打造層層延伸的璀璨藝術，\n讓水晶螺旋綻放高級華麗的閃耀光芒。\n\n簡約不失時尚，每一道曲線，都是極致的精簡時尚奇蹟。",
+      "source": "https://chatgpt.com/backend-anon/share/6b0d2aab-0ba8-83ee-a7af-bc7a784bc429/file/file_000000009e508211a2910d6e86361d4b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2403811,
+      "sha256": "82cb57d5eed0238a8a02569dd7de06a29882c20a8a300b0709d51afd89427bc8",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-11-30T08:19:51.945728+00:00",
+      "status": "imported",
+      "image": "images/Dress/水晶幻彩-05.png",
+      "promptFile": "images/Dress/水晶幻彩-05.md",
+      "addedAt": "2026-11-30T08:19:51.945767+00:00",
+      "addedOrder": 5
+    }
+  ]
+}

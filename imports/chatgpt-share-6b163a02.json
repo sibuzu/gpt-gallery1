@@ -1,0 +1,76 @@
+{
+  "source": "https://chatgpt.com/share/6b163a02-62e4-83e8-897d-34b2f2e23e4b",
+  "shareId": "6b163a02-62e4-83e8-897d-34b2f2e23e4b",
+  "title": "日系幻想人像生成",
+  "category": "Dress",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "7b2eba6e0d065df8667c9a6002c3ea280693b6cf7f669b04d92db5458ae44fb3",
+  "sourceFetchedAt": "2026-12-07T04:47:22.431590+00:00",
+  "taskId": "t_a65b3b9f26ab4cefbce1",
+  "selection": "last generated image only; restriction applies to this link only",
+  "sourceImageReferenceCount": 6,
+  "sourceImageCount": 4,
+  "checkedIndices": [
+    4
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 3,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000007c8211be0db4e2a0bbeaba",
+      "messageId": "943ba3d1-c201-4753-baf9-dc40d61c8141",
+      "promptMessageId": "cefdf135-26c5-4fef-b1e6-5b981fc81df0",
+      "prompt": "日系唯美幻想 × 雲海山巔日出 × 閉眼感受微風 × 《シティーハンター》槇村香\n主角風格露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b163a02-62e4-83e8-897d-34b2f2e23e4b/file/file_00000000007c8211be0db4e2a0bbeaba",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000136081fa891f3eaadd6efb6f",
+      "messageId": "46093358-0d30-4400-94ad-7509c0e52032",
+      "promptMessageId": "c58f6d53-8380-49f3-a808-a6debfcb154c",
+      "prompt": "日系唯美幻想 × 雲海山巔日出 × 伸手觸碰月光 × 《FAIRY TAIL》エルザ・スカーレット\n主角風格露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b163a02-62e4-83e8-897d-34b2f2e23e4b/file/file_00000000136081fa891f3eaadd6efb6f",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "status": "not_selected"
+    },
+    {
+      "index": 3,
+      "fileId": "file_00000000250082119cdef39a31ef235a",
+      "messageId": "7c77c158-c118-4302-ac66-992fa5b3fae0",
+      "promptMessageId": "0e99096c-cead-4c1f-bfc1-e01495786a09",
+      "prompt": "日系唯美幻想 × 深海沉睡宮殿 × 提裙躍上石階 × 《コードギアス》Cornelia li Britannia\n主角風格露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b163a02-62e4-83e8-897d-34b2f2e23e4b/file/file_00000000250082119cdef39a31ef235a",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "status": "not_selected"
+    },
+    {
+      "index": 4,
+      "fileId": "file_00000000f4bc81faa148a895a4d2c4c3",
+      "messageId": "4af2f4f2-316d-4f45-bc60-f6fae7e70687",
+      "promptMessageId": "157b54aa-57dc-42fd-b4ce-654a6c13d416",
+      "prompt": "日系唯美幻想 × 海邊日落陽台 × 低頭翻閱書籍\n主角風格露肩極深V束身連體禮服，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b163a02-62e4-83e8-897d-34b2f2e23e4b/file/file_00000000f4bc81faa148a895a4d2c4c3",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2583335,
+      "sha256": "4fc789dbc2cf8f9171deae1a15c8d0fd77eb4909d261378eeabdc3e3c45f1443",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T04:47:23.942815+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V幻想-08.png",
+      "addedAt": "2026-12-07T04:47:23.963699+00:00",
+      "addedOrder": 8,
+      "promptFile": "images/Dress/深V幻想-08.md"
+    }
+  ]
+}

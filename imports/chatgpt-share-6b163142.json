@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b163142-2600-83ee-890a-35ee55dff859",
+  "shareId": "6b163142-2600-83ee-890a-35ee55dff859",
+  "title": "生成日系幻想人像人體藝術",
+  "category": "Dress",
+  "basename": "深V束身連體",
+  "sourceJsonSHA256": "17454bd3bb48e47ec3fc490e5c8d126c0f186314dddddd97e7a9bad79cc89ac2",
+  "sourceFetchedAt": "2026-12-07T04:09:13.887856+00:00",
+  "taskId": "t_41854f741ab94885beba",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000593881fa9df1b3c90113d573",
+      "messageId": "5b17689c-2a5e-4289-aeba-038a6b9df30e",
+      "promptMessageId": "5f488e3e-25ae-47d1-8154-78758e02e4d7",
+      "prompt": "**日系唯美幻想 × 極光雪夜溫泉 露肩極深V束身連體禮服，主角代表性動作，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b163142-2600-83ee-890a-35ee55dff859/file/file_00000000593881fa9df1b3c90113d573",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2682489,
+      "sha256": "3067aba3f547beb0469c7c31af1a27060119642bafc7125dbb8e3a260f2c44a6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T04:09:17.628485+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-52.png",
+      "addedAt": "2026-12-07T04:09:17.628513+00:00",
+      "addedOrder": 52,
+      "promptFile": "images/Dress/深V束身連體-52.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b167976-8c1c-83e8-b2f9-217f3641ca48",
+  "shareId": "6b167976-8c1c-83e8-b2f9-217f3641ca48",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V三角褲",
+  "sourceJsonSHA256": "2810fccd905ef1e4394280c917f478ff67ab76e709c2b65f59f05ee986725d49",
+  "sourceFetchedAt": "2026-12-07T09:18:13.478325+00:00",
+  "taskId": "t_f360ec743801415883ed",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fcd8821197c09a4e27bfaa71",
+      "messageId": "ab2a4848-997f-46b7-9cc5-7133c14c62b2",
+      "promptMessageId": "e245bc82-28d3-4a42-bd91-fc8c713eca51",
+      "prompt": "@生圖 日系唯美幻想 × 光羽神秘塔樓 × 趴窗欣賞風景\n簡單雪紡深V兩截迷你三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b167976-8c1c-83e8-b2f9-217f3641ca48/file/file_00000000fcd8821197c09a4e27bfaa71",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2398084,
+      "sha256": "2d4efb72eb64d99fdebc3aa323967d63a8ecb08a144fd30c1d8d366bb5a5edd4",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T09:18:17.804112+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V三角褲-29.png",
+      "addedAt": "2026-12-07T09:18:17.804142+00:00",
+      "addedOrder": 45,
+      "promptFile": "images/Dress3/深V三角褲-29.md"
+    }
+  ]
+}

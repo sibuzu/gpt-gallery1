@@ -1,0 +1,68 @@
+{
+  "source": "https://chatgpt.com/share/6b1660eb-3b80-83ec-af9f-96366bc8f145",
+  "shareId": "6b1660eb-3b80-83ec-af9f-96366bc8f145",
+  "title": "生成日系幻想人像",
+  "category": "Dress3",
+  "basename": "深V三角褲",
+  "sourceJsonSHA256": "46164cc97191d33e704643e0b4c215b0d4b19de3b33e1a569fd9123e7c23b223",
+  "sourceFetchedAt": "2026-12-07T07:33:24.848086+00:00",
+  "taskId": "t_b1b25891714645569fe8",
+  "selection": "explicit correction: first generated image replaces previously selected second image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1,
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000025d081faa57973da353787ef",
+      "messageId": "e7a56fa0-4ef4-4106-bd18-962fd0e1f8e5",
+      "promptMessageId": "301095f0-05a1-49af-9679-9acef15d311f",
+      "prompt": "@生圖 日系唯美幻想 × 幻蝶時光迴廊 × 抬腿跨越花叢\n雪紡深V兩截迷你三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1660eb-3b80-83ec-af9f-96366bc8f145/file/file_0000000025d081faa57973da353787ef",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "status": "imported",
+      "bytes": 2813540,
+      "sha256": "ad2513b2dc43a7c4733fc6dcddba3a51c1dc88e3670110c56e4d4611b42ff5e2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T07:40:09.658566+00:00",
+      "image": "images/Dress3/深V三角褲-15.png",
+      "promptFile": "images/Dress3/深V三角褲-15.md",
+      "addedAt": "2026-12-07T07:40:25.334484+00:00",
+      "addedOrder": 31
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000004c7481fa8914c0c4aac08a1b",
+      "messageId": "bb5ccac0-ff4d-4a8a-8bf5-3e87a57b5fc2",
+      "promptMessageId": "301095f0-05a1-49af-9679-9acef15d311f",
+      "prompt": "@生圖 日系唯美幻想 × 幻蝶時光迴廊 × 抬腿跨越花叢\n雪紡深V兩截迷你三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1660eb-3b80-83ec-af9f-96366bc8f145/file/file_000000004c7481fa8914c0c4aac08a1b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3012891,
+      "sha256": "63c767c37264644dd7b6870253e3f4e869e1163e417acc62e9aeeff6876b596c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T07:33:29.329354+00:00",
+      "status": "replaced_by_user_request",
+      "addedAt": "2026-12-07T07:33:29.329394+00:00",
+      "addedOrder": 31,
+      "previousImage": "images/Dress3/深V三角褲-15.png",
+      "replacedAt": "2026-12-07T07:40:25.334484+00:00"
+    }
+  ],
+  "correction": {
+    "replacedIndex": 2,
+    "selectedIndex": 1,
+    "replacedAt": "2026-12-07T07:40:25.334484+00:00"
+  }
+}

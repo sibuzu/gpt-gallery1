@@ -1,0 +1,64 @@
+{
+  "source": "https://chatgpt.com/share/6b164fa7-f958-83ee-9b5d-5d73cec7828b",
+  "shareId": "6b164fa7-f958-83ee-9b5d-5d73cec7828b",
+  "title": "日系幻想人像描述",
+  "category": "Dress3",
+  "basename": "深V旗袍",
+  "sourceJsonSHA256": "71d0fb274e8283dfc5835e78bcbd56160e8d9fa4ac18ac2fc401b374c80c070e",
+  "sourceFetchedAt": "2026-12-07T06:21:30.553957+00:00",
+  "taskId": "t_d431f6e462104f39b029",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 1,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": {
+    "index": 1,
+    "sha256": "1c4e87760f1b1306b30183902735c5b835836f09a9c36a4f85322f9db3123601",
+    "duplicateOf": "images/Dress3/深V旗袍-09.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000044b482119982a963ed4c74f4",
+      "messageId": "e1298d7e-74e9-46d1-b518-69859d1e55bc",
+      "promptMessageId": "ef438042-192d-45f4-9c8f-44458a39ab2a",
+      "prompt": "日系唯美幻想 × 月光漂浮島嶼 × 俯身拾起貝殼\n雪紡極深V低胸鏤空側開短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164fa7-f958-83ee-9b5d-5d73cec7828b/file/file_0000000044b482119982a963ed4c74f4",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2703733,
+      "sha256": "1c4e87760f1b1306b30183902735c5b835836f09a9c36a4f85322f9db3123601",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T06:21:35.957365+00:00",
+      "status": "duplicate_skipped",
+      "duplicateOf": "images/Dress3/深V旗袍-09.png"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000007ffc81fa8cdc43b2ed7bacd8",
+      "messageId": "e5125ba6-0d0f-45d6-bc22-d7f3b31c2386",
+      "promptMessageId": "ef438042-192d-45f4-9c8f-44458a39ab2a",
+      "prompt": "日系唯美幻想 × 月光漂浮島嶼 × 俯身拾起貝殼\n雪紡極深V低胸鏤空側開短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164fa7-f958-83ee-9b5d-5d73cec7828b/file/file_000000007ffc81fa8cdc43b2ed7bacd8",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2728078,
+      "sha256": "a5625994e6c917bad95a57db02c2716386156ddd079581ca17606c00340d70f1",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T06:21:34.575212+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V旗袍-10.png",
+      "addedAt": "2026-12-07T06:21:35.957893+00:00",
+      "addedOrder": 10,
+      "promptFile": "images/Dress3/深V旗袍-10.md"
+    }
+  ]
+}

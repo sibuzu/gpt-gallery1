@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b164938-bdd0-83ec-b33d-94ac5c840ae6",
+  "shareId": "6b164938-bdd0-83ec-b33d-94ac5c840ae6",
+  "title": "日系幻想人像描寫",
+  "category": "Dress2",
+  "basename": "深V幻想",
+  "sourceJsonSHA256": "38c22628a00c5001054819f207833cacc957e95acc622ffbc4602abf052678c2",
+  "sourceFetchedAt": "2026-12-07T05:51:58.412286+00:00",
+  "taskId": "t_b47858648ec44c9cbc9c",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000bda881fab354ffd668e289d7",
+      "messageId": "7e68fde2-5ab5-48d5-9702-5ebdf2a8446d",
+      "promptMessageId": "9b2066c1-fa8a-4bf5-bd2d-844e141ff351",
+      "prompt": "日系唯美幻想 × 雲端天空神殿 × 踮腳輕盈旋轉\n寬鬆白色雪紡一字領露腹迷你裙，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164938-bdd0-83ec-b33d-94ac5c840ae6/file/file_00000000bda881fab354ffd668e289d7",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "bytes": 2495821,
+      "sha256": "7c3e25433ca23e066fd43aff5a8b482e55551b4030f032fea347678be2f3d745",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T05:52:02.254619+00:00",
+      "status": "imported",
+      "image": "images/Dress2/深V幻想-38.png",
+      "addedAt": "2026-12-07T05:52:02.254653+00:00",
+      "addedOrder": 38,
+      "promptFile": "images/Dress2/深V幻想-38.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b164e87-4b50-83e8-bbe0-3fca090f304f",
+  "shareId": "6b164e87-4b50-83e8-bbe0-3fca090f304f",
+  "title": "日系人像提示詞",
+  "category": "Dress3",
+  "basename": "深V旗袍",
+  "sourceJsonSHA256": "6752ec61f34b79f7e3ea58ba3d98059cdf1d7f149a3d99d9037ef4bfc676c439",
+  "sourceFetchedAt": "2026-12-07T06:18:04.712654+00:00",
+  "taskId": "t_994ef2f85c2d4aac808a",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000110c81fa91b6063a0d8e0afd",
+      "messageId": "893ccc54-990a-41b9-87ca-6e96ecf6a8f8",
+      "promptMessageId": "cdcfafc9-2c91-44de-9376-9fb64202f8dc",
+      "prompt": "日系唯美幻想 × 晨光白色廚房 × 捧花抬眸淺笑\n白色雪紡極深V低胸镂空侧开短裙旗袍，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b164e87-4b50-83e8-bbe0-3fca090f304f/file/file_00000000110c81fa91b6063a0d8e0afd",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2317860,
+      "sha256": "0e96ddd229cdb51575a49c6a187842fe7caf202560fde33fe8c198f9f5a89876",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T06:18:08.577454+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V旗袍-04.png",
+      "addedAt": "2026-12-07T06:18:08.577492+00:00",
+      "addedOrder": 4,
+      "promptFile": "images/Dress3/深V旗袍-04.md"
+    }
+  ]
+}

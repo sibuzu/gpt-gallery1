@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b162bec-81d0-83e8-8c3d-a861482fe2bf",
+  "shareId": "6b162bec-81d0-83e8-8c3d-a861482fe2bf",
+  "title": "日系動畫人像生成",
+  "category": "Dress",
+  "basename": "深V束身連體",
+  "sourceJsonSHA256": "b92d128b4bd2b6d4d2e31dbf8c39d6351b955609675b4debc098ca205454405a",
+  "sourceFetchedAt": "2026-12-07T03:46:52.627866+00:00",
+  "taskId": "t_991a2c0b2fb84e7a8147",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000000a248206a5473eae194c7d95",
+      "messageId": "b48e4178-14fa-42af-9ba9-a9052ae44b50",
+      "promptMessageId": "bbb21c67-b994-4948-bafe-3ac194fd790d",
+      "prompt": "露肩深V束身連體衣，，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b162bec-81d0-83e8-8c3d-a861482fe2bf/file/file_000000000a248206a5473eae194c7d95",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2286645,
+      "sha256": "e891500c555fe6ba153504228fe75b7c9799d4e5185202eb4981b76a24428ef0",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T03:46:56.986970+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-02.png",
+      "addedAt": "2026-12-07T03:46:56.987005+00:00",
+      "addedOrder": 2,
+      "promptFile": "images/Dress/深V束身連體-02.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000001bb481fabac1e2f62f88dd0d",
+      "messageId": "ab963be5-6d98-49f5-a384-787f7ab341ae",
+      "promptMessageId": "f6994bc7-5473-4c05-bd9b-be8a6c79359d",
+      "prompt": "背靠白墙，坐在深棕色的木地板上。",
+      "source": "https://chatgpt.com/backend-anon/share/6b162bec-81d0-83e8-8c3d-a861482fe2bf/file/file_000000001bb481fabac1e2f62f88dd0d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2097469,
+      "sha256": "9174129f3fddea6bc9c044d8bcde8509997a06b8258e49dd5143e002e130654d",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T03:46:56.312271+00:00",
+      "status": "imported",
+      "image": "images/Dress/深V束身連體-03.png",
+      "addedAt": "2026-12-07T03:46:56.987014+00:00",
+      "addedOrder": 3,
+      "promptFile": "images/Dress/深V束身連體-03.md"
+    }
+  ]
+}
