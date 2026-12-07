@@ -1,6 +1,16 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V三角褲-46.png",
+    "hasDescription": true,
+    "title": "深V三角褲-46",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T10:29:33.736401+00:00",
+    "addedOrder": 46
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V三角褲-45.png",
     "hasDescription": true,
     "title": "深V三角褲-45",
