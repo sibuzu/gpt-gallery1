@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b171be7-3b4c-83ee-8c04-74c8c46fb4d7",
+  "shareId": "6b171be7-3b4c-83ee-8c04-74c8c46fb4d7",
+  "title": "生圖幻想人像",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "a8e5cdaf6bef0d6f0fea2823505e73091264f155a90584d3b02fb0614e0bbb5d",
+  "sourceFetchedAt": "2026-12-07T20:50:27.981315+00:00",
+  "taskId": "t_b3812d7803fd41f7a456",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000000e588206811de8830f0d9be8",
+      "messageId": "c87b9de1-d55d-4714-8789-62f67d7ee674",
+      "promptMessageId": "e804bbb2-cc57-45de-a80c-ec13d0c47246",
+      "prompt": "@生圖 日系唯美幻想 × 翡翠精靈溪谷 × 交腿踏水旋轉\nA Dark Celestial Fallen Angel Without Angel Wings and Halo. 極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b171be7-3b4c-83ee-8c04-74c8c46fb4d7/file/file_000000000e588206811de8830f0d9be8",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 3219676,
+      "sha256": "595a2debe91b54c9b39770113e9d1884213aabd61d2ec7cf5f5e13f0da4e718c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T20:50:30.608444+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-85.png",
+      "addedAt": "2026-12-07T20:50:30.608483+00:00",
+      "addedOrder": 85,
+      "promptFile": "images/Dress3/深V泳裝-85.md"
+    }
+  ]
+}
