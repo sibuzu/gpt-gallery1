@@ -12925,6 +12925,12 @@
       "source": "import:chatgpt-share-6b1718d1.json",
       "sha256": "dcaa34cd3d18292de8b8344c26ed5e0d4b4671a36ebe1df26c4d24c2b54276f6"
     },
+    "images/Dress3/深V泳裝-81.png": {
+      "addedAt": "2026-12-07T20:40:04.381414+00:00",
+      "addedOrder": 81,
+      "source": "import:chatgpt-share-6b171950.json",
+      "sha256": "69390895555d9606c3f300a3e8d037c25e896b642dd20941902c8911b58db5dc"
+    },
     "images/Dress3/迪士尼公主-01.png": {
       "addedAt": "2026-12-07T14:44:59.555157+00:00",
       "addedOrder": 1,

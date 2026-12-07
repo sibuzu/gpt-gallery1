@@ -1,6 +1,16 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V泳裝-81.png",
+    "hasDescription": true,
+    "title": "深V泳裝-81",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-07T20:40:04.381414+00:00",
+    "addedOrder": 81
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V泳裝-80.png",
     "hasDescription": true,
     "title": "深V泳裝-80",
