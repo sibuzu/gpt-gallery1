@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16b611-4b9c-83e8-8004-f8d9e8e33f2b",
+  "shareId": "6b16b611-4b9c-83e8-8004-f8d9e8e33f2b",
+  "title": "生成綾音人像提示詞",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "b24ad71eb3a603ec1445314145d7b47816091e26cd76ec0ba0017c28974a049d",
+  "sourceFetchedAt": "2026-12-07T13:38:30.494735+00:00",
+  "taskId": "t_1febc946d63b41e5a4df",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000737881fa8b859be5d20d315b",
+      "messageId": "37ce6154-3a6e-40dd-8060-fbdcb38ca14f",
+      "promptMessageId": "bbb21eb9-7e7f-4500-b167-868a411c0f25",
+      "prompt": "以《ファイナルファンタジーVII》的ティファ・ロックハート（蒂法）為主角，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，保留原角色的黑色長髮、白黑配色與紅黑護手，身穿修身極深V泳裝，保留紅黑護手與戰鬥長靴，站在綠樹環繞的湖畔步道，身旁是盛開的小白花與木質長椅，湖面映著藍天白雲，空氣中帶著春日的清新氣息，人物神情輕鬆，眼神明亮而柔和，以觀看者畫面左右為準，人物頭部自然朝畫面左側微轉約30度，鼻尖指向畫面左方，稍微停下動作欣賞身旁花草，視線自然下移，花草安排在觀看者畫面左側，視線隨動作自然朝同側延伸，柔和晨光灑落在髮梢與衣料上，畫面清新明亮，呈現自在舒適的自然生活感，日系唯美人像攝影，清透色彩，細膩寫實，細節豐富，4K，高品質畫面，直式 9:16。左下角以清晰簡潔的字體標示「Tifa《ファイナルファンタジーVII》」，文字較長時分成兩行，保留邊距且不遮擋人物。\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b16b611-4b9c-83e8-8004-f8d9e8e33f2b/file/file_00000000737881fa8b859be5d20d315b",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2990773,
+      "sha256": "dab197d5459fd159433eabcd79b280a4b0f6f8e21a6ade6c48e77e677f55097f",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T13:38:36.593416+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-38.png",
+      "addedAt": "2026-12-07T13:38:36.593444+00:00",
+      "addedOrder": 38,
+      "promptFile": "images/Dress3/深V泳裝-38.md"
+    }
+  ]
+}

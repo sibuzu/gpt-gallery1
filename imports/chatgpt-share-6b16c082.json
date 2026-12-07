@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16c082-8ee0-83e8-97e9-c27454328532",
+  "shareId": "6b16c082-8ee0-83e8-97e9-c27454328532",
+  "title": "角色形象描述",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "f8570c571a476d5d44388dd0168ec95fcb5008627c77b44ade2d990855113b36",
+  "sourceFetchedAt": "2026-12-07T14:20:36.169903+00:00",
+  "taskId": "t_e3918e337d094467ad04",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000456081fab0d1ced68a997f95",
+      "messageId": "dc292d38-cf96-5db4-8079-67e0ebea0814",
+      "promptMessageId": "acb97f65-cd25-488f-a453-c45284811b24",
+      "prompt": "**胡蝶しのぶ**(adult) as a mixture of Dark Celestial Fallen Angel and **Light Celestial Ascended Angel**.  Without Angel Wings.\\\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16c082-8ee0-83e8-97e9-c27454328532/file/file_00000000456081fab0d1ced68a997f95",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2707429,
+      "sha256": "490aaff6eb3e76c6b3f8508e2ef84b0632b29e33472fdb371c92443f18018878",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:20:38.967085+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-53.png",
+      "addedAt": "2026-12-07T14:20:38.967112+00:00",
+      "addedOrder": 53,
+      "promptFile": "images/Dress3/深V泳裝-53.md"
+    }
+  ]
+}

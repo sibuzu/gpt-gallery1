@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b16bf3c-782c-83e8-99c1-3b698f19fd67",
+  "shareId": "6b16bf3c-782c-83e8-99c1-3b698f19fd67",
+  "title": "角色设定描述",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "f697bd8fe0b28af0165378f8a34355bc5fd4e9293036130828ae3843b8dd57d5",
+  "sourceFetchedAt": "2026-12-07T14:15:37.884063+00:00",
+  "taskId": "t_83b8c81cbfce4b3eb7bb",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ebe08211b27e6549e7bc4431",
+      "messageId": "92341e3b-1468-5ca8-acf4-5dd315a74c7a",
+      "promptMessageId": "bffbbb9a-b636-4c02-be1e-79c80eda66a1",
+      "prompt": "シャンプー (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16bf3c-782c-83e8-99c1-3b698f19fd67/file/file_00000000ebe08211b27e6549e7bc4431",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2810342,
+      "sha256": "e756a9b6d387735c355fc3411ed39d9a4dfb16bfe2bdbbc0ddc8e2f93dce08c5",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:15:43.105598+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-50.png",
+      "addedAt": "2026-12-07T14:15:43.105636+00:00",
+      "addedOrder": 50,
+      "promptFile": "images/Dress3/深V泳裝-50.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000b3e88211878ba0e3e2e43596",
+      "messageId": "5f419e32-7005-5079-98be-5fa981111df0",
+      "promptMessageId": "261ac3d2-423b-43ff-bd42-dc5e35ddb0a2",
+      "prompt": "シャンプー (adult) as a mixture of Dark Celestial Fallen Angel and **Light Celestial Ascended Angel**.\\\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16bf3c-782c-83e8-99c1-3b698f19fd67/file/file_00000000b3e88211878ba0e3e2e43596",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3189544,
+      "sha256": "bdc46ba48f142aad166edbc324b16bc95ea0267f0d047a2c1ee76315eb3f38d9",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:15:41.792240+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-51.png",
+      "addedAt": "2026-12-07T14:15:43.105645+00:00",
+      "addedOrder": 51,
+      "promptFile": "images/Dress3/深V泳裝-51.md"
+    }
+  ]
+}

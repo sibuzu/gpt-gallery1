@@ -1,0 +1,19 @@
+{
+  "source": "https://chatgpt.com/share/6b16bf3c-782c-83e8-99c1-3b698f19fd67",
+  "shareId": "6b16bf3c-782c-83e8-99c1-3b698f19fd67",
+  "checkedAt": "2026-12-07T14:21:30.101529+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "boundary": {
+    "index": 2,
+    "sha256": "bdc46ba48f142aad166edbc324b16bc95ea0267f0d047a2c1ee76315eb3f38d9",
+    "duplicateOf": "images/Dress3/深V泳裝-51.png"
+  },
+  "assumedExistingPrefixCount": 1,
+  "imported": 0,
+  "note": "Source index 1 was assumed already present under the boundary rule and was not rechecked. Original import record preserved."
+}

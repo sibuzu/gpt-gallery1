@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16b502-8a64-83ee-bdea-8499d0ef12c7",
+  "shareId": "6b16b502-8a64-83ee-bdea-8499d0ef12c7",
+  "title": "生成塔奇海邊寫真人體藝術 ಚಿತ್ರ\n",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "4ef6a2b778c84e290c4709acb82357b9008331ec18a0848b1174fbb9b00d8891",
+  "sourceFetchedAt": "2026-12-07T13:38:29.905947+00:00",
+  "taskId": "t_1febc946d63b41e5a4df",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e90c81fa829e2156127c5b52",
+      "messageId": "e1d9e7c0-a2c7-445e-b9a0-c6760cbdb37b",
+      "promptMessageId": "bbb21f93-54da-4667-baca-631e097208a5",
+      "prompt": "以《ソウルキャリバー》的タキ（多喜）為主角，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，保留原角色的黑色高馬尾、紅色忍者裝與雙刀鞘元素，維持原作年齡感，身穿紅色極深V泳裝，搭配護腕與俐落長靴，站在陽光明媚的海邊木棧道，髮絲隨海風輕輕飄動，遠方是清澈湛藍的大海、潔白沙灘與椰子樹，天空飄著柔軟白雲，人物眼神明亮，露出享受旅行的自然微笑，以觀看者畫面左右為準，人物頭部自然朝畫面左側微轉約30度，鼻尖指向畫面左方，輕輕側頭欣賞周圍景物，目光自然落在畫面外，人物留意的景物或互動物件安排在觀看者畫面左側，視線隨動作自然朝同側延伸，明亮陽光映亮海面與髮梢，整體氛圍愉快自在，充滿悠閒假日氣息，旅行生活寫真，清透色彩，真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。左下角以清晰簡潔的字體標示「タキ《ソウルキャリバー》」，文字較長時分成兩行，保留邊距且不遮擋人物。\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b16b502-8a64-83ee-bdea-8499d0ef12c7/file/file_00000000e90c81fa829e2156127c5b52",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2726030,
+      "sha256": "3737e256478edc4cac8b60d4fef030ae1724c1dde2b7b4094b74162c236e68a0",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T13:38:33.962529+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-37.png",
+      "addedAt": "2026-12-07T13:38:33.962561+00:00",
+      "addedOrder": 37,
+      "promptFile": "images/Dress3/深V泳裝-37.md"
+    }
+  ]
+}

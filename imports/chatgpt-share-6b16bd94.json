@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16bd94-8798-83ec-ae24-44a35bb9bbe5",
+  "shareId": "6b16bd94-8798-83ec-ae24-44a35bb9bbe5",
+  "title": "角色提示詞寫作",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "ee1618b96177c983d2bcb27058162efe5c3741d2c80045e212876b99fe6e43ea",
+  "sourceFetchedAt": "2026-12-07T14:07:56.903744+00:00",
+  "taskId": "t_656a3ce8c370434484a4",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000032388211b91d0baa6604490a",
+      "messageId": "9e4e2fa7-e1f3-5122-acdd-33f953a717d9",
+      "promptMessageId": "de845730-a7ff-44d4-bd94-c0e03702bd91",
+      "prompt": "Rapunzel (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16bd94-8798-83ec-ae24-44a35bb9bbe5/file/file_0000000032388211b91d0baa6604490a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2929977,
+      "sha256": "82c0752aca624616577b845f4b5a25edc6e5c28b83c3232c383ce54f3892ccd5",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:07:59.657914+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-48.png",
+      "addedAt": "2026-12-07T14:07:59.657963+00:00",
+      "addedOrder": 48,
+      "promptFile": "images/Dress3/深V泳裝-48.md"
+    }
+  ]
+}
