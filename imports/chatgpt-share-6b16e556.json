@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16e556-d7e0-83ee-9945-a9fabfd769ae",
+  "shareId": "6b16e556-d7e0-83ee-9945-a9fabfd769ae",
+  "title": "月野兔角色描述",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "45362f04dce868558e941f54a0dcd12ed4a6a979cdfe9ebabfdc79a9b260c2d4",
+  "sourceFetchedAt": "2026-12-07T16:57:36.620119+00:00",
+  "taskId": "t_e017e8d758504938856b",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000003808206809235f17ebe1844",
+      "messageId": "02844b0a-dc4d-561c-9b0f-23dc70b4d268",
+      "promptMessageId": "35dd5aae-15d5-4620-9022-d337fe9503c9",
+      "prompt": "**月野兔&#x20;**(adult) as a Dark Celestial Fallen Angel Without Wings and **Halo**.   \\\n\\\n璀璨金黃色雙丸子頭，超長雙馬尾隨風飛揚，弧形瀏海，清澈湛藍色眼眸，精緻甜美五官，佩戴鑲嵌紅寶石的金色額冠、新月耳環與紅色髮髻寶石，身穿紅藍白極深V泳裝，胸前紅色蝴蝶結與魔法胸針，白色長手套，紅色長靴，手持金色新月魔杖，周圍環繞銀水晶、金色星辰、粉色魔法粒子與月光光環，身旁伴隨額頭帶有新月印記的黑貓露娜，背景為夢幻星空與銀白色月球宮殿。\\\n\\\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。圓潤的胸前、纖細的腰身、修長的雙腿。真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e556-d7e0-83ee-9945-a9fabfd769ae/file/file_0000000003808206809235f17ebe1844",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2968542,
+      "sha256": "36b8dcdf5c14c4c32a0589b9c58a5a300d94a38f56e25a4db77d6190754d37f3",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T16:57:39.070543+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-17.png",
+      "addedAt": "2026-12-07T16:57:39.070582+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/Dress3/迪士尼公主-17.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16e81d-cf08-83ee-8ef8-4cd1c4d76459",
+  "shareId": "6b16e81d-cf08-83ee-8ef8-4cd1c4d76459",
+  "title": "角色圖像描述",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "a00c155a69427a535b06790b18fdc5e4c6719a545ec97f07aba59ad82e9fb0da",
+  "sourceFetchedAt": "2026-12-07T17:09:49.309720+00:00",
+  "taskId": "t_488be359f7f64e6c81f3",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d7d88206a224c0e70664ce9c",
+      "messageId": "23582db6-98ae-53dd-bd3a-05fcdb73677d",
+      "promptMessageId": "dce48694-7dd6-4710-9249-e8986ecf969f",
+      "prompt": "**栗花落カナヲ**(adult) as a Dark Celestial Fallen Angel Without Wings and **Halo**.   \\\n\\\n柔亮烏黑色側馬尾，整齊瀏海，清澈紫羅蘭色眼眸，白皙肌膚，精緻清秀五官，佩戴經典粉綠色蝴蝶髮飾，安靜而略帶微笑的神情，身穿深紫黑色極深V泳裝，手持淡粉色日輪刀，花瓣造型刀鍔，施展花之呼吸劍術，周圍環繞粉色花瓣、紫藤花、飛舞蝴蝶與柔美劍氣，背景為蝶屋庭園與月光下的紫藤花海。\n\\\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。圓潤的胸前、纖細的腰身、修長的雙腿。真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e81d-cf08-83ee-8ef8-4cd1c4d76459/file/file_00000000d7d88206a224c0e70664ce9c",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2763462,
+      "sha256": "f2a5f71531e65ef3f3744c07cfaf00e036e68fbd2a3d2b7315fa65e63351060b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T17:09:52.029421+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-19.png",
+      "addedAt": "2026-12-07T17:09:52.029505+00:00",
+      "addedOrder": 19,
+      "promptFile": "images/Dress3/迪士尼公主-19.md"
+    }
+  ]
+}

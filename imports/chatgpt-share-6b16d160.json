@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16d160-dcac-83ec-bed6-83f0abb65adf",
+  "shareId": "6b16d160-dcac-83ec-bed6-83f0abb65adf",
+  "title": "艾莎冰雪天使設計",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "935a0b9fdf4d27dc42100679d205005809e6e4c803bc8260d4a9438e7d50dbb7",
+  "sourceFetchedAt": "2026-12-07T15:32:30.165128+00:00",
+  "taskId": "t_bba3f4bc1a6d4342bc98",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d4548206bb29cddfd1228420",
+      "messageId": "fb337357-2804-5b24-b84c-d5bef3a8b2b8",
+      "promptMessageId": "7b34f44f-6805-432a-aa94-2eee113eb831",
+      "prompt": "Elsa(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n白金色長髮編成蓬鬆優雅的側邊長辮，冰藍色眼眸，雪白肌膚，精緻柔美五官，淡紫粉色眼妝，身穿冰晶藍露肩極深V泳裝，閃耀細緻冰晶亮片，半透明雪花刺繡長披風，雙手釋放璀璨冰雪魔法，周圍環繞六角雪花、漂浮冰晶與銀白色魔法粒子，背景為宏偉冰晶宮殿、北歐雪山與夢幻極光，晶瑩剔透的冰雪世界，精緻童話插畫，唯美細膩光影，空靈高貴。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16d160-dcac-83ec-bed6-83f0abb65adf/file/file_00000000d4548206bb29cddfd1228420",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3370123,
+      "sha256": "4a0fe79aad339fe9cfbae6e4f56201130a9955a010b8f5553fa4a35be9262ab6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T15:32:32.774626+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-09.png",
+      "addedAt": "2026-12-07T15:32:32.774672+00:00",
+      "addedOrder": 9,
+      "promptFile": "images/Dress3/迪士尼公主-09.md"
+    }
+  ]
+}

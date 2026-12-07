@@ -1,0 +1,68 @@
+{
+  "source": "https://chatgpt.com/share/6b16e290-e1dc-83ec-87d2-1284e3c85e5d",
+  "shareId": "6b16e290-e1dc-83ec-87d2-1284e3c85e5d",
+  "title": "Ariel海底夢幻人像",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "474df141e7d0c913e7c0c896999b26a7653811799d297040a85071a842ba5bc0",
+  "sourceFetchedAt": "2026-12-07T16:45:55.655224+00:00",
+  "taskId": "t_ef87d146b48c42c4b31e",
+  "selection": "only the last generated image, as explicitly requested",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    3
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 2,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000069288206b60e9f4fbe2ed076",
+      "messageId": "5c2516fb-051b-5050-9fa1-8c5e856be18d",
+      "promptMessageId": "29294977-1271-49f9-9739-34cd40da7b8f",
+      "prompt": "Ariel(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n火焰紅色波浪長髮隨海水飄逸，清澈湛藍色眼眸，白皙肌膚，精緻甜美五官，身穿紫羅蘭色貝殼深V泳裝，佩戴珍珠與海星髮飾，置身於夢幻海底皇家宮殿，周圍環繞繽紛珊瑚、珍珠貝殼、熱帶魚與紅色小螃蟹，陽光穿透湛藍海水，晶瑩氣泡，漂浮魔法光點，浪漫童話氛圍，精緻夢幻插畫，唯美細膩光影。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e290-e1dc-83ec-87d2-1284e3c85e5d/file/file_0000000069288206b60e9f4fbe2ed076",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000506482069c53260e652ee15d",
+      "messageId": "682354a7-5acb-5fb8-b2b0-04098ecf9940",
+      "promptMessageId": "49a067a0-bacc-406e-8b48-8be140ff55ae",
+      "prompt": "圖像 1：\n1.（x：21.9%，y：87.2%）腳有問題，角度不對",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e290-e1dc-83ec-87d2-1284e3c85e5d/file/file_00000000506482069c53260e652ee15d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000069288206b60e9f4fbe2ed076"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 3,
+      "fileId": "file_0000000034208206aade4f879b5f2520",
+      "messageId": "7c4b3afe-4bf1-5a77-92b1-63eb5a36fde5",
+      "promptMessageId": "bdb1cb8e-6210-4c6b-9d9d-78021a2fea5f",
+      "prompt": "約兒·佛傑 (adult) as a Dark Celestial Fallen Angel Without Wings.   \n\n黑色柔順長髮，側邊瀏海，鮮紅色眼眸，白皙肌膚，成熟冷豔的精緻五官，頭戴金色玫瑰造型髮飾，身穿黑色貼身極深V泳裝，搭配黑色長手套與金色耳環，身形修長優雅，神情平靜卻帶有危險氣息，手持細長針刺武器，周圍飄散紅色玫瑰花瓣與荊棘元素，背景為夜晚的歐式宅邸庭園與月光。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。圓潤的胸前、纖細的腰身、修長的雙腿。真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e290-e1dc-83ec-87d2-1284e3c85e5d/file/file_0000000034208206aade4f879b5f2520",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2366285,
+      "sha256": "398b87d393ddcb4ab9d53435c9a2dfc585095d7169f897718f2e6758e5c13613",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T16:45:58.180316+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-15.png",
+      "addedAt": "2026-12-07T16:45:58.180358+00:00",
+      "addedOrder": 15,
+      "promptFile": "images/Dress3/迪士尼公主-15.md"
+    }
+  ]
+}

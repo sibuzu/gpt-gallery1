@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b16c2f4-1a7c-83ee-9f18-6cf790dee174",
+  "shareId": "6b16c2f4-1a7c-83ee-9f18-6cf790dee174",
+  "title": "生成角色圖像",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "06c35bc6838c6dd1a1d232666e3e3192792691ee7e661ed968a657a0fb8d5b48",
+  "sourceFetchedAt": "2026-12-07T14:34:41.224916+00:00",
+  "taskId": "t_6c371a99c4e04791ba8c",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fc688211986356cca064f11d",
+      "messageId": "b6ffe1b4-a096-5705-90aa-1c6bc25b4637",
+      "promptMessageId": "8698142a-1012-4c09-86ff-e1fe452ceffd",
+      "prompt": "**御坂美琴** (adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings.\\\n附圖為只作為圖片風格參考。 極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16c2f4-1a7c-83ee-9f18-6cf790dee174/file/file_00000000fc688211986356cca064f11d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000cc948211ad1073ea12a58de4"
+      ],
+      "bytes": 2673996,
+      "sha256": "629822e929e318cb9084a2bd3feb6574d62c57af1acf26ccdc419e0ffb463d16",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:34:44.234493+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-54.png",
+      "addedAt": "2026-12-07T14:34:44.234528+00:00",
+      "addedOrder": 54,
+      "promptFile": "images/Dress3/深V泳裝-54.md"
+    }
+  ]
+}

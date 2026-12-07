@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16c533-028c-83ee-838c-c95e256f985c",
+  "shareId": "6b16c533-028c-83ee-838c-c95e256f985c",
+  "title": "泳裝角色描述",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "f49d06dad1e6cd04d87f65c638ef1eb5e1f87c61e67440e43fcc95504dcbb0b8",
+  "sourceFetchedAt": "2026-12-07T14:40:33.246916+00:00",
+  "taskId": "t_ab320e45f28341f2a4eb",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ad908206afd7ddc1f0907199",
+      "messageId": "50ce7a74-2c79-5263-920b-d48cfdaaed3c",
+      "promptMessageId": "af946974-f39c-4dc9-802f-c89162db2080",
+      "prompt": "Jasmine (adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16c533-028c-83ee-838c-c95e256f985c/file/file_00000000ad908206afd7ddc1f0907199",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2891690,
+      "sha256": "d3f43432e901158116c8131fc9711745f3499b8b31ef90f3e49e6fb63cf144ff",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:40:35.600602+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-57.png",
+      "addedAt": "2026-12-07T14:40:35.600643+00:00",
+      "addedOrder": 57,
+      "promptFile": "images/Dress3/深V泳裝-57.md"
+    }
+  ]
+}

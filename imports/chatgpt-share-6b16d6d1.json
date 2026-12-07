@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16d6d1-8bf8-83e8-9916-e49598aaaeea",
+  "shareId": "6b16d6d1-8bf8-83e8-9916-e49598aaaeea",
+  "title": "生成珊璞天使人像",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "bec1679954936dc56d93d60ccf0ce74a4a05d603eb70557487b73139a08ba40f",
+  "sourceFetchedAt": "2026-12-07T15:55:43.085338+00:00",
+  "taskId": "t_1a1249a933c241919219",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000c9288206a82d34e4e400c643",
+      "messageId": "d4769c90-7cef-5f45-a4d3-e70b0cc4c874",
+      "promptMessageId": "d78004fd-2d41-4fac-aa08-b063257eaa06",
+      "prompt": "《亂馬½》珊璞 (adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n柔亮紫羅蘭色超長髮，雙側中式包包頭，齊瀏海，兩側垂落長髮束，精緻金色鈴鐺髮飾，紅棕色眼眸，甜美俏皮笑容，身穿粉紅色極深V泳裝，紅色滾邊，精緻中式盤扣與花卉刺繡，手持一對彩色球形武術錘，擺出靈巧的中華武術姿勢，身旁有一隻淡粉色小貓，背景為古典中式庭園、紅燈籠與盛開牡丹，微風吹拂髮絲。圓潤的胸前、纖細的腰身、修長的雙腿。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16d6d1-8bf8-83e8-9916-e49598aaaeea/file/file_00000000c9288206a82d34e4e400c643",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2868208,
+      "sha256": "fa2c7584b5af8e5464dbc24e000d44015c5cc8fae7aabeb1c6cf19b57d820951",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T15:55:45.544751+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-13.png",
+      "addedAt": "2026-12-07T15:55:45.544792+00:00",
+      "addedOrder": 13,
+      "promptFile": "images/Dress3/迪士尼公主-13.md"
+    }
+  ]
+}

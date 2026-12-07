@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16ccb6-e820-83ec-89f5-2a66ddaf2526",
+  "shareId": "6b16ccb6-e820-83ec-89f5-2a66ddaf2526",
+  "title": "Aurora夢幻角色設定",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "a0717002168b5dbe064f753017afb448d5d0aef9c744f2975b9ab7662310d3ec",
+  "sourceFetchedAt": "2026-12-07T15:12:33.284830+00:00",
+  "taskId": "t_a77926ff5aca4e23b57f",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007e648206b94a17a5c25634e6",
+      "messageId": "c396b0e0-2245-563c-998f-1f1353f91f0c",
+      "promptMessageId": "34822449-738c-41d5-8fe8-71f281aba009",
+      "prompt": "Aurora(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n柔亮金色波浪長髮，夢幻紫羅蘭色眼眸，白皙肌膚，玫瑰粉唇，精緻柔美五官，頭戴金色尖角皇冠，身穿玫瑰粉色露肩深V泳裝，精緻金色珠寶，置身於盛開玫瑰的夢幻森林，背景為被荊棘藤蔓環繞的中世紀皇家城堡，三位仙女的紅、綠、藍魔法光芒，漫天飄落的花瓣，柔和晨曦，浪漫童話氛圍，精緻夢幻插畫，唯美細膩光影。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16ccb6-e820-83ec-89f5-2a66ddaf2526/file/file_000000007e648206b94a17a5c25634e6",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3333411,
+      "sha256": "331f487c0c489192e36a11af6b3998f4a5eb9b9094a575c0b927495cc8574050",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T15:12:35.973264+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-06.png",
+      "addedAt": "2026-12-07T15:12:35.973306+00:00",
+      "addedOrder": 6,
+      "promptFile": "images/Dress3/迪士尼公主-06.md"
+    }
+  ]
+}

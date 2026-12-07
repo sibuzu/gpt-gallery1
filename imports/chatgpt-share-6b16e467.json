@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16e467-503c-83ee-bb7d-03cdeac98138",
+  "shareId": "6b16e467-503c-83ee-bb7d-03cdeac98138",
+  "title": "仙境精靈人像人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "914af57376ed92b1cedbd34af3e77d3ee46d9532696153184872686f5319bef3",
+  "sourceFetchedAt": "2026-12-07T16:53:36.873842+00:00",
+  "taskId": "t_65f247d41bce4aa29866",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000697482069fc9e6b27b49a540",
+      "messageId": "296f0042-362a-42cd-8a80-6f9938256c4a",
+      "promptMessageId": "b22016d1-da4b-4a6c-a4bb-e703a174ec83",
+      "prompt": "a **Divine Celestial Adult Fairy**.   \\\n\\\n柔亮金黃色高包包頭，俏麗側分瀏海，清澈湛藍色眼眸，白皙肌膚，精緻甜美五官，帶有俏皮傲嬌的神情，身穿翠綠色無肩帶極深V泳裝，背後展開晶瑩剔透的半透明精靈翅膀，周圍環繞璀璨金色仙塵、螢火蟲與漂浮光粒子，背景為巨型花朵、晶瑩露珠、發光蘑菇與夢幻森林仙境，柔和晨光，浪漫童話氛圍。\\\n\\\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。圓潤的胸前、纖細的腰身、修長的雙腿。真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e467-503c-83ee-bb7d-03cdeac98138/file/file_00000000697482069fc9e6b27b49a540",
+      "declaredWidth": 940,
+      "declaredHeight": 1672,
+      "bytes": 2883803,
+      "sha256": "94da831b4cf575b1dfeedf3be112bd79ba21b1b8338b29879702421cefece8de",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T16:53:39.248331+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-16.png",
+      "addedAt": "2026-12-07T16:53:39.248368+00:00",
+      "addedOrder": 16,
+      "promptFile": "images/Dress3/迪士尼公主-16.md"
+    }
+  ]
+}

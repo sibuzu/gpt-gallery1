@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b16cf0e-7b4c-83e8-af8a-a1e11da2af9b",
+  "shareId": "6b16cf0e-7b4c-83e8-af8a-a1e11da2af9b",
+  "title": "Ariel海底夢幻人像",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "fbbf7bae39ab55e6b12a76f0c0eebe911d43a1cd68c0ef847c4b1ce7972dacb3",
+  "sourceFetchedAt": "2026-12-07T15:22:43.484064+00:00",
+  "taskId": "t_4294326b9252462f8d4b",
+  "selection": "only the last generated image, as explicitly requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000069288206b60e9f4fbe2ed076",
+      "messageId": "5c2516fb-051b-5050-9fa1-8c5e856be18d",
+      "promptMessageId": "29294977-1271-49f9-9739-34cd40da7b8f",
+      "prompt": "Ariel(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n火焰紅色波浪長髮隨海水飄逸，清澈湛藍色眼眸，白皙肌膚，精緻甜美五官，身穿紫羅蘭色貝殼深V泳裝，佩戴珍珠與海星髮飾，置身於夢幻海底皇家宮殿，周圍環繞繽紛珊瑚、珍珠貝殼、熱帶魚與紅色小螃蟹，陽光穿透湛藍海水，晶瑩氣泡，漂浮魔法光點，浪漫童話氛圍，精緻夢幻插畫，唯美細膩光影。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16cf0e-7b4c-83e8-af8a-a1e11da2af9b/file/file_0000000069288206b60e9f4fbe2ed076",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000506482069c53260e652ee15d",
+      "messageId": "682354a7-5acb-5fb8-b2b0-04098ecf9940",
+      "promptMessageId": "49a067a0-bacc-406e-8b48-8be140ff55ae",
+      "prompt": "圖像 1：\n1.（x：21.9%，y：87.2%）腳有問題，角度不對",
+      "source": "https://chatgpt.com/backend-anon/share/6b16cf0e-7b4c-83e8-af8a-a1e11da2af9b/file/file_00000000506482069c53260e652ee15d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000069288206b60e9f4fbe2ed076"
+      ],
+      "bytes": 2867106,
+      "sha256": "15497af27f3bb5bfea84f3363dc49d828c5ea5d49c0da59723193d324dfec41a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T15:22:45.924243+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-08.png",
+      "addedAt": "2026-12-07T15:22:45.924280+00:00",
+      "addedOrder": 8,
+      "promptFile": "images/Dress3/迪士尼公主-08.md"
+    }
+  ]
+}

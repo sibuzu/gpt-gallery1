@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16e6e4-3658-83ec-a89d-eb776c116192",
+  "shareId": "6b16e6e4-3658-83ec-a89d-eb776c116192",
+  "title": "不知火舞墮天使人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "9f94cc18eb3db3657eafb1134206614145f9a2d920f9a4bc8c0716258f456562",
+  "sourceFetchedAt": "2026-12-07T17:04:16.860571+00:00",
+  "taskId": "t_ddb3842f4bc2410eadd7",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b6f08206b92dd4540a2fb3d6",
+      "messageId": "64a9c475-889e-53b6-a298-e01a05a3b439",
+      "promptMessageId": "fc6436d1-a647-42b5-9635-691a46bf94e5",
+      "prompt": "**不知火舞&#x20;**(adult) as a Dark Celestial Fallen Angel Without Wings and **Halo**.   \\\n\\\n柔亮栗棕色超長高馬尾，白色束髮帶，兩側自然垂落的長髮束，深邃棕色眼眸，精緻東方五官，成熟自信而略帶俏皮的神情，身穿朱紅色極深V泳裝，白色滾邊，手持巨大紅白色日式摺扇，擺出優雅而充滿力量的忍術戰鬥姿勢，周圍環繞赤紅烈焰、火焰旋風、燃燒楓葉與金色火星，背景為月夜下的日式神社、朱紅鳥居與古典庭園。\\\n\\\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。圓潤的胸前、纖細的腰身、修長的雙腿。真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16e6e4-3658-83ec-a89d-eb776c116192/file/file_00000000b6f08206b92dd4540a2fb3d6",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 3108023,
+      "sha256": "2fb10041ecd26e77c065d9d05ba930804311f01bdcf058244f9a4e62561492a4",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T17:04:19.374322+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-18.png",
+      "addedAt": "2026-12-07T17:04:19.374358+00:00",
+      "addedOrder": 18,
+      "promptFile": "images/Dress3/迪士尼公主-18.md"
+    }
+  ]
+}

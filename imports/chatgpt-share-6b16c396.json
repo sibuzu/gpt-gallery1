@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16c396-c804-83ec-b1c7-b2b015350d8a",
+  "shareId": "6b16c396-c804-83ec-b1c7-b2b015350d8a",
+  "title": "灰姑娘天使人像生成",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "c2dd15f9d5b0cd3c9693fc8768423608d11ed528613dbb6dee9fbd790052392c",
+  "sourceFetchedAt": "2026-12-07T14:34:41.712807+00:00",
+  "taskId": "t_6c371a99c4e04791ba8c",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000004d98821192d476b96dca0e8f",
+      "messageId": "82efe7ab-549b-4cdb-af52-ae21d9e1c9e6",
+      "promptMessageId": "34268fb3-60fe-46a4-a717-2008dfc951d2",
+      "prompt": "Cinderella (adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16c396-c804-83ec-b1c7-b2b015350d8a/file/file_000000004d98821192d476b96dca0e8f",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "bytes": 2648868,
+      "sha256": "8c7c984c6a1821a89d1c3974e041581c2d36447fdab433859f76f31e9e08ea61",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:34:47.047315+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-55.png",
+      "addedAt": "2026-12-07T14:34:47.047367+00:00",
+      "addedOrder": 55,
+      "promptFile": "images/Dress3/深V泳裝-55.md"
+    }
+  ]
+}

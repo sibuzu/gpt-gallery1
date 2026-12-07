@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16c948-69f0-83ee-b107-ed30a9d70ec9",
+  "shareId": "6b16c948-69f0-83ee-b107-ed30a9d70ec9",
+  "title": "英文提示詞優化",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "bf425ab908f4c4d889a37389d70ec5b3e295ab36dfc19773faaa45e663461742",
+  "sourceFetchedAt": "2026-12-07T14:57:57.192174+00:00",
+  "taskId": "t_d75347127d304336bfe7",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000c8e88206aef61b349537ab0b",
+      "messageId": "f96b68d6-011e-4540-9f15-7b6e334a3937",
+      "promptMessageId": "425551ec-4d8e-42cc-a8fb-753149587f2a",
+      "prompt": "@生圖 Snow(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. 雪白無瑕的肌膚，烏黑柔亮的復古短捲髮，紅色蝴蝶結髮帶，玫瑰紅唇，精緻柔美五官，身穿寶石藍/紅色/白色/金黃色層疊，極深V泳裝 ，手持鮮紅蘋果，置身於夢幻森林，身旁環繞小鹿、藍鳥與松鼠，背景隱約可見童話城堡，森林晨霧，柔和陽光，漂浮魔法光點，精緻童話插畫，浪漫唯美，細膩光影。半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿",
+      "source": "https://chatgpt.com/backend-anon/share/6b16c948-69f0-83ee-b107-ed30a9d70ec9/file/file_00000000c8e88206aef61b349537ab0b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2995674,
+      "sha256": "ffec5c5a909788499ca9fc44ffba433da969e234666610be7a25df90cebeb9f6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:57:59.654225+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-03.png",
+      "addedAt": "2026-12-07T14:57:59.654253+00:00",
+      "addedOrder": 3,
+      "promptFile": "images/Dress3/迪士尼公主-03.md"
+    }
+  ]
+}

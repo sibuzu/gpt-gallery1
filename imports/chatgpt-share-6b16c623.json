@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16c623-a780-83ec-b6f1-319f9ea946f7",
+  "shareId": "6b16c623-a780-83ec-b6f1-319f9ea946f7",
+  "title": "角色圖像描述",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "d1e4e1429ddf225cb6ee6f39f8507c429b549feb200bb4c95652114f1342697f",
+  "sourceFetchedAt": "2026-12-07T14:44:56.800874+00:00",
+  "taskId": "t_471c9f53be254fcfadf4",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000000dcc82068e65f6df1e217577",
+      "messageId": "833a5afb-34d5-4977-8fdf-bc4f59f842f8",
+      "promptMessageId": "ebb6e038-d6d6-4967-bfae-7f15f27fcf2a",
+      "prompt": "Jasmine (adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings.，烏黑濃密的分段束髮，深邃杏仁形眼睛，小麥色肌膚，身穿綠松石色極深V泳裝，佩戴藍寶石額飾及華麗金色珠寶，背景為阿拉伯皇家宮殿，金色穹頂，魔法飛毯，夢幻星空，精緻童話插畫，柔和光影，華麗細節。半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16c623-a780-83ec-b6f1-319f9ea946f7/file/file_000000000dcc82068e65f6df1e217577",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2876230,
+      "sha256": "d42cf9e284b222ed3f3f89199c937f823804bb64dd13786cb612426f9e329d80",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T14:44:59.555126+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-01.png",
+      "addedAt": "2026-12-07T14:44:59.555157+00:00",
+      "addedOrder": 1,
+      "promptFile": "images/Dress3/迪士尼公主-01.md"
+    }
+  ]
+}

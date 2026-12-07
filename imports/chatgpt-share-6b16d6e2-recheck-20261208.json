@@ -1,0 +1,44 @@
+{
+  "source": "https://chatgpt.com/share/6b16d6e2-78c0-83e8-a31f-ea542d50ed3d",
+  "shareId": "6b16d6e2-78c0-83e8-a31f-ea542d50ed3d",
+  "title": "生成珊璞天使人像人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "553d99cbfa91cbb50d6302be76dbb4054fe9248db43dcac252fedcff244b499e",
+  "sourceFetchedAt": "2026-12-07T16:41:06.740237+00:00",
+  "taskId": "t_63a84a2a70db446a86a0",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 0,
+  "duplicateSkipped": 1,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": {
+    "index": 1,
+    "sha256": "4c409da068c2a3c9dd6d7fb63a59397165b0c685ea5d05e294a687159a2c238e",
+    "duplicateOf": "images/Dress3/迪士尼公主-14.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ecf88206906a3feddb70fd39",
+      "messageId": "3147ca50-7996-5273-87d7-1d129c1f0e1a",
+      "promptMessageId": "55c9a50e-4384-4a04-ab7b-19b3082d4740",
+      "prompt": "《亂馬½》珊璞 (adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n柔亮紫羅蘭色超長髮，雙側中式包包頭，齊瀏海，兩側垂落長髮束，精緻金色鈴鐺髮飾，紅棕色眼眸，甜美俏皮笑容，身穿粉紅色極深V泳裝，紅色滾邊，精緻中式盤扣與花卉刺繡，手持一對彩色球形武術錘，擺出靈巧的中華武術姿勢，身旁有一隻淡粉色小貓，背景為古典中式庭園、紅燈籠與盛開牡丹，微風吹拂髮絲。圓潤的胸前、纖細的腰身、修長的雙腿。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。真實攝影質感，精緻構圖，細節豐富，4K，高品質畫面，直式 9:16。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16d6e2-78c0-83e8-a31f-ea542d50ed3d/file/file_00000000ecf88206906a3feddb70fd39",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2943913,
+      "sha256": "4c409da068c2a3c9dd6d7fb63a59397165b0c685ea5d05e294a687159a2c238e",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T16:41:09.303970+00:00",
+      "status": "duplicate_skipped",
+      "duplicateOf": "images/Dress3/迪士尼公主-14.png"
+    }
+  ]
+}
