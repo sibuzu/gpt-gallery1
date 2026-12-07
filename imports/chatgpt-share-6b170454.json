@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b170454-c4b8-83ec-853b-7e01ba268971",
+  "shareId": "6b170454-c4b8-83ec-853b-7e01ba268971",
+  "title": "海底天使肖像人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "6ba7cdb6a60d02c2ebf4ddfa8feca29d36503659d80ca2b0d425171bd38feb07",
+  "sourceFetchedAt": "2026-12-07T19:10:15.118654+00:00",
+  "taskId": "t_9fbd98b3085c494fa27e",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ecf08206a59c473cba815443",
+      "messageId": "2d9b75b5-a40c-44c4-962f-1041f4da0213",
+      "promptMessageId": "a845250c-624d-469e-a20e-74705c9a84a5",
+      "prompt": "Ariel(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n火焰紅色波浪長髮隨海水飄逸，清澈湛藍色眼眸，白皙肌膚，精緻甜美五官，身穿紫羅蘭色貝殼深V泳裝，佩戴珍珠與海星髮飾，置身於夢幻海底皇家宮殿，周圍環繞繽紛珊瑚、珍珠貝殼、熱帶魚與紅色小螃蟹，陽光穿透湛藍海水，晶瑩氣泡，漂浮魔法光點。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b170454-c4b8-83ec-853b-7e01ba268971/file/file_00000000ecf08206a59c473cba815443",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3009662,
+      "sha256": "e1832789d10c8d874497b7587d0bf914a9d6f189d29dd5823dbc1cde38f588f5",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:10:17.642697+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-48.png",
+      "addedAt": "2026-12-07T19:10:17.642748+00:00",
+      "addedOrder": 48,
+      "promptFile": "images/Dress3/迪士尼公主-48.md"
+    }
+  ]
+}

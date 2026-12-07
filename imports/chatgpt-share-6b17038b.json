@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b17038b-e0e4-83e8-bce2-d8ed0d0baf36",
+  "shareId": "6b17038b-e0e4-83e8-bce2-d8ed0d0baf36",
+  "title": "Cinderella Character Design",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "b6d71c3421860a44a6853fcb8c906b6fb8971c543168a27c662ac11acda498bd",
+  "sourceFetchedAt": "2026-12-07T19:07:21.954767+00:00",
+  "taskId": "t_e13ac21bbf9444c08688",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000003b948206a87e2343c5c7f3f5",
+      "messageId": "5f0ad1de-04bc-4431-8bdd-c89e14651a20",
+      "promptMessageId": "0cb21a0b-2a13-4eee-b479-3f96f41196b4",
+      "prompt": "Cinderella(adult) as a mixture of Dark Celestial Fallen Angel and Light Celestial Ascended Angel.  Without Angel Wings. \n\n金色秀髮優雅盤起，清澈湛藍眼眸，精緻立體五官，白皙透亮肌膚，身穿冰晶藍與銀白色交織極深V立體水晶刺繡泳裝，佩戴鑽石珠寶與精緻水晶髮飾，腳穿晶瑩剔透的玻璃高跟鞋，背景為巨型水晶吊燈與古典雕花時鐘，銀藍色月光，夢幻星塵。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b17038b-e0e4-83e8-bce2-d8ed0d0baf36/file/file_000000003b948206a87e2343c5c7f3f5",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 3064012,
+      "sha256": "4d659f39529f038ec812b02b144c8beecc1ac3481ab22583f38d6decfb36a81f",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:07:24.444991+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-46.png",
+      "addedAt": "2026-12-07T19:07:24.445028+00:00",
+      "addedOrder": 46,
+      "promptFile": "images/Dress3/迪士尼公主-46.md"
+    }
+  ]
+}
