@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b170b3d-13d8-83ec-8e95-b7ec2076017e",
+  "shareId": "6b170b3d-13d8-83ec-8e95-b7ec2076017e",
+  "title": "生成日系動畫人像 prompt",
+  "category": "Dress3",
+  "basename": "深V動漫",
+  "sourceJsonSHA256": "2bf6f22ee0abb7cbf3d0cc8f0320be858b7e37316560632e6e3a9d95f619eaf7",
+  "sourceFetchedAt": "2026-12-07T19:39:45.437237+00:00",
+  "taskId": "t_90c31229d20b4f80a580",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ef7882068984db3adef8e01d",
+      "messageId": "d80e4d56-d840-492c-bdef-9ffed0febe9e",
+      "promptMessageId": "fc9db1b1-c240-48e6-a6a5-895db2d224c8",
+      "prompt": "@生圖  東方成年女子 柔亮烏黑色側馬尾，整齊瀏海，清澈紫羅蘭色眼眸，白皙肌膚，精緻清秀五官，粉綠色蝴蝶髮飾，安靜含蓄而略帶微笑的神情，身穿深紫黑色極深V泳衣，手持淡粉色長刀，花瓣形刀鍔，施展花之劍術，半空中旋轉的命運銅錢，周圍環繞粉色花瓣、紫藤花雨、飛舞蝴蝶與螺旋花瓣劍氣，背景為月光下的蝶屋庭園。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b170b3d-13d8-83ec-8e95-b7ec2076017e/file/file_00000000ef7882068984db3adef8e01d",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2738001,
+      "sha256": "0d342546e7d0194fe36a726d26dfe6eb2df8b73e3001ccbe1b20c1473e4fb2a1",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:39:48.016338+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V動漫-17.png",
+      "addedAt": "2026-12-07T19:39:48.016377+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/Dress3/深V動漫-17.md"
+    }
+  ]
+}

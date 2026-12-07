@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b170966-7734-83ee-a9f4-70dc9e635988",
+  "shareId": "6b170966-7734-83ee-a9f4-70dc9e635988",
+  "title": "蝴蝶忍形象調整",
+  "category": "Dress3",
+  "basename": "深V動漫",
+  "sourceJsonSHA256": "d22f366ea210f93cb0275e91a4e879c5140751e770aa580e6cd2ad10718f3ecd",
+  "sourceFetchedAt": "2026-12-07T19:31:46.745441+00:00",
+  "taskId": "t_907005c046124fc18d3d",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ec7c8206bfdaad71efe04305",
+      "messageId": "fa243441-bceb-47fe-8f0c-1245f8891368",
+      "promptMessageId": "f59617a8-39c5-4165-b8de-e3064f0b06ae",
+      "prompt": "@生圖 蝴蝶忍(adult) 黑色短髮末端紫色漸層，紫羅蘭色眼眸，紫色蝴蝶髮飾，白色蝶翼極深V泳衣，手持細長蝶形日輪刀，周圍環繞發光蝴蝶、紫藤花瓣與淡紫色毒霧，背景為月夜下的蝶屋庭園。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b170966-7734-83ee-a9f4-70dc9e635988/file/file_00000000ec7c8206bfdaad71efe04305",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2466145,
+      "sha256": "22c750796ed9d62220727827cd8bd545bf7c602a83e84320465fa761b31d5729",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:31:49.100983+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V動漫-16.png",
+      "addedAt": "2026-12-07T19:31:49.101012+00:00",
+      "addedOrder": 16,
+      "promptFile": "images/Dress3/深V動漫-16.md"
+    }
+  ]
+}

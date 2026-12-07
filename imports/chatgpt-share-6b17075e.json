@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b17075e-b6fc-83ee-b700-e289f9bc3e36",
+  "shareId": "6b17075e-b6fc-83ee-b700-e289f9bc3e36",
+  "title": "生成圖像提示詞",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "c161778f4cd798b63dbf9cae7d84c38c50058907099e73ef8607b9aa4d8f7856",
+  "sourceFetchedAt": "2026-12-07T19:22:50.762854+00:00",
+  "taskId": "t_523d0f956f53446fb8db",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000338482069678cab3514db63f",
+      "messageId": "90bb1dab-9930-4ccb-8006-2d549ebe691e",
+      "promptMessageId": "9dc6a8ac-25d6-4275-a2cc-779989b6a24c",
+      "prompt": "紅色兜帽極深V泳裝，清秀甜美，手提編織提籃，走在森林的小徑上，周圍有野花、蘑菇、古老樹木與晨霧，遠方可見奶奶的小木屋，帶有神秘大野狼的氣息。\n\n半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b17075e-b6fc-83ee-b700-e289f9bc3e36/file/file_00000000338482069678cab3514db63f",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 3031962,
+      "sha256": "7f191cf7ac74977bc1695a9ccc5d1f0c49db5c527778a37cf1a9bc7a35b34fd6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:22:53.245300+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-50.png",
+      "addedAt": "2026-12-07T19:22:53.245332+00:00",
+      "addedOrder": 50,
+      "promptFile": "images/Dress3/迪士尼公主-50.md"
+    }
+  ]
+}

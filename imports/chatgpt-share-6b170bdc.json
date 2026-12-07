@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b170bdc-03b4-83ee-8688-67f8e0aa450c",
+  "shareId": "6b170bdc-03b4-83ee-8688-67f8e0aa450c",
+  "title": "生成暗黑墮天使人體藝術人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "917797218845366a3f943dd88d40dd4004cb5d05666c669b8c35e49fa7735dd1",
+  "sourceFetchedAt": "2026-12-07T19:42:56.519677+00:00",
+  "taskId": "t_46c3837d2b204401b562",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000000fbc8206b6a3379f829c0d61",
+      "messageId": "754d8e43-8aa7-458e-af4a-4f63b03138b6",
+      "promptMessageId": "2b939bce-a4f9-456f-994c-b5f555f6e354",
+      "prompt": "@生圖 Elsa (adult) as a Dark Celestial Fallen Angel.\n簡單雪紡繡花深V兩截迷你三角短褲，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿",
+      "source": "https://chatgpt.com/backend-anon/share/6b170bdc-03b4-83ee-8688-67f8e0aa450c/file/file_000000000fbc8206b6a3379f829c0d61",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2613366,
+      "sha256": "f44d69bf03c8214bb8a723db3bd1a9daaa17ad1a38bdb3e84c883aa996b0dc67",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T19:42:58.962066+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-51.png",
+      "addedAt": "2026-12-07T19:42:58.962098+00:00",
+      "addedOrder": 51,
+      "promptFile": "images/Dress3/迪士尼公主-51.md"
+    }
+  ]
+}
