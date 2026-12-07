@@ -3,7 +3,7 @@
   "shareId": "6b16bd94-8798-83ec-ae24-44a35bb9bbe5",
   "title": "角色提示詞寫作",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "迪士尼公主",
   "sourceJsonSHA256": "ee1618b96177c983d2bcb27058162efe5c3741d2c80045e212876b99fe6e43ea",
   "sourceFetchedAt": "2026-12-07T14:07:56.903744+00:00",
   "taskId": "t_656a3ce8c370434484a4",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:07:59.657914+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-48.png",
+      "image": "images/Dress3/迪士尼公主-26.png",
       "addedAt": "2026-12-07T14:07:59.657963+00:00",
       "addedOrder": 48,
-      "promptFile": "images/Dress3/深V泳裝-48.md"
+      "promptFile": "images/Dress3/迪士尼公主-26.md"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "shareId": "6b16be0b-a814-83ec-b8a6-9a49c47c30f4",
   "title": "角色描述",
   "category": "Dress3",
-  "basename": "深V泳裝",
+  "basename": "迪士尼公主",
   "sourceJsonSHA256": "af2404a6958446bdee4dae04caac9670326eae3dd80e6787b05462e2c5a32bb0",
   "sourceFetchedAt": "2026-12-07T14:09:58.659981+00:00",
   "taskId": "t_9bc7fdbce8344c289653",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T14:10:01.292184+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V泳裝-49.png",
+      "image": "images/Dress3/迪士尼公主-27.png",
       "addedAt": "2026-12-07T14:10:01.292221+00:00",
       "addedOrder": 49,
-      "promptFile": "images/Dress3/深V泳裝-49.md"
+      "promptFile": "images/Dress3/迪士尼公主-27.md"
     }
   ]
 }

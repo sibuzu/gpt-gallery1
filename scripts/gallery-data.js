@@ -1,6 +1,56 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-25.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-25",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:29:30.166713+00:00",
+    "addedOrder": 25
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-24.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-24",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:27:25.062289+00:00",
+    "addedOrder": 24
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-23.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-23",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:26:05.252730+00:00",
+    "addedOrder": 23
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-22.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-22",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:26:05.252721+00:00",
+    "addedOrder": 22
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-21.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-21",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:24:05.348818+00:00",
+    "addedOrder": 21
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/迪士尼公主-20.png",
     "hasDescription": true,
     "title": "迪士尼公主-20",
@@ -281,9 +331,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V泳裝-49.png",
+    "src": "images/Dress3/迪士尼公主-27.png",
     "hasDescription": true,
-    "title": "深V泳裝-49",
+    "title": "迪士尼公主-27",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:10:01.292221+00:00",
@@ -291,9 +341,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V泳裝-48.png",
+    "src": "images/Dress3/迪士尼公主-26.png",
     "hasDescription": true,
-    "title": "深V泳裝-48",
+    "title": "迪士尼公主-26",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:07:59.657963+00:00",
