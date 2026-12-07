@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16ff27-7824-83e8-b169-fa18bf12e289",
+  "shareId": "6b16ff27-7824-83e8-b169-fa18bf12e289",
+  "title": "生圖墮天使人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "910c00b0402d4ff1adb4d1d504b150c1ab7739b7cc617a654bfb83f6c0b8e9fe",
+  "sourceFetchedAt": "2026-12-07T18:48:28.456717+00:00",
+  "taskId": "t_c0202f65a43e43e3bf64",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000044cc8206bfa33692bd91db25",
+      "messageId": "a9efa229-0e6b-4a91-9854-b6f3eda40dfb",
+      "promptMessageId": "204d4632-1784-4610-a7f2-709af4542439",
+      "prompt": "@生圖 Anna (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿",
+      "source": "https://chatgpt.com/backend-anon/share/6b16ff27-7824-83e8-b169-fa18bf12e289/file/file_0000000044cc8206bfa33692bd91db25",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2551017,
+      "sha256": "1ee389e0aa982fc7a9b38e7594778dcb91044b74045ef4f5ba45a3046b1cb965",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:48:30.938078+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-37.png",
+      "addedAt": "2026-12-07T18:48:30.938122+00:00",
+      "addedOrder": 37,
+      "promptFile": "images/Dress3/迪士尼公主-37.md"
+    }
+  ]
+}

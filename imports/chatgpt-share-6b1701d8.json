@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b1701d8-ebc4-83ee-9f08-b6d3bd1db72a",
+  "shareId": "6b1701d8-ebc4-83ee-9f08-b6d3bd1db72a",
+  "title": "生成墮天使人像",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "e246ed6d1b8873cc2cc0a53362886f32857dd9b2baa847a700f0604bf56dd701",
+  "sourceFetchedAt": "2026-12-07T18:59:18.641700+00:00",
+  "taskId": "t_fca4b05007ef41f5a643",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000004bc08206ac89a0bf8df4978c",
+      "messageId": "39c62a41-fdb6-40ba-8202-c8439b0a79ec",
+      "promptMessageId": "74669811-5e86-48b5-8c59-ccddc2ad2f4f",
+      "prompt": "@生圖 Elena (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1701d8-ebc4-83ee-9f08-b6d3bd1db72a/file/file_000000004bc08206ac89a0bf8df4978c",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2501745,
+      "sha256": "caab37e36f766413fa8f1b51f628b9b0e3015ccd80eacfef306282cd6874029a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:59:20.988114+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-42.png",
+      "addedAt": "2026-12-07T18:59:20.988170+00:00",
+      "addedOrder": 42,
+      "promptFile": "images/Dress3/迪士尼公主-42.md"
+    }
+  ]
+}

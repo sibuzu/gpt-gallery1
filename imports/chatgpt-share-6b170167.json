@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b170167-b4f4-83ee-a935-ce8f5ec05df4",
+  "shareId": "6b170167-b4f4-83ee-a935-ce8f5ec05df4",
+  "title": "生成墮天使人體藝術人體藝術",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "274acb93bac27d369e560375e88fb694789772a0590bd04cc96dae8f08b4b7e1",
+  "sourceFetchedAt": "2026-12-07T18:57:22.562387+00:00",
+  "taskId": "t_796007ccbe8b4e808a44",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cb3c8206abaee8fbf606acb7",
+      "messageId": "1de3c6b0-09be-4f57-8f77-f218e966641f",
+      "promptMessageId": "32ba0423-87a6-4d0f-8425-6721923ca6f4",
+      "prompt": "@生圖 Raya (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b170167-b4f4-83ee-a935-ce8f5ec05df4/file/file_00000000cb3c8206abaee8fbf606acb7",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2551387,
+      "sha256": "7a20f547d40b1deeff0c641f236962bfecf33422baa5228d987371d30f0db651",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:57:25.033943+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-41.png",
+      "addedAt": "2026-12-07T18:57:25.033991+00:00",
+      "addedOrder": 41,
+      "promptFile": "images/Dress3/迪士尼公主-41.md"
+    }
+  ]
+}

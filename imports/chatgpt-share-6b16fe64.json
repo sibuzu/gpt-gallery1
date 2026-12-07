@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b16fe64-1d94-83e8-97c5-9fa478aa0132",
+  "shareId": "6b16fe64-1d94-83e8-97c5-9fa478aa0132",
+  "title": "生成墮天使插畫",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "209dcc325afcb531121830c2bbccf5aedffc93bf6ae826c25a4e30e14bc02c1f",
+  "sourceFetchedAt": "2026-12-07T18:45:38.002759+00:00",
+  "taskId": "t_3f9501dd2586460f9a0f",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f06c8206a610ee0cc12b4e6a",
+      "messageId": "f53ea1d8-f860-4281-a23f-84b6375cef9d",
+      "promptMessageId": "ce8bf235-70b7-4b93-8649-a55a96dd38e4",
+      "prompt": "@生圖 Moana (adult) as a Dark Celestial Fallen Angel.\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b16fe64-1d94-83e8-97c5-9fa478aa0132/file/file_00000000f06c8206a610ee0cc12b4e6a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2436060,
+      "sha256": "853c11cf85980a8d2ef8edde6daf941ac868925045222d12030d10b3d3929640",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:45:40.450493+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-34.png",
+      "addedAt": "2026-12-07T18:45:40.450525+00:00",
+      "addedOrder": 34,
+      "promptFile": "images/Dress3/迪士尼公主-34.md"
+    }
+  ]
+}

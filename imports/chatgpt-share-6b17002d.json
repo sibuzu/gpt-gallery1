@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b17002d-5730-83ee-b96a-667d3e6668b4",
+  "shareId": "6b17002d-5730-83ee-b96a-667d3e6668b4",
+  "title": "生成安娜墮天使人體藝術生圖",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "ebf8223d4326bb08179f74ce76d072e73c3b2ac14cf40c1efe02499c22b0f3bc",
+  "sourceFetchedAt": "2026-12-07T18:52:05.515448+00:00",
+  "taskId": "t_410e8e03b7144c84ad77",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000dcf08206926ff90e124961bd",
+      "messageId": "1164ab40-352e-4b79-ba68-4a2587fcbcc5",
+      "promptMessageId": "17ef3351-ee21-4aa5-b7e5-a0d8ec34ff26",
+      "prompt": "@生圖 Anna (adult) as a Dark Celestial Fallen Angel.\n柔亮赤褐色雙側麻花辮，側分瀏海，一束白金色髮絲，清澈青綠色眼眸，白皙肌膚，臉頰與鼻樑帶有自然細緻雀斑，精緻甜美五官，活潑俏皮而自信的笑容\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b17002d-5730-83ee-b96a-667d3e6668b4/file/file_00000000dcf08206926ff90e124961bd",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 2719636,
+      "sha256": "b52effeb805b2e2aefa7c42e0dd341bacf8a196a3c59da938819f5dfbded8bff",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:52:07.887296+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-38.png",
+      "addedAt": "2026-12-07T18:52:07.887326+00:00",
+      "addedOrder": 38,
+      "promptFile": "images/Dress3/迪士尼公主-38.md"
+    }
+  ]
+}

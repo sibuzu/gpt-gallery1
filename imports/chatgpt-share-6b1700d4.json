@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b1700d4-5618-83ee-9da4-dc180a68337e",
+  "shareId": "6b1700d4-5618-83ee-9da4-dc180a68337e",
+  "title": "生成墮天使人體藝術圖",
+  "category": "Dress3",
+  "basename": "迪士尼公主",
+  "sourceJsonSHA256": "22a569e17dabcc6931a73f54236a2cc5eb6c9e1af92090baf51c1fc2386c1775",
+  "sourceFetchedAt": "2026-12-07T18:54:52.851330+00:00",
+  "taskId": "t_5335400e41f546b8bc21",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000240c82068ea69e28b987b6a7",
+      "messageId": "fdca6d0d-d5d4-4d0e-9b47-dd3681a92d15",
+      "promptMessageId": "2eb55156-b147-4d60-8ef2-d38c9ec5a6cc",
+      "prompt": "@生圖 Sofia (adult) as a Dark Celestial Fallen Angel.\n柔亮栗棕色及肩波浪捲髮，優雅側分瀏海，清澈湛藍色眼眸，自然紅潤臉頰，精緻甜美五官\n極深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1700d4-5618-83ee-9da4-dc180a68337e/file/file_00000000240c82068ea69e28b987b6a7",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2496493,
+      "sha256": "a0905e0a9d5e1e03c0c12096462f95897d798b5b55ba08463a6c53994af2d88f",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T18:54:55.295092+00:00",
+      "status": "imported",
+      "image": "images/Dress3/迪士尼公主-40.png",
+      "addedAt": "2026-12-07T18:54:55.295120+00:00",
+      "addedOrder": 40,
+      "promptFile": "images/Dress3/迪士尼公主-40.md"
+    }
+  ]
+}
