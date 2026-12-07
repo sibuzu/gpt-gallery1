@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b169a8c-64e8-83ee-a251-0a8a06a277e3",
+  "shareId": "6b169a8c-64e8-83ee-a251-0a8a06a277e3",
+  "title": "生成日系幻想泳裝人體藝術",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "3b3ea8f63c81d1bec9a6bae7587137d0da1dfab5ffc4811f3d28f8783138a457",
+  "sourceFetchedAt": "2026-12-07T11:39:03.145136+00:00",
+  "taskId": "t_e57fcdff222448d0946c",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000060908211bcb017e62350e59b",
+      "messageId": "38a366f0-07e2-4cd4-aafd-63149633bf44",
+      "promptMessageId": "3bbfa2fc-56c6-4ed7-bc5c-53aef34a73ad",
+      "prompt": "@生圖 日系唯美幻想 × 夢幻珍珠海灘 × 交腿斜倚花石\n兩件式簡單雪紡繡花深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b169a8c-64e8-83ee-a251-0a8a06a277e3/file/file_0000000060908211bcb017e62350e59b",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2697418,
+      "sha256": "f66a15b2808c31cb2f5ab8d4e1060f9c812eb3d8814c9f02d2f59e75d3f2cd76",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T11:39:05.847216+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-17.png",
+      "addedAt": "2026-12-07T11:39:05.847250+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/Dress3/深V泳裝-17.md"
+    }
+  ]
+}

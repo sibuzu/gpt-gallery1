@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b169777-526c-83ee-a457-4e8019062cfb",
+  "shareId": "6b169777-526c-83ee-a457-4e8019062cfb",
+  "title": "生圖提示詞",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "e53ff9073188d75c52643cd134b81962d25f2576448de1dd8805f8fd497b697e",
+  "sourceFetchedAt": "2026-12-07T11:27:02.060655+00:00",
+  "taskId": "t_67bbc110929b42548c92",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000003eb88211b432fd6c36a519ab",
+      "messageId": "61d0da04-8ae0-4b83-8544-283645de0194",
+      "promptMessageId": "762401e4-0c21-4d80-b24c-9906b12c3133",
+      "prompt": "@生圖 日系唯美幻想 × 紅楓琉璃古道 × 彎腰探入花叢\n兩件式簡單雪紡繡花深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b169777-526c-83ee-a457-4e8019062cfb/file/file_000000003eb88211b432fd6c36a519ab",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2687512,
+      "sha256": "1be2adfde16acbaf11135fbd750627a8d8533107ec20616864af9959afa125e3",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T11:27:04.446924+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-12.png",
+      "addedAt": "2026-12-07T11:27:04.446955+00:00",
+      "addedOrder": 12,
+      "promptFile": "images/Dress3/深V泳裝-12.md"
+    }
+  ]
+}

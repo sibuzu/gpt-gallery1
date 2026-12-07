@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b169b35-39a8-83ee-bd15-e5f5d2482b11",
+  "shareId": "6b169b35-39a8-83ee-bd15-e5f5d2482b11",
+  "title": "生成日系幻想人體藝術",
+  "category": "Dress3",
+  "basename": "深V泳裝",
+  "sourceJsonSHA256": "b14eab7a3ffbe4ab0008a599aed765805380ac5b0845225a90f444043680f08b",
+  "sourceFetchedAt": "2026-12-07T11:41:44.865981+00:00",
+  "taskId": "t_1b78215896124cfb9a78",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000795c81fabd774832b456afda",
+      "messageId": "fa364819-bb02-446a-8512-920753794241",
+      "promptMessageId": "9804f08e-e5ec-4a34-893c-b02ddf144276",
+      "prompt": "@生圖 日系唯美幻想 × 聖光天界海岸 × 展臂迎接極光\n兩件式簡單雪紡繡花深V泳裝，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b169b35-39a8-83ee-bd15-e5f5d2482b11/file/file_00000000795c81fabd774832b456afda",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2667685,
+      "sha256": "55fe34b4bf494ebf8e6c92c44b82487bca4d7e1e8bafb0773d77aa748a33c9be",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-07T11:41:47.986091+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V泳裝-19.png",
+      "addedAt": "2026-12-07T11:41:47.986124+00:00",
+      "addedOrder": 19,
+      "promptFile": "images/Dress3/深V泳裝-19.md"
+    }
+  ]
+}
