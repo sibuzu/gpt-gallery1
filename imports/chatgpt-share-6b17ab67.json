@@ -1,0 +1,58 @@
+{
+  "source": "https://chatgpt.com/share/6b17ab67-91e8-83ee-b943-3aea93914f18",
+  "shareId": "6b17ab67-91e8-83ee-b943-3aea93914f18",
+  "title": "Change Swimsuit Outfit",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "9a43eb7f92a982d62fed74ee1b15b31eb96c36fc79b16e147d38adedfaa2fc0c",
+  "sourceFetchedAt": "2026-12-08T07:03:24.733698+00:00",
+  "taskId": "t_74813a6db68f4978a73c",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000c368821292728c0e761dafbc",
+      "messageId": "c2aaef10-c4e2-4b98-bde1-48e7bb443ff7",
+      "promptMessageId": "bbb21838-4208-4b3f-8c1a-d66fbb64b253",
+      "prompt": "@draw chiffon ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b17ab67-91e8-83ee-b943-3aea93914f18/file/file_00000000c368821292728c0e761dafbc",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_000000005c00821282efd2cf8c32c6b8"
+      ],
+      "bytes": 1868365,
+      "sha256": "c49d8c6d08afad3dc29ed2999f6c6a8e44c638b02f5fcaef4b829d38012dda6a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T07:03:25.773382+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-34.png",
+      "promptFile": "images/Dress3/深V換裝-34.md",
+      "addedAt": "2026-12-08T07:04:07.836610+00:00",
+      "addedOrder": 34,
+      "transformation": {
+        "type": "crop",
+        "box": [
+          0,
+          172,
+          846,
+          1674
+        ],
+        "outputWidth": 846,
+        "outputHeight": 1502,
+        "outputSHA256": "07542f5bb700145f04a2ab3ab0acc9ce7c565e3ae44f7bf575f0775dcbc21bcc"
+      }
+    }
+  ]
+}
