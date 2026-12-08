@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b181a09-1fcc-83ec-b610-6e7a4ed4ed18",
+  "shareId": "6b181a09-1fcc-83ec-b610-6e7a4ed4ed18",
+  "title": "Design swimsuit人體藝術",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "50060c79bc9f69195e8c699160d0e0353c9e804114841048b5f5da747ea06c56",
+  "sourceFetchedAt": "2026-12-08T14:57:19.188359+00:00",
+  "taskId": "t_faaa4b498aa140ff9523",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d0fc81fa84563703d3c383d6",
+      "messageId": "5906a186-56c7-4dd1-a752-3209066b8e8c",
+      "promptMessageId": "d521a5a6-1bbf-4200-88a5-fd7431deadbe",
+      "prompt": "@draw deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b181a09-1fcc-83ec-b610-6e7a4ed4ed18/file/file_00000000d0fc81fa84563703d3c383d6",
+      "declaredWidth": 1106,
+      "declaredHeight": 1422,
+      "promptReferenceFileIds": [
+        "file_0000000011e081fab288323b5ba859cd"
+      ],
+      "bytes": 2483695,
+      "sha256": "d944b5f6c1f2a377949c4bf4c703f981fca42749ca59b3eb1821c2aca1bd779e",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T14:57:22.590599+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-75.png",
+      "addedAt": "2026-12-08T14:57:22.590641+00:00",
+      "addedOrder": 75,
+      "promptFile": "images/Dress3/深V換裝-75.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000068c0820692f81bab3b1fc3fd",
+      "messageId": "bd37c07e-abd9-470b-a107-fe693b2da69b",
+      "promptMessageId": "e8229ce9-195a-417b-a186-6a50d744821d",
+      "prompt": "@draw chiffon deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b181a09-1fcc-83ec-b610-6e7a4ed4ed18/file/file_0000000068c0820692f81bab3b1fc3fd",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "bytes": 2538476,
+      "sha256": "bad960297e3ef40400645a15099b134f54cde9f3952e9b47b3d163705338f893",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T14:57:21.715221+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-76.png",
+      "addedAt": "2026-12-08T14:57:22.590649+00:00",
+      "addedOrder": 76,
+      "promptFile": "images/Dress3/深V換裝-76.md"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b181738-5b24-83ee-9280-0df5b58bbcac",
+  "shareId": "6b181738-5b24-83ee-9280-0df5b58bbcac",
+  "title": "Draw Swimsuit Outfit",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "31a64c7fe2643be95bd5c0ede48a7df7cd63b5d5e036fc8de90b63a34333d7e0",
+  "sourceFetchedAt": "2026-12-08T14:44:26.018606+00:00",
+  "taskId": "t_1410d248453b4aa489da",
+  "selection": "explicit: first generated image only",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000000fc821193f5726db1f3145a",
+      "messageId": "387f28fc-b455-4092-9dda-28cfbf05a236",
+      "promptMessageId": "5b894438-6bd9-4c65-8b8d-7874c0f0ce2d",
+      "prompt": "@draw chiffon ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b181738-5b24-83ee-9280-0df5b58bbcac/file/file_0000000000fc821193f5726db1f3145a",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000df908211a9156426abc5dca1"
+      ],
+      "bytes": 2615696,
+      "sha256": "dd805a250502401124a0ec0d5cad16e432bc35f4ba3a79679b9ce620660ba196",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T14:45:02.617847+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-69.png",
+      "addedAt": "2026-12-08T14:45:02.617880+00:00",
+      "addedOrder": 69,
+      "promptFile": "images/Dress3/深V換裝-69.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000b5948211829def11b9c9e2f4",
+      "messageId": "9cfa468c-adeb-4955-96b4-c85c3d32bba6",
+      "promptMessageId": "78e7d40c-d2e2-4800-89bd-71442b16f634",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b181738-5b24-83ee-9280-0df5b58bbcac/file/file_00000000b5948211829def11b9c9e2f4",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    }
+  ]
+}
