@@ -1,0 +1,74 @@
+{
+  "source": "https://chatgpt.com/share/6b17f3ea-19c0-83ee-91f2-7b2b7d0d7db7",
+  "shareId": "6b17f3ea-19c0-83ee-91f2-7b2b7d0d7db7",
+  "title": "Draw Swimsuit Outfit",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "e5efd46fc54b6836cda1f9166754212721070c11f26682c47fdc3518830f2e42",
+  "sourceFetchedAt": "2026-12-08T12:13:11.206219+00:00",
+  "taskId": "t_680206cf447a4a89a82a",
+  "selection": "explicit: last generated image only",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    3
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 2,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001e9c8211973ec7eee0f9a7c2",
+      "messageId": "091c8b91-214d-45b4-87bc-3b7130eb0c72",
+      "promptMessageId": "7cdbb303-2de7-4e77-8682-01a7a20863ce",
+      "prompt": "@draw chiffon ultra-deep v-neck one-piece swimsui",
+      "source": "https://chatgpt.com/backend-anon/share/6b17f3ea-19c0-83ee-91f2-7b2b7d0d7db7/file/file_000000001e9c8211973ec7eee0f9a7c2",
+      "declaredWidth": 939,
+      "declaredHeight": 1676,
+      "promptReferenceFileIds": [
+        "file_000000008c1481fa9d95dca457186a32"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000e04881f586ad240e83a9c016",
+      "messageId": "ab644e83-d154-4a66-a39f-9b5fb5bbff1d",
+      "promptMessageId": "c3cf66f2-e14e-4a73-a758-0d3de2888c61",
+      "prompt": "圖像 1：\n1.（x：45.8%，y：57.9%）hand wrong",
+      "source": "https://chatgpt.com/backend-anon/share/6b17f3ea-19c0-83ee-91f2-7b2b7d0d7db7/file/file_00000000e04881f586ad240e83a9c016",
+      "declaredWidth": 938,
+      "declaredHeight": 1677,
+      "promptReferenceFileIds": [
+        "file_000000001e9c8211973ec7eee0f9a7c2"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 3,
+      "fileId": "file_000000005fd081f5821baee2cfa98b89",
+      "messageId": "4718f7c7-91e8-4239-9418-0e4a531e3dd6",
+      "promptMessageId": "8bbe1d39-9b31-4c39-afe4-a048535f22d7",
+      "prompt": "hang is wrong",
+      "source": "https://chatgpt.com/backend-anon/share/6b17f3ea-19c0-83ee-91f2-7b2b7d0d7db7/file/file_000000005fd081f5821baee2cfa98b89",
+      "declaredWidth": 938,
+      "declaredHeight": 1676,
+      "promptReferenceFileIds": [
+        "file_00000000339481f88f86ea3cbfe9521b"
+      ],
+      "bytes": 2014299,
+      "sha256": "d31abfbd6fcc545ef00a495430c69260736941a46aa4fb016dd6d36743afe885",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T12:13:37.814888+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-56.png",
+      "promptFile": "images/Dress3/深V換裝-56.md",
+      "addedAt": "2026-12-08T12:13:39.646873+00:00",
+      "addedOrder": 56
+    }
+  ]
+}
