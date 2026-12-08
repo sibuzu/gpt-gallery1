@@ -1,0 +1,61 @@
+{
+  "source": "https://chatgpt.com/share/6b179f4b-bca0-83ec-94b5-5c62929fb170",
+  "shareId": "6b179f4b-bca0-83ec-94b5-5c62929fb170",
+  "title": "Swimsuit Description",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "183d7c41bdba2c1e0c257457925b89a6606bad61baedcd8bfe49c7a19732b3cb",
+  "sourceFetchedAt": "2026-12-08T06:13:37.227201+00:00",
+  "taskId": "t_b7e88e8e7c224f2fb183",
+  "selection": "explicit: second generated image only",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000517482119fd42c4a8244eccb",
+      "messageId": "4c5024a2-5f55-4b93-82b5-d118f6e736ac",
+      "promptMessageId": "53cb363a-8167-49c4-b7c3-d9bed2c03488",
+      "prompt": "ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b179f4b-bca0-83ec-94b5-5c62929fb170/file/file_00000000517482119fd42c4a8244eccb",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "promptReferenceFileIds": [
+        "file_0000000060e08211ae11ecbbb6d01e14"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000bf948230bafa0ad7596e23f4",
+      "messageId": "55469d91-1e0c-40ca-b23c-fe653f8dc633",
+      "promptMessageId": "f4182538-4de3-4e69-9c82-25ee82056659",
+      "prompt": "Ultra-deep V-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b179f4b-bca0-83ec-94b5-5c62929fb170/file/file_00000000bf948230bafa0ad7596e23f4",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "promptReferenceFileIds": [
+        "file_00000000517482119fd42c4a8244eccb"
+      ],
+      "bytes": 2438717,
+      "sha256": "16ad5bba5ae00e7a707a93146847bb103c8fb4be46101ca163e3db01cbcd709b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T06:13:55.448210+00:00",
+      "sourcePrompt": "圖像 1：\n1.（x：66.2%，y：67.4%）hand wrong",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-28.png",
+      "promptFile": "images/Dress3/深V換裝-28.md",
+      "addedAt": "2026-12-08T06:13:57.318745+00:00",
+      "addedOrder": 28
+    }
+  ]
+}

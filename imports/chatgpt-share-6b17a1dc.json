@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b17a1dc-3ccc-83e8-8824-e238af80c86b",
+  "shareId": "6b17a1dc-3ccc-83e8-8824-e238af80c86b",
+  "title": "Chiffon超深V領連身泳裝",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "9be1936a61ed66c7e52621e567195d46df48749be82f75d048a12b0f4dd87f7e",
+  "sourceFetchedAt": "2026-12-08T06:24:21.655182+00:00",
+  "taskId": "t_bd3da852b86a477daf68",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000091b48211a3495d8c8daac480",
+      "messageId": "a4f4c6e2-ca64-4c5e-8db2-c4def7389316",
+      "promptMessageId": "79def150-f90a-4302-8b44-29f4db9a3bcf",
+      "prompt": "**chiffon ultra-deep V-neck one-piece swimsuit**",
+      "source": "https://chatgpt.com/backend-anon/share/6b17a1dc-3ccc-83e8-8824-e238af80c86b/file/file_0000000091b48211a3495d8c8daac480",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_000000005eb08211b98ffd61ca66df12"
+      ],
+      "bytes": 2363344,
+      "sha256": "371e7a611de717accb04145bcdcbf8e2fbace3ceb3cdf6f2534e17815e6cb3ad",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T06:24:26.267182+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-32.png",
+      "addedAt": "2026-12-08T06:24:26.267220+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress3/深V換裝-32.md"
+    }
+  ]
+}

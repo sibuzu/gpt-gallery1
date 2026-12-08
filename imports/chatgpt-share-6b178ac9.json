@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b178ac9-d81c-83ee-8f18-c1477e94c239",
+  "shareId": "6b178ac9-d81c-83ee-8f18-c1477e94c239",
+  "title": "New chat",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "abd9be2b0fbe38e900dc0b9297281be40d308d84727c891b7a443b165181997f",
+  "sourceFetchedAt": "2026-12-08T04:43:59.657951+00:00",
+  "taskId": "t_46b91c9977654dedb6d2",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008e9881fab8e8199808a13c28",
+      "messageId": "c06a1d85-58d8-4afc-8390-3fb4bbdc8e4d",
+      "promptMessageId": "863fa484-2820-4025-9269-38ca72709970",
+      "prompt": "深v超短迷你裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b178ac9-d81c-83ee-8f18-c1477e94c239/file/file_000000008e9881fab8e8199808a13c28",
+      "declaredWidth": 940,
+      "declaredHeight": 1674,
+      "promptReferenceFileIds": [
+        "file_0000000045ec8211899b868af1a5d426"
+      ],
+      "bytes": 2071849,
+      "sha256": "cb4adbf11a32e1bb5604b2fe4a5ee665607fa60594539f703207ecbc30f7b875",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T04:44:02.697351+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-11.png",
+      "addedAt": "2026-12-08T04:44:02.697383+00:00",
+      "addedOrder": 11,
+      "promptFile": "images/Dress3/深V換裝-11.md"
+    }
+  ]
+}

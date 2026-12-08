@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b1792c4-bdf8-83e8-a0e2-93f522b32de7",
+  "shareId": "6b1792c4-bdf8-83e8-a0e2-93f522b32de7",
+  "title": "Ultra Deep V Neck Swimsuit",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "8f91f101b43f0ff2d24190cb378dad047b8f3d6f28449d7305d5cfbbcb61bb7e",
+  "sourceFetchedAt": "2026-12-08T05:18:06.012185+00:00",
+  "taskId": "t_6c33988172814c42a8b8",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ed0c8211a9461f3b65486955",
+      "messageId": "764d7378-f2a0-40a6-914a-51ef22230c78",
+      "promptMessageId": "e5eecd60-0242-4fe6-9537-4498db204a2e",
+      "prompt": "**Ultra-deep V-neck one-piece swimsuit**",
+      "source": "https://chatgpt.com/backend-anon/share/6b1792c4-bdf8-83e8-a0e2-93f522b32de7/file/file_00000000ed0c8211a9461f3b65486955",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000e8b082119f91751f6aac50c3"
+      ],
+      "bytes": 2275609,
+      "sha256": "87bef5edec5925858f4ec0135105a7ab61aafffe43aa88b87467d96cd28fd779",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T05:18:08.875830+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-24.png",
+      "addedAt": "2026-12-08T05:18:08.875857+00:00",
+      "addedOrder": 24,
+      "promptFile": "images/Dress3/深V換裝-24.md"
+    }
+  ]
+}

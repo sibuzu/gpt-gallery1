@@ -1,0 +1,58 @@
+{
+  "source": "https://chatgpt.com/share/6b179c2b-5418-83ec-8f3a-0c219bd92ffc",
+  "shareId": "6b179c2b-5418-83ec-8f3a-0c219bd92ffc",
+  "title": "Ultra Deep V Neck Swimsuit",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "a56686713ac3905c7142e6b008ad14f9793adc7c51713ad5a0a1f488e08b73e1",
+  "sourceFetchedAt": "2026-12-08T05:59:04.826018+00:00",
+  "taskId": "t_21fb0ca540854858a4fa",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000bfac82118c95770328d99716",
+      "messageId": "faf0d601-0785-490c-9159-d4355db62a72",
+      "promptMessageId": "bbb214fe-bd47-4869-9a5f-798966f37938",
+      "prompt": "ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b179c2b-5418-83ec-8f3a-0c219bd92ffc/file/file_00000000bfac82118c95770328d99716",
+      "declaredWidth": 845,
+      "declaredHeight": 1860,
+      "promptReferenceFileIds": [
+        "file_000000005fe881fa82264f188dfeeab7"
+      ],
+      "bytes": 2417856,
+      "sha256": "f2db981ba7ae3d4dd8621f1b4bb0a3fefc5c4e543861ff70439a852f8dcf591a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T05:59:07.690383+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-26.png",
+      "addedAt": "2026-12-08T05:59:07.690416+00:00",
+      "addedOrder": 26,
+      "promptFile": "images/Dress3/深V換裝-26.md",
+      "transformation": {
+        "type": "crop",
+        "box": [
+          0,
+          227,
+          845,
+          1615
+        ],
+        "outputWidth": 845,
+        "outputHeight": 1388,
+        "outputSHA256": "09931759d2d41dd2b0602615dc68ce43f577b9c7203bb0423a9c2dee11c0e25a"
+      }
+    }
+  ]
+}

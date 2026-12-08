@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b178ce2-0bfc-83e8-b543-8640c45f29ff",
+  "shareId": "6b178ce2-0bfc-83e8-b543-8640c45f29ff",
+  "title": "New chat",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "bc057871c2d0ffa12550d032f8f3c74ad6fa2565f4293f861dc67f0c4f8ae47f",
+  "sourceFetchedAt": "2026-12-08T04:52:48.795021+00:00",
+  "taskId": "t_76f35410c1684daf8c44",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000069cc8211a7b8188b25aa816c",
+      "messageId": "bf659b40-99ab-42ff-8c0e-f98e41113923",
+      "promptMessageId": "fe1ea5ce-8c17-44f7-96c2-8ac3e6352476",
+      "prompt": "極深V",
+      "source": "https://chatgpt.com/backend-anon/share/6b178ce2-0bfc-83e8-b543-8640c45f29ff/file/file_0000000069cc8211a7b8188b25aa816c",
+      "declaredWidth": 940,
+      "declaredHeight": 1674,
+      "promptReferenceFileIds": [
+        "file_0000000039bc8211ad481755ccac0423"
+      ],
+      "bytes": 1974936,
+      "sha256": "f169530fd28f07efb99ea41da72fb22ac31074b75f514eb0a7a4b2cd2f6e901e",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T04:52:51.616926+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-14.png",
+      "addedAt": "2026-12-08T04:52:51.616953+00:00",
+      "addedOrder": 14,
+      "promptFile": "images/Dress3/深V換裝-14.md"
+    }
+  ]
+}
