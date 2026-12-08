@@ -34,10 +34,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T17:16:35.270857+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V動漫-15.png",
+      "image": "images/Dress3/深V動漫-07.png",
       "addedAt": "2026-12-07T17:16:35.270891+00:00",
       "addedOrder": 20,
-      "promptFile": "images/Dress3/深V動漫-15.md"
+      "promptFile": "images/Dress3/深V動漫-07.md",
+      "originalImage": "images/Dress3/深V動漫-15.png",
+      "originalPromptFile": "images/Dress3/深V動漫-15.md"
     }
   ]
 }

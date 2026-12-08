@@ -37,8 +37,8 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T07:03:25.773382+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-34.png",
-      "promptFile": "images/Dress3/深V換裝-34.md",
+      "image": "images/Dress3/深V換裝-30.png",
+      "promptFile": "images/Dress3/深V換裝-30.md",
       "addedAt": "2026-12-08T07:04:07.836610+00:00",
       "addedOrder": 34,
       "transformation": {
@@ -52,7 +52,9 @@
         "outputWidth": 846,
         "outputHeight": 1502,
         "outputSHA256": "07542f5bb700145f04a2ab3ab0acc9ce7c565e3ae44f7bf575f0775dcbc21bcc"
-      }
+      },
+      "originalImage": "images/Dress3/深V換裝-34.png",
+      "originalPromptFile": "images/Dress3/深V換裝-34.md"
     }
   ]
 }

@@ -1,9 +1,99 @@
 window.__GALLERY_IMAGES__ = [
   {
+    "category": "Dress2",
+    "src": "images/Dress2/深V束身連體-51.png",
+    "hasDescription": true,
+    "title": "深V束身連體-51",
+    "width": 1535,
+    "height": 1024,
+    "addedAt": "2026-12-08T11:58:53.347636+00:00",
+    "addedOrder": 51
+  },
+  {
+    "category": "Dress2",
+    "src": "images/Dress2/深V束身連體-52.png",
+    "hasDescription": true,
+    "title": "深V束身連體-52",
+    "width": 1448,
+    "height": 1086,
+    "addedAt": "2026-12-08T11:41:46.450503+00:00",
+    "addedOrder": 51
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-47.png",
+    "hasDescription": true,
+    "title": "深V換裝-47",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-08T11:34:43.521693+00:00",
+    "addedOrder": 51
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-46.png",
+    "hasDescription": true,
+    "title": "深V換裝-46",
+    "width": 1157,
+    "height": 2048,
+    "addedAt": "2026-12-08T11:34:40.056306+00:00",
+    "addedOrder": 50
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-45.png",
+    "hasDescription": true,
+    "title": "深V換裝-45",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T11:31:34.543919+00:00",
+    "addedOrder": 49
+  },
+  {
     "category": "Dress3",
     "src": "images/Dress3/深V換裝-44.png",
     "hasDescription": true,
     "title": "深V換裝-44",
+    "width": 1365,
+    "height": 2048,
+    "addedAt": "2026-12-08T11:31:30.876474+00:00",
+    "addedOrder": 48
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-43.png",
+    "hasDescription": true,
+    "title": "深V換裝-43",
+    "width": 941,
+    "height": 1671,
+    "addedAt": "2026-12-08T11:24:54.946217+00:00",
+    "addedOrder": 47
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-42.png",
+    "hasDescription": true,
+    "title": "深V換裝-42",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-08T11:24:54.946209+00:00",
+    "addedOrder": 46
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-41.png",
+    "hasDescription": true,
+    "title": "深V換裝-41",
+    "width": 1152,
+    "height": 2048,
+    "addedAt": "2026-12-08T11:24:51.205875+00:00",
+    "addedOrder": 45
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-40.png",
+    "hasDescription": true,
+    "title": "深V換裝-40",
     "width": 940,
     "height": 1673,
     "addedAt": "2026-12-08T11:11:42.521420+00:00",
@@ -11,9 +101,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-43.png",
+    "src": "images/Dress3/深V換裝-39.png",
     "hasDescription": true,
-    "title": "深V換裝-43",
+    "title": "深V換裝-39",
     "width": 940,
     "height": 1673,
     "addedAt": "2026-12-08T11:11:42.521416+00:00",
@@ -21,9 +111,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-42.png",
+    "src": "images/Dress3/深V換裝-38.png",
     "hasDescription": true,
-    "title": "深V換裝-42",
+    "title": "深V換裝-38",
     "width": 940,
     "height": 1673,
     "addedAt": "2026-12-08T11:11:42.521411+00:00",
@@ -31,9 +121,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-41.png",
+    "src": "images/Dress3/深V換裝-37.png",
     "hasDescription": true,
-    "title": "深V換裝-41",
+    "title": "深V換裝-37",
     "width": 940,
     "height": 1673,
     "addedAt": "2026-12-08T11:11:42.521402+00:00",
@@ -41,53 +131,13 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-40.png",
+    "src": "images/Dress3/深V換裝-36.png",
     "hasDescription": true,
-    "title": "深V換裝-40",
+    "title": "深V換裝-36",
     "width": 960,
     "height": 1706,
     "addedAt": "2026-12-08T11:11:36.474510+00:00",
     "addedOrder": 40
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V換裝-39.png",
-    "hasDescription": true,
-    "title": "深V換裝-39",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-08T10:35:14.297180+00:00",
-    "addedOrder": 39
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V換裝-38.png",
-    "hasDescription": true,
-    "title": "深V換裝-38",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-08T10:35:10.457534+00:00",
-    "addedOrder": 38
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V換裝-37.png",
-    "hasDescription": true,
-    "title": "深V換裝-37",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-08T07:12:20.063728+00:00",
-    "addedOrder": 37
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V換裝-36.png",
-    "hasDescription": true,
-    "title": "深V換裝-36",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-08T07:12:20.063722+00:00",
-    "addedOrder": 36
   },
   {
     "category": "Dress3",
@@ -96,28 +146,28 @@ window.__GALLERY_IMAGES__ = [
     "title": "深V換裝-35",
     "width": 941,
     "height": 1672,
-    "addedAt": "2026-12-08T07:12:13.248496+00:00",
-    "addedOrder": 35
+    "addedAt": "2026-12-08T10:35:14.297180+00:00",
+    "addedOrder": 39
   },
   {
     "category": "Dress3",
     "src": "images/Dress3/深V換裝-34.png",
     "hasDescription": true,
     "title": "深V換裝-34",
-    "width": 846,
-    "height": 1502,
-    "addedAt": "2026-12-08T07:04:07.836610+00:00",
-    "addedOrder": 34
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-08T10:35:10.457534+00:00",
+    "addedOrder": 38
   },
   {
     "category": "Dress3",
     "src": "images/Dress3/深V換裝-33.png",
     "hasDescription": true,
     "title": "深V換裝-33",
-    "width": 699,
-    "height": 1242,
-    "addedAt": "2026-12-08T07:04:07.389416+00:00",
-    "addedOrder": 33
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-08T07:12:20.063728+00:00",
+    "addedOrder": 37
   },
   {
     "category": "Dress3",
@@ -126,8 +176,8 @@ window.__GALLERY_IMAGES__ = [
     "title": "深V換裝-32",
     "width": 941,
     "height": 1672,
-    "addedAt": "2026-12-08T06:24:26.267220+00:00",
-    "addedOrder": 32
+    "addedAt": "2026-12-08T07:12:20.063722+00:00",
+    "addedOrder": 36
   },
   {
     "category": "Dress3",
@@ -136,14 +186,54 @@ window.__GALLERY_IMAGES__ = [
     "title": "深V換裝-31",
     "width": 941,
     "height": 1672,
-    "addedAt": "2026-12-08T06:22:37.620902+00:00",
-    "addedOrder": 31
+    "addedAt": "2026-12-08T07:12:13.248496+00:00",
+    "addedOrder": 35
   },
   {
     "category": "Dress3",
     "src": "images/Dress3/深V換裝-30.png",
     "hasDescription": true,
     "title": "深V換裝-30",
+    "width": 846,
+    "height": 1502,
+    "addedAt": "2026-12-08T07:04:07.836610+00:00",
+    "addedOrder": 34
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-29.png",
+    "hasDescription": true,
+    "title": "深V換裝-29",
+    "width": 699,
+    "height": 1242,
+    "addedAt": "2026-12-08T07:04:07.389416+00:00",
+    "addedOrder": 33
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-51.png",
+    "hasDescription": true,
+    "title": "深V換裝-51",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-08T06:24:26.267220+00:00",
+    "addedOrder": 32
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-50.png",
+    "hasDescription": true,
+    "title": "深V換裝-50",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-08T06:22:37.620902+00:00",
+    "addedOrder": 31
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-49.png",
+    "hasDescription": true,
+    "title": "深V換裝-49",
     "width": 943,
     "height": 1668,
     "addedAt": "2026-12-08T06:20:23.594791+00:00",
@@ -151,9 +241,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-29.png",
+    "src": "images/Dress3/深V換裝-48.png",
     "hasDescription": true,
-    "title": "深V換裝-29",
+    "title": "深V換裝-48",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-08T06:17:58.982241+00:00",
@@ -241,9 +331,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-20.png",
+    "src": "images/Dress3/深V換裝-19.png",
     "hasDescription": true,
-    "title": "深V換裝-20",
+    "title": "深V換裝-19",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-08T05:06:35.885735+00:00",
@@ -251,9 +341,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-19.png",
+    "src": "images/Dress3/深V換裝-20.png",
     "hasDescription": true,
-    "title": "深V換裝-19",
+    "title": "深V換裝-20",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-08T05:04:59.412325+00:00",
@@ -351,13 +441,23 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-09.png",
+    "src": "images/Dress3/深V換裝-07.png",
     "hasDescription": true,
-    "title": "深V換裝-09",
+    "title": "深V換裝-07",
     "width": 940,
     "height": 1672,
     "addedAt": "2026-12-08T04:39:59.399219+00:00",
     "addedOrder": 9
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝-09.png",
+    "hasDescription": true,
+    "title": "深V換裝-09",
+    "width": 940,
+    "height": 1674,
+    "addedAt": "2026-12-08T04:34:04.269717+00:00",
+    "addedOrder": 8
   },
   {
     "category": "Dress3",
@@ -366,24 +466,14 @@ window.__GALLERY_IMAGES__ = [
     "title": "深V換裝-08",
     "width": 940,
     "height": 1674,
-    "addedAt": "2026-12-08T04:34:04.269717+00:00",
-    "addedOrder": 8
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V換裝-07.png",
-    "hasDescription": true,
-    "title": "深V換裝-07",
-    "width": 940,
-    "height": 1674,
     "addedAt": "2026-12-08T04:30:57.233314+00:00",
     "addedOrder": 7
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-06.png",
+    "src": "images/Dress3/深V換裝-04.png",
     "hasDescription": true,
-    "title": "深V換裝-06",
+    "title": "深V換裝-04",
     "width": 955,
     "height": 1647,
     "addedAt": "2026-12-08T04:20:59.888013+00:00",
@@ -401,9 +491,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-04.webp",
+    "src": "images/Dress3/深V換裝-01.webp",
     "hasDescription": true,
-    "title": "深V換裝-04",
+    "title": "深V換裝-01",
     "width": 891,
     "height": 1536,
     "addedAt": "2026-12-08T04:20:56.594815+00:00",
@@ -421,9 +511,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-02.png",
+    "src": "images/Dress3/深V換裝-06.png",
     "hasDescription": true,
-    "title": "深V換裝-02",
+    "title": "深V換裝-06",
     "width": 1514,
     "height": 1039,
     "addedAt": "2026-12-08T04:18:05.146999+00:00",
@@ -431,9 +521,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝-01.png",
+    "src": "images/Dress3/深V換裝-02.png",
     "hasDescription": true,
-    "title": "深V換裝-01",
+    "title": "深V換裝-02",
     "width": 955,
     "height": 1647,
     "addedAt": "2026-12-08T04:16:32.964349+00:00",
@@ -641,133 +731,13 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-54.png",
+    "src": "images/Dress3/迪士尼公主-25.png",
     "hasDescription": true,
-    "title": "迪士尼公主-54",
+    "title": "迪士尼公主-25",
     "width": 1122,
     "height": 1402,
     "addedAt": "2026-12-07T19:57:18.982037+00:00",
     "addedOrder": 54
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-52.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-52",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:46:22.837793+00:00",
-    "addedOrder": 52
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-51.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-51",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:42:58.962098+00:00",
-    "addedOrder": 51
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-17.png",
-    "hasDescription": true,
-    "title": "深V動漫-17",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-12-07T19:39:48.016377+00:00",
-    "addedOrder": 17
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-16.png",
-    "hasDescription": true,
-    "title": "深V動漫-16",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-12-07T19:31:49.101012+00:00",
-    "addedOrder": 16
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-50.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-50",
-    "width": 1086,
-    "height": 1448,
-    "addedAt": "2026-12-07T19:22:53.245332+00:00",
-    "addedOrder": 50
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-49.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-49",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T19:13:38.710663+00:00",
-    "addedOrder": 49
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-48.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-48",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:10:17.642748+00:00",
-    "addedOrder": 48
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-47.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-47",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:08:47.780801+00:00",
-    "addedOrder": 47
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-46.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-46",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:07:24.445028+00:00",
-    "addedOrder": 46
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-45.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-45",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:06:01.430251+00:00",
-    "addedOrder": 45
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-44.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-44",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-12-07T19:04:40.118152+00:00",
-    "addedOrder": 44
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-43.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-43",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T19:01:57.068843+00:00",
-    "addedOrder": 43
   },
   {
     "category": "Dress3",
@@ -776,78 +746,68 @@ window.__GALLERY_IMAGES__ = [
     "title": "迪士尼公主-42",
     "width": 1024,
     "height": 1536,
-    "addedAt": "2026-12-07T18:59:20.988170+00:00",
-    "addedOrder": 42
+    "addedAt": "2026-12-07T19:46:22.837793+00:00",
+    "addedOrder": 52
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-43.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-43",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T19:42:58.962098+00:00",
+    "addedOrder": 51
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-08.png",
+    "hasDescription": true,
+    "title": "深V動漫-08",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T19:39:48.016377+00:00",
+    "addedOrder": 17
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-05.png",
+    "hasDescription": true,
+    "title": "深V動漫-05",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T19:31:49.101012+00:00",
+    "addedOrder": 16
   },
   {
     "category": "Dress3",
     "src": "images/Dress3/迪士尼公主-41.png",
     "hasDescription": true,
     "title": "迪士尼公主-41",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:57:25.033991+00:00",
-    "addedOrder": 41
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-40.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-40",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:54:55.295120+00:00",
-    "addedOrder": 40
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-39.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-39",
     "width": 1086,
     "height": 1448,
-    "addedAt": "2026-12-07T18:53:34.090673+00:00",
-    "addedOrder": 39
+    "addedAt": "2026-12-07T19:22:53.245332+00:00",
+    "addedOrder": 50
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-38.png",
+    "src": "images/Dress3/迪士尼公主-11.png",
     "hasDescription": true,
-    "title": "迪士尼公主-38",
-    "width": 1086,
-    "height": 1448,
-    "addedAt": "2026-12-07T18:52:07.887326+00:00",
-    "addedOrder": 38
+    "title": "迪士尼公主-11",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T19:13:38.710663+00:00",
+    "addedOrder": 49
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-37.png",
+    "src": "images/Dress3/迪士尼公主-18.png",
     "hasDescription": true,
-    "title": "迪士尼公主-37",
+    "title": "迪士尼公主-18",
     "width": 1024,
     "height": 1536,
-    "addedAt": "2026-12-07T18:48:30.938122+00:00",
-    "addedOrder": 37
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-36.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-36",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:47:08.454810+00:00",
-    "addedOrder": 36
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-35.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-35",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:47:06.157680+00:00",
-    "addedOrder": 35
+    "addedAt": "2026-12-07T19:10:17.642748+00:00",
+    "addedOrder": 48
   },
   {
     "category": "Dress3",
@@ -856,208 +816,8 @@ window.__GALLERY_IMAGES__ = [
     "title": "迪士尼公主-34",
     "width": 1024,
     "height": 1536,
-    "addedAt": "2026-12-07T18:45:40.450525+00:00",
-    "addedOrder": 34
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-33.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-33",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:41:57.404699+00:00",
-    "addedOrder": 33
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-30.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-30",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:37:26.815249+00:00",
-    "addedOrder": 30
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-29.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-29",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:34:13.770279+00:00",
-    "addedOrder": 29
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-28.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-28",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:32:19.013390+00:00",
-    "addedOrder": 28
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-25.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-25",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:29:30.166713+00:00",
-    "addedOrder": 25
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-24.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-24",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:27:25.062289+00:00",
-    "addedOrder": 24
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-23.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-23",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:26:05.252730+00:00",
-    "addedOrder": 23
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-22.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-22",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:26:05.252721+00:00",
-    "addedOrder": 22
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-21.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-21",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T18:24:05.348818+00:00",
-    "addedOrder": 21
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-15.png",
-    "hasDescription": true,
-    "title": "深V動漫-15",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T17:16:35.270891+00:00",
-    "addedOrder": 20
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-14.png",
-    "hasDescription": true,
-    "title": "深V動漫-14",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T17:09:52.029505+00:00",
-    "addedOrder": 19
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-13.png",
-    "hasDescription": true,
-    "title": "深V動漫-13",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T17:04:19.374358+00:00",
-    "addedOrder": 18
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-12.png",
-    "hasDescription": true,
-    "title": "深V動漫-12",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T16:57:39.070582+00:00",
-    "addedOrder": 17
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-16.png",
-    "hasDescription": true,
-    "title": "迪士尼公主-16",
-    "width": 940,
-    "height": 1672,
-    "addedAt": "2026-12-07T16:53:39.248368+00:00",
-    "addedOrder": 16
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-11.png",
-    "hasDescription": true,
-    "title": "深V動漫-11",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T16:45:58.180358+00:00",
-    "addedOrder": 15
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-10.png",
-    "hasDescription": true,
-    "title": "深V動漫-10",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T15:57:06.691055+00:00",
-    "addedOrder": 14
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-09.png",
-    "hasDescription": true,
-    "title": "深V動漫-09",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T15:55:45.544792+00:00",
-    "addedOrder": 13
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-08.png",
-    "hasDescription": true,
-    "title": "深V動漫-08",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T15:50:59.514935+00:00",
-    "addedOrder": 12
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-07.png",
-    "hasDescription": true,
-    "title": "深V動漫-07",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T15:43:47.571121+00:00",
-    "addedOrder": 11
-  },
-  {
-    "category": "Dress3",
-    "src": "images/Dress3/深V動漫-06.png",
-    "hasDescription": true,
-    "title": "深V動漫-06",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-07T15:37:16.279717+00:00",
-    "addedOrder": 10
+    "addedAt": "2026-12-07T19:08:47.780801+00:00",
+    "addedOrder": 47
   },
   {
     "category": "Dress3",
@@ -1066,18 +826,188 @@ window.__GALLERY_IMAGES__ = [
     "title": "迪士尼公主-09",
     "width": 1024,
     "height": 1536,
-    "addedAt": "2026-12-07T15:32:32.774672+00:00",
-    "addedOrder": 9
+    "addedAt": "2026-12-07T19:07:24.445028+00:00",
+    "addedOrder": 46
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-08.png",
+    "src": "images/Dress3/迪士尼公主-22.png",
     "hasDescription": true,
-    "title": "迪士尼公主-08",
+    "title": "迪士尼公主-22",
     "width": 1024,
     "height": 1536,
-    "addedAt": "2026-12-07T15:22:45.924280+00:00",
-    "addedOrder": 8
+    "addedAt": "2026-12-07T19:06:01.430251+00:00",
+    "addedOrder": 45
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-03.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-03",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-07T19:04:40.118152+00:00",
+    "addedOrder": 44
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-14.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-14",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T19:01:57.068843+00:00",
+    "addedOrder": 43
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-37.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-37",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:59:20.988170+00:00",
+    "addedOrder": 42
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-40.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-40",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:57:25.033991+00:00",
+    "addedOrder": 41
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-31.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-31",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:54:55.295120+00:00",
+    "addedOrder": 40
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-30.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-30",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-07T18:53:34.090673+00:00",
+    "addedOrder": 39
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-36.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-36",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-07T18:52:07.887326+00:00",
+    "addedOrder": 38
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-35.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-35",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:48:30.938122+00:00",
+    "addedOrder": 37
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-33.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-33",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:47:08.454810+00:00",
+    "addedOrder": 36
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-39.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-39",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:47:06.157680+00:00",
+    "addedOrder": 35
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-38.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-38",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:45:40.450525+00:00",
+    "addedOrder": 34
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-29.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-29",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:41:57.404699+00:00",
+    "addedOrder": 33
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-27.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-27",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:37:26.815249+00:00",
+    "addedOrder": 30
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-26.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-26",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:34:13.770279+00:00",
+    "addedOrder": 29
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-24.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-24",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:32:19.013390+00:00",
+    "addedOrder": 28
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-17.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-17",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:29:30.166713+00:00",
+    "addedOrder": 25
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-13.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-13",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:27:25.062289+00:00",
+    "addedOrder": 24
   },
   {
     "category": "Dress3",
@@ -1086,14 +1016,174 @@ window.__GALLERY_IMAGES__ = [
     "title": "迪士尼公主-07",
     "width": 1024,
     "height": 1536,
-    "addedAt": "2026-12-07T15:19:28.499559+00:00",
-    "addedOrder": 7
+    "addedAt": "2026-12-07T18:26:05.252730+00:00",
+    "addedOrder": 23
   },
   {
     "category": "Dress3",
     "src": "images/Dress3/迪士尼公主-06.png",
     "hasDescription": true,
     "title": "迪士尼公主-06",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:26:05.252721+00:00",
+    "addedOrder": 22
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-20.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-20",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T18:24:05.348818+00:00",
+    "addedOrder": 21
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-07.png",
+    "hasDescription": true,
+    "title": "深V動漫-07",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T17:16:35.270891+00:00",
+    "addedOrder": 20
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-06.png",
+    "hasDescription": true,
+    "title": "深V動漫-06",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T17:09:52.029505+00:00",
+    "addedOrder": 19
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-02.png",
+    "hasDescription": true,
+    "title": "深V動漫-02",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T17:04:19.374358+00:00",
+    "addedOrder": 18
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-15.png",
+    "hasDescription": true,
+    "title": "深V動漫-15",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T16:57:39.070582+00:00",
+    "addedOrder": 17
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-10.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-10",
+    "width": 940,
+    "height": 1672,
+    "addedAt": "2026-12-07T16:53:39.248368+00:00",
+    "addedOrder": 16
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-17.png",
+    "hasDescription": true,
+    "title": "深V動漫-17",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T16:45:58.180358+00:00",
+    "addedOrder": 15
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-14.png",
+    "hasDescription": true,
+    "title": "深V動漫-14",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T15:57:06.691055+00:00",
+    "addedOrder": 14
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-13.png",
+    "hasDescription": true,
+    "title": "深V動漫-13",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T15:55:45.544792+00:00",
+    "addedOrder": 13
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-09.png",
+    "hasDescription": true,
+    "title": "深V動漫-09",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T15:50:59.514935+00:00",
+    "addedOrder": 12
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-12.png",
+    "hasDescription": true,
+    "title": "深V動漫-12",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T15:43:47.571121+00:00",
+    "addedOrder": 11
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-01.png",
+    "hasDescription": true,
+    "title": "深V動漫-01",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T15:37:16.279717+00:00",
+    "addedOrder": 10
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-32.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-32",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T15:32:32.774672+00:00",
+    "addedOrder": 9
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-16.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-16",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T15:22:45.924280+00:00",
+    "addedOrder": 8
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-15.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-15",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-07T15:19:28.499559+00:00",
+    "addedOrder": 7
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-12.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-12",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T15:12:35.973306+00:00",
@@ -1121,9 +1211,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-03.png",
+    "src": "images/Dress3/迪士尼公主-01.png",
     "hasDescription": true,
-    "title": "迪士尼公主-03",
+    "title": "迪士尼公主-01",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:57:59.654253+00:00",
@@ -1131,9 +1221,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-02.png",
+    "src": "images/Dress3/迪士尼公主-19.png",
     "hasDescription": true,
-    "title": "迪士尼公主-02",
+    "title": "迪士尼公主-19",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:48:52.039109+00:00",
@@ -1141,9 +1231,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-01.png",
+    "src": "images/Dress3/迪士尼公主-23.png",
     "hasDescription": true,
-    "title": "迪士尼公主-01",
+    "title": "迪士尼公主-23",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:44:59.555157+00:00",
@@ -1161,9 +1251,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-32.png",
+    "src": "images/Dress3/迪士尼公主-21.png",
     "hasDescription": true,
-    "title": "迪士尼公主-32",
+    "title": "迪士尼公主-21",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:38:32.780164+00:00",
@@ -1171,9 +1261,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-31.png",
+    "src": "images/Dress3/迪士尼公主-08.png",
     "hasDescription": true,
-    "title": "迪士尼公主-31",
+    "title": "迪士尼公主-08",
     "width": 1122,
     "height": 1402,
     "addedAt": "2026-12-07T14:34:47.047367+00:00",
@@ -1181,9 +1271,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V動漫-05.png",
+    "src": "images/Dress3/深V動漫-03.png",
     "hasDescription": true,
-    "title": "深V動漫-05",
+    "title": "深V動漫-03",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:34:44.234528+00:00",
@@ -1201,9 +1291,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V動漫-03.png",
+    "src": "images/Dress3/深V動漫-16.png",
     "hasDescription": true,
-    "title": "深V動漫-03",
+    "title": "深V動漫-16",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:18:18.931649+00:00",
@@ -1211,9 +1301,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V動漫-02.png",
+    "src": "images/Dress3/深V動漫-11.png",
     "hasDescription": true,
-    "title": "深V動漫-02",
+    "title": "深V動漫-11",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:15:43.105645+00:00",
@@ -1221,9 +1311,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V動漫-01.png",
+    "src": "images/Dress3/深V動漫-10.png",
     "hasDescription": true,
-    "title": "深V動漫-01",
+    "title": "深V動漫-10",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:15:43.105636+00:00",
@@ -1231,9 +1321,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-27.png",
+    "src": "images/Dress3/迪士尼公主-02.png",
     "hasDescription": true,
-    "title": "迪士尼公主-27",
+    "title": "迪士尼公主-02",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:10:01.292221+00:00",
@@ -1241,9 +1331,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/迪士尼公主-26.png",
+    "src": "images/Dress3/迪士尼公主-28.png",
     "hasDescription": true,
-    "title": "迪士尼公主-26",
+    "title": "迪士尼公主-28",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T14:07:59.657963+00:00",
@@ -2821,9 +2911,9 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-52.png",
+    "src": "images/Dress2/深V束身連體-53.png",
     "hasDescription": true,
-    "title": "深V束身連體-52",
+    "title": "深V束身連體-53",
     "width": 1199,
     "height": 1312,
     "addedAt": "2026-12-07T04:09:17.628513+00:00",
@@ -3020,20 +3110,20 @@ window.__GALLERY_IMAGES__ = [
     "addedOrder": 31
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-30.png",
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-45.png",
     "hasDescription": true,
-    "title": "深V束身連體-30",
+    "title": "迪士尼公主-45",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-07T03:57:34.797274+00:00",
     "addedOrder": 30
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-29.png",
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-44.png",
     "hasDescription": true,
-    "title": "深V束身連體-29",
+    "title": "迪士尼公主-44",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-07T03:57:34.797263+00:00",
@@ -3051,16 +3141,6 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-27.png",
-    "hasDescription": true,
-    "title": "深V束身連體-27",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T03:54:23.932443+00:00",
-    "addedOrder": 27
-  },
-  {
-    "category": "Dress2",
     "src": "images/Dress2/深V束身連體-26.png",
     "hasDescription": true,
     "title": "深V束身連體-26",
@@ -3068,16 +3148,6 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672,
     "addedAt": "2026-12-07T03:53:57.808353+00:00",
     "addedOrder": 26
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-25.png",
-    "hasDescription": true,
-    "title": "深V束身連體-25",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-12-07T03:53:56.920840+00:00",
-    "addedOrder": 25
   },
   {
     "category": "Dress2",
@@ -3160,110 +3230,110 @@ window.__GALLERY_IMAGES__ = [
     "addedOrder": 17
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-16.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-26.png",
     "hasDescription": true,
-    "title": "深V束身連體-16",
+    "title": "深V動漫-26",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:51:12.250236+00:00",
     "addedOrder": 16
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-15.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-19.png",
     "hasDescription": true,
-    "title": "深V束身連體-15",
+    "title": "深V動漫-19",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:51:11.680363+00:00",
     "addedOrder": 15
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-14.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-24.png",
     "hasDescription": true,
-    "title": "深V束身連體-14",
+    "title": "深V動漫-24",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:50:29.356889+00:00",
     "addedOrder": 14
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-13.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-23.png",
     "hasDescription": true,
-    "title": "深V束身連體-13",
+    "title": "深V動漫-23",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:50:25.789314+00:00",
     "addedOrder": 13
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-12.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-22.png",
     "hasDescription": true,
-    "title": "深V束身連體-12",
+    "title": "深V動漫-22",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:49:54.873300+00:00",
     "addedOrder": 12
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-11.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-27.png",
     "hasDescription": true,
-    "title": "深V束身連體-11",
+    "title": "深V動漫-27",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:49:33.341764+00:00",
     "addedOrder": 11
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-10.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-18.png",
     "hasDescription": true,
-    "title": "深V束身連體-10",
+    "title": "深V動漫-18",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:49:10.408336+00:00",
     "addedOrder": 10
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-09.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-25.png",
     "hasDescription": true,
-    "title": "深V束身連體-09",
+    "title": "深V動漫-25",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:49:10.408333+00:00",
     "addedOrder": 9
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-08.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-20.png",
     "hasDescription": true,
-    "title": "深V束身連體-08",
+    "title": "深V動漫-20",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:49:10.408327+00:00",
     "addedOrder": 8
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-07.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-21.png",
     "hasDescription": true,
-    "title": "深V束身連體-07",
+    "title": "深V動漫-21",
     "width": 1024,
     "height": 1536,
     "addedAt": "2026-12-07T03:49:10.408319+00:00",
     "addedOrder": 7
   },
   {
-    "category": "Dress2",
-    "src": "images/Dress2/深V束身連體-06.png",
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-28.png",
     "hasDescription": true,
-    "title": "深V束身連體-06",
+    "title": "深V動漫-28",
     "width": 1672,
     "height": 941,
     "addedAt": "2026-12-07T03:48:28.146489+00:00",
@@ -3831,246 +3901,6 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-92.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-92",
-    "width": 941,
-    "height": 1671,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 16
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-91.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-91",
-    "width": 941,
-    "height": 1671,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 15
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-90.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-90",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 14
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-89.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-89",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 13
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-88.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-88",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 12
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-87.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-87",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 11
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-86.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-86",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 10
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-85.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-85",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 9
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-84.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-84",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 8
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-83.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-83",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 7
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-82.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-82",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 6
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-81.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-81",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 5
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-80.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-80",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 4
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-79.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-79",
-    "width": 941,
-    "height": 1672,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 3
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-78.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-78",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 2
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-77.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-77",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T11:10:44.005648+00:00",
-    "addedOrder": 1
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-76.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-76",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T10:11:37.454446+00:00",
-    "addedOrder": 1
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-75.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-75",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 11
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-74.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-74",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 10
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-73.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-73",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 9
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-72.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-72",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 8
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-71.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-71",
-    "width": 1199,
-    "height": 1312,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 7
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-70.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-70",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 6
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-69.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-69",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-11-23T10:08:56.211949+00:00",
-    "addedOrder": 5
-  },
-  {
-    "category": "Dress2",
     "src": "images/Dress2/一字領裙_寬鬆-68.png",
     "hasDescription": true,
     "title": "一字領裙_寬鬆-68",
@@ -4171,16 +4001,6 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-58.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-58",
-    "width": 1086,
-    "height": 1448,
-    "addedAt": "2026-11-23T09:56:01.146192+00:00",
-    "addedOrder": 12
-  },
-  {
-    "category": "Dress2",
     "src": "images/Dress2/一字領裙_寬鬆-57.png",
     "hasDescription": true,
     "title": "一字領裙_寬鬆-57",
@@ -4188,16 +4008,6 @@ window.__GALLERY_IMAGES__ = [
     "height": 1402,
     "addedAt": "2026-11-23T09:56:01.146192+00:00",
     "addedOrder": 11
-  },
-  {
-    "category": "Dress2",
-    "src": "images/Dress2/一字領裙_寬鬆-56.png",
-    "hasDescription": true,
-    "title": "一字領裙_寬鬆-56",
-    "width": 1086,
-    "height": 1448,
-    "addedAt": "2026-11-23T09:56:01.146192+00:00",
-    "addedOrder": 10
   },
   {
     "category": "Dress2",

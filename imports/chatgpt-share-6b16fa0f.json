@@ -35,10 +35,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T18:26:05.252680+00:00",
       "status": "imported",
-      "image": "images/Dress3/迪士尼公主-22.png",
+      "image": "images/Dress3/迪士尼公主-06.png",
       "addedAt": "2026-12-07T18:26:05.252721+00:00",
       "addedOrder": 22,
-      "promptFile": "images/Dress3/迪士尼公主-22.md"
+      "promptFile": "images/Dress3/迪士尼公主-06.md",
+      "originalImage": "images/Dress3/迪士尼公主-22.png",
+      "originalPromptFile": "images/Dress3/迪士尼公主-22.md"
     },
     {
       "index": 2,
@@ -54,10 +56,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T18:26:04.556307+00:00",
       "status": "imported",
-      "image": "images/Dress3/迪士尼公主-23.png",
+      "image": "images/Dress3/迪士尼公主-07.png",
       "addedAt": "2026-12-07T18:26:05.252730+00:00",
       "addedOrder": 23,
-      "promptFile": "images/Dress3/迪士尼公主-23.md"
+      "promptFile": "images/Dress3/迪士尼公主-07.md",
+      "originalImage": "images/Dress3/迪士尼公主-23.png",
+      "originalPromptFile": "images/Dress3/迪士尼公主-23.md"
     }
   ]
 }

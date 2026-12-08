@@ -37,10 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T06:17:58.982193+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-29.png",
+      "image": "images/Dress3/深V換裝-48.png",
       "addedAt": "2026-12-08T06:17:58.982241+00:00",
       "addedOrder": 29,
-      "promptFile": "images/Dress3/深V換裝-29.md"
+      "promptFile": "images/Dress3/深V換裝-48.md",
+      "originalImage": "images/Dress3/深V換裝-29.png",
+      "originalPromptFile": "images/Dress3/深V換裝-29.md"
     }
   ]
 }

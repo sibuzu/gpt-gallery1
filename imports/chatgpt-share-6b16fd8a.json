@@ -34,10 +34,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-07T18:41:57.404669+00:00",
       "status": "imported",
-      "image": "images/Dress3/迪士尼公主-33.png",
+      "image": "images/Dress3/迪士尼公主-29.png",
       "addedAt": "2026-12-07T18:41:57.404699+00:00",
       "addedOrder": 33,
-      "promptFile": "images/Dress3/迪士尼公主-33.md"
+      "promptFile": "images/Dress3/迪士尼公主-29.md",
+      "originalImage": "images/Dress3/迪士尼公主-33.png",
+      "originalPromptFile": "images/Dress3/迪士尼公主-33.md"
     }
   ]
 }
