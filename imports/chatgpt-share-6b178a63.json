@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b178a63-6f64-83e8-80aa-a94c12845be4",
+  "shareId": "6b178a63-6f64-83e8-80aa-a94c12845be4",
+  "title": "New chat",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "a0f7eef6792e2d8dc5365808f49d5b6290d1dd570664be968255f92f815a269b",
+  "sourceFetchedAt": "2026-12-08T04:41:48.127339+00:00",
+  "taskId": "t_a779d20509b747d083df",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008464824683fc4d3b55d267a7",
+      "messageId": "acbd03d9-1c8b-42aa-8faa-59f7371f596b",
+      "promptMessageId": "95cfcfba-7c35-417d-af25-d31904b5a0bf",
+      "prompt": "深v上衣+三角短褲",
+      "source": "https://chatgpt.com/backend-anon/share/6b178a63-6f64-83e8-80aa-a94c12845be4/file/file_000000008464824683fc4d3b55d267a7",
+      "declaredWidth": 940,
+      "declaredHeight": 1674,
+      "promptReferenceFileIds": [
+        "file_000000002c208211931abefd9923a444"
+      ],
+      "bytes": 1979789,
+      "sha256": "62cb100dc1eacd071cdeb1eef02fe1ed116d6527a1de9b34d6d306b95695a91c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T04:41:52.165184+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-10.png",
+      "addedAt": "2026-12-08T04:41:52.165209+00:00",
+      "addedOrder": 10,
+      "promptFile": "images/Dress3/深V換裝-10.md"
+    }
+  ]
+}

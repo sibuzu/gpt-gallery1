@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b17888f-7324-83ee-bbc4-dbbdcb398ca3",
+  "shareId": "6b17888f-7324-83ee-bbc4-dbbdcb398ca3",
+  "title": "雪紡深V泳裝人體藝術生成",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "7dc1c4804394792593babbaadb015d248bf6544b027e4bc791a3d5bc59527303",
+  "sourceFetchedAt": "2026-12-08T04:34:01.336819+00:00",
+  "taskId": "t_2c82b4d38f7c480e9c4d",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000bfc08212931b5c9bd978b4be",
+      "messageId": "61277784-ccff-476d-addf-5b30b32ecaca",
+      "promptMessageId": "f21d8c9e-7bda-4b48-abb3-9a8d343cb1dd",
+      "prompt": "雪紡深v泳裝",
+      "source": "https://chatgpt.com/backend-anon/share/6b17888f-7324-83ee-bbc4-dbbdcb398ca3/file/file_00000000bfc08212931b5c9bd978b4be",
+      "declaredWidth": 940,
+      "declaredHeight": 1674,
+      "promptReferenceFileIds": [
+        "file_000000009a4882109421e68d35490b8c"
+      ],
+      "bytes": 2010044,
+      "sha256": "05976633e80d6d46996dc89cb33ed3eafd9052dd99212b46c82035a420bc68b0",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T04:34:04.269667+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-08.png",
+      "addedAt": "2026-12-08T04:34:04.269717+00:00",
+      "addedOrder": 8,
+      "promptFile": "images/Dress3/深V換裝-08.md"
+    }
+  ]
+}

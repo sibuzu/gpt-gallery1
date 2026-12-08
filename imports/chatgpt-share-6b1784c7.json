@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b1784c7-b2ec-83ec-8886-f72426c41307",
+  "shareId": "6b1784c7-b2ec-83ec-8886-f72426c41307",
+  "title": "白色深V泳裝\n",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "eff1a96d5832f98efe781ab9d72ee7c6b7dcf0ed5d728f7a78babb6e30170f73",
+  "sourceFetchedAt": "2026-12-08T04:20:57.104903+00:00",
+  "taskId": "t_9cebd033addb41fc935e",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000002cfc81faad5e16a6e891ca69",
+      "messageId": "f3056cd7-45e1-49e2-b351-777967c400fb",
+      "promptMessageId": "bbb21aab-7c13-4927-aef7-f69e809eaf55",
+      "prompt": "兩件式白色雪紡簡單深v泳裝",
+      "source": "https://chatgpt.com/backend-anon/share/6b1784c7-b2ec-83ec-8886-f72426c41307/file/file_000000002cfc81faad5e16a6e891ca69",
+      "declaredWidth": 955,
+      "declaredHeight": 1647,
+      "promptReferenceFileIds": [
+        "file_000000000cdc8211ae0f08b56b2af15f"
+      ],
+      "bytes": 1829658,
+      "sha256": "11ee92b9f9a0e552f7b01a828014077eb0dd514ae2d25affdabd324c007f90dc",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T04:20:59.887979+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-06.png",
+      "addedAt": "2026-12-08T04:20:59.888013+00:00",
+      "addedOrder": 6,
+      "promptFile": "images/Dress3/深V換裝-06.md"
+    }
+  ]
+}
