@@ -13525,11 +13525,71 @@
       "source": "import:chatgpt-share-6b162e49.json",
       "sha256": "0efd37821a2067bba21ea186d69b9f25fb464b379d8c58301fcc369faf5f99f9"
     },
+    "images/Dress3/迪士尼公主-46.png": {
+      "addedAt": "2026-12-08T15:55:25.824862+00:00",
+      "addedOrder": 46,
+      "source": "import:chatgpt-share-6b182826.json",
+      "sha256": "ca970ab329ac5d6371cc4fbcdad7bda937d713e5a05f35222cd62c9f73b494d7"
+    },
+    "images/Dress3/迪士尼公主-47.png": {
+      "addedAt": "2026-12-08T15:55:25.824874+00:00",
+      "addedOrder": 47,
+      "source": "import:chatgpt-share-6b182826.json",
+      "sha256": "0efb0fe633065edeccbf2471d4ca1cf050b789a8ece96aa5238be217a8f4e622"
+    },
+    "images/Dress3/迪士尼公主-48.png": {
+      "addedAt": "2026-12-08T15:55:25.824878+00:00",
+      "addedOrder": 48,
+      "source": "import:chatgpt-share-6b182826.json",
+      "sha256": "7e8414004408f711c2293be4a09bc663697f14ae30403abe29d0d57c090bda07"
+    },
+    "images/Dress3/迪士尼公主-49.png": {
+      "addedAt": "2026-12-08T16:02:48.136092+00:00",
+      "addedOrder": 49,
+      "source": "import:chatgpt-share-6b1829d2.json",
+      "sha256": "fd4c5f57323ba37351a240ec905e5edc066d894263736049e0cb72c2b0016eee"
+    },
+    "images/Dress3/迪士尼公主-50.png": {
+      "addedAt": "2026-12-08T16:02:48.136103+00:00",
+      "addedOrder": 50,
+      "source": "import:chatgpt-share-6b1829d2.json",
+      "sha256": "b596459e4eef1820c2aa54518baf76ddc20283a42ce8d213523b6544470c3f2b"
+    },
+    "images/Dress3/迪士尼公主-51.png": {
+      "addedAt": "2026-12-08T16:02:48.136108+00:00",
+      "addedOrder": 51,
+      "source": "import:chatgpt-share-6b1829d2.json",
+      "sha256": "f289ea7b9a000bb073ed9d23bccd9b92a57c788ad197a12e22e2ce58e06a18be"
+    },
+    "images/Dress3/迪士尼公主-52.png": {
+      "addedAt": "2026-12-08T16:02:48.136112+00:00",
+      "addedOrder": 52,
+      "source": "import:chatgpt-share-6b1829d2.json",
+      "sha256": "38a7c566eaa87d82dc1a212760f9ebaa43e866121f44e18ae62f5cb6071c90e7"
+    },
     "images/Dress3/迪士尼公主-53.png": {
-      "addedAt": "2026-12-07T19:46:22.837802+00:00",
+      "addedAt": "2026-12-08T16:06:44.755664+00:00",
       "addedOrder": 53,
-      "source": "import:chatgpt-share-6b170ce1.json",
-      "sha256": "1668a2bb7fdfe86bba4f0d4740f31bca543e849e753ca1955f753399b8cb8ff2"
+      "source": "import:chatgpt-share-6b182aeb.json",
+      "sha256": "0481323e3a0737bc7f6ce0d2391049b3f481deeb0aec665e5079840c948136ce"
+    },
+    "images/Dress3/迪士尼公主-54.png": {
+      "addedAt": "2026-12-08T16:06:44.755674+00:00",
+      "addedOrder": 54,
+      "source": "import:chatgpt-share-6b182aeb.json",
+      "sha256": "1b4055d4412857cf0a0cdf953b6ebe73376f9172e7318a54ee6c8bdf3fa78e89"
+    },
+    "images/Dress3/迪士尼公主-55.png": {
+      "addedAt": "2026-12-08T16:06:44.755680+00:00",
+      "addedOrder": 55,
+      "source": "import:chatgpt-share-6b182aeb.json",
+      "sha256": "5cc567b2cf684baacb87dd4f0994a8c1bf208fedb47feb7ff8ea9aae57b1c08b"
+    },
+    "images/Dress3/迪士尼公主-56.png": {
+      "addedAt": "2026-12-08T16:06:44.755684+00:00",
+      "addedOrder": 56,
+      "source": "import:chatgpt-share-6b182aeb.json",
+      "sha256": "75bbde89c8408cac84215c6464826e187287be12ca2280925848d2325d811252"
     }
   }
 }

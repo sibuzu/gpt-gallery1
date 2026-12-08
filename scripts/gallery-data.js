@@ -1,6 +1,116 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-56.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-56",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T16:06:44.755684+00:00",
+    "addedOrder": 56
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-55.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-55",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T16:06:44.755680+00:00",
+    "addedOrder": 55
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-54.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-54",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T16:06:44.755674+00:00",
+    "addedOrder": 54
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-53.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-53",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T16:06:44.755664+00:00",
+    "addedOrder": 53
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-52.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-52",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-08T16:02:48.136112+00:00",
+    "addedOrder": 52
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-51.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-51",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-08T16:02:48.136108+00:00",
+    "addedOrder": 51
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-50.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-50",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T16:02:48.136103+00:00",
+    "addedOrder": 50
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-49.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-49",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T16:02:48.136092+00:00",
+    "addedOrder": 49
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-48.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-48",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T15:55:25.824878+00:00",
+    "addedOrder": 48
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-47.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-47",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T15:55:25.824874+00:00",
+    "addedOrder": 47
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/迪士尼公主-46.png",
+    "hasDescription": true,
+    "title": "迪士尼公主-46",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-08T15:55:25.824862+00:00",
+    "addedOrder": 46
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V換裝-76.png",
     "hasDescription": true,
     "title": "深V換裝-76",
