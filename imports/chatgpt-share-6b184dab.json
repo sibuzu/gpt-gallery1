@@ -1,0 +1,79 @@
+{
+  "source": "https://chatgpt.com/share/6b184dab-b3c4-83ee-bb55-99a595030331",
+  "shareId": "6b184dab-b3c4-83ee-bb55-99a595030331",
+  "title": "分支 · 分支 · 分支 · 移除文字",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "19fb15a0894b30faef5efe48ca1863665ef580d73775f3db7cdb24435647c11c",
+  "sourceFetchedAt": "2026-12-08T18:36:07.947164+00:00",
+  "taskId": "t_f7957887c0cd474b874c",
+  "selection": "last generated image only",
+  "sourceImageReferenceCount": 4,
+  "sourceImageCount": 4,
+  "checkedIndices": [
+    4
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 3,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000eb148206a7f884a0adf86465",
+      "messageId": "71fa3c5c-a17a-4a7a-b702-f6e4ece71285",
+      "promptMessageId": "bbb212b9-0846-4c75-9de6-9ebed70ef9d9",
+      "prompt": "把中文字與new bubble 都去掉",
+      "source": "https://chatgpt.com/backend-anon/share/6b184dab-b3c4-83ee-bb55-99a595030331/file/file_00000000eb148206a7f884a0adf86465",
+      "declaredWidth": 1859,
+      "declaredHeight": 846,
+      "promptReferenceFileIds": [
+        "file_000000000fac8206837318c80404a3fa"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000005ef48206a7d7269de95e7ccf",
+      "messageId": "b066e4a2-ec68-4e26-8586-469518ed1bf6",
+      "promptMessageId": "bbb21947-2b36-4b0f-82cc-d98d6580d8cf",
+      "prompt": "擴展為4:3",
+      "source": "https://chatgpt.com/backend-anon/share/6b184dab-b3c4-83ee-bb55-99a595030331/file/file_000000005ef48206a7d7269de95e7ccf",
+      "declaredWidth": 1448,
+      "declaredHeight": 1086,
+      "status": "not_selected"
+    },
+    {
+      "index": 3,
+      "fileId": "file_00000000ee1c8206a5cfc4a656800d65",
+      "messageId": "076319a7-337d-4e77-a588-33b68ab181c1",
+      "promptMessageId": "bbb213be-fb86-4a53-ad66-089a7f61f238",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit for all girls ",
+      "source": "https://chatgpt.com/backend-anon/share/6b184dab-b3c4-83ee-bb55-99a595030331/file/file_00000000ee1c8206a5cfc4a656800d65",
+      "declaredWidth": 1448,
+      "declaredHeight": 1086,
+      "status": "not_selected"
+    },
+    {
+      "index": 4,
+      "fileId": "file_0000000018a8820680cb11efd0e57726",
+      "messageId": "f163d5eb-d461-4158-b3ea-c8a7be5658a4",
+      "promptMessageId": "b232e60f-58ac-4eb8-8c4f-34e53469644a",
+      "prompt": "fix hand",
+      "source": "https://chatgpt.com/backend-anon/share/6b184dab-b3c4-83ee-bb55-99a595030331/file/file_0000000018a8820680cb11efd0e57726",
+      "declaredWidth": 1447,
+      "declaredHeight": 1087,
+      "bytes": 2458458,
+      "sha256": "acd4955b25ef19358b90a490c5da6c4c2eb178d201343dc6f25665f83f7c6682",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T18:36:31.874849+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-78.png",
+      "addedAt": "2026-12-08T18:36:31.874885+00:00",
+      "addedOrder": 78,
+      "promptFile": "images/Dress3/深V換裝-78.md"
+    }
+  ]
+}

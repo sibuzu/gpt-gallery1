@@ -1,0 +1,60 @@
+{
+  "source": "https://chatgpt.com/share/6b184ff6-22c4-83ee-8a30-f8e247327f76",
+  "shareId": "6b184ff6-22c4-83ee-8a30-f8e247327f76",
+  "title": "Draw Swimsuit Image",
+  "category": "Dress3",
+  "basename": "深V換裝",
+  "sourceJsonSHA256": "192d1c48a5b7e8df8d8c27089917296e7ea4b5ce3696236cf8d4a45c782dc9fa",
+  "sourceFetchedAt": "2026-12-08T18:44:56.633181+00:00",
+  "taskId": "t_07fd224c5e23470da62e",
+  "selection": "last generated image only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e0f08206a3a4e25ff1a6da7d",
+      "messageId": "ec4cc743-695d-46c2-90a3-fab4b1da9ca9",
+      "promptMessageId": "63274fb4-2275-49b0-94e1-05375aba003b",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b184ff6-22c4-83ee-8a30-f8e247327f76/file/file_00000000e0f08206a3a4e25ff1a6da7d",
+      "declaredWidth": 940,
+      "declaredHeight": 1674,
+      "promptReferenceFileIds": [
+        "file_00000000286882068a33c87373633e0b"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000002bc82069272a4337a186f5d",
+      "messageId": "a851a933-8b9a-4375-94f3-1100fe382cf6",
+      "promptMessageId": "6c910715-e713-43ca-b531-e14c22e5353f",
+      "prompt": "圖像 1：\n1.（x：74.2%，y：84.6%）fix leg",
+      "source": "https://chatgpt.com/backend-anon/share/6b184ff6-22c4-83ee-8a30-f8e247327f76/file/file_0000000002bc82069272a4337a186f5d",
+      "declaredWidth": 940,
+      "declaredHeight": 1673,
+      "promptReferenceFileIds": [
+        "file_00000000e0f08206a3a4e25ff1a6da7d"
+      ],
+      "bytes": 2049537,
+      "sha256": "abb298b3e8bc9e889de34d291e5b9e4e333cce78fb642b5d637895cdab47c9ed",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-08T18:44:59.070006+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝-82.png",
+      "addedAt": "2026-12-08T18:44:59.070032+00:00",
+      "addedOrder": 82,
+      "promptFile": "images/Dress3/深V換裝-82.md"
+    }
+  ]
+}
