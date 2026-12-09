@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b193b74-6590-83e8-aba4-7bc010f65be5",
+  "shareId": "6b193b74-6590-83e8-aba4-7bc010f65be5",
+  "title": "Better Image Repaint",
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "sourceJsonSHA256": "b1e94702b9dc711c40d9b942f2615cd1249b9af3365f73ffc7b29719120f28d5",
+  "sourceFetchedAt": "2026-12-09T11:31:00.282930+00:00",
+  "taskId": "t_9f35c72ac49348da8895",
+  "selection": "last generated image only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ddbc8206bd1de656f711c5a3",
+      "messageId": "14aded57-8ea6-4be7-9a42-6cb4351f70f6",
+      "promptMessageId": "c75e88b9-de7c-40a2-aec9-f81487e0687c",
+      "prompt": "repaint, a better image",
+      "source": "https://chatgpt.com/backend-anon/share/6b193b74-6590-83e8-aba4-7bc010f65be5/file/file_00000000ddbc8206bd1de656f711c5a3",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_0000000009f882068169d60df2272185"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000990c8206b82bccd7d4daaeb9",
+      "messageId": "e0db598b-64d9-4049-a466-866c8abf9437",
+      "promptMessageId": "6dec9334-5869-4886-b5f7-1bfe2a0d4450",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit crafted from",
+      "source": "https://chatgpt.com/backend-anon/share/6b193b74-6590-83e8-aba4-7bc010f65be5/file/file_00000000990c8206b82bccd7d4daaeb9",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "bytes": 2190894,
+      "sha256": "8b1f87775939ad759047765de0582076bae272fad226cf821790b1a41cefdf78",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T11:31:02.982119+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝3-57.png",
+      "addedAt": "2026-12-09T11:31:02.982152+00:00",
+      "addedOrder": 57,
+      "promptFile": "images/Dress3/深V換裝3-57.md"
+    }
+  ]
+}
