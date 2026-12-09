@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b18ed02-51b8-83e8-be56-9759efb436c5",
+  "shareId": "6b18ed02-51b8-83e8-be56-9759efb436c5",
+  "title": "繪製泳裝",
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "sourceJsonSHA256": "7131b555aeb5cf4ca6fafc7f8ca24fb9a508618f6a0a35e88371cc3842e35fc6",
+  "sourceFetchedAt": "2026-12-09T05:57:31.307084+00:00",
+  "taskId": "t_6fec4aacacf54f10a60f",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f91481fabee3466a1e5422b8",
+      "messageId": "79193223-dd8a-4303-bc12-d4ad4fd291b6",
+      "promptMessageId": "3d25475c-01bc-4bcd-85aa-20ad1f369176",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b18ed02-51b8-83e8-be56-9759efb436c5/file/file_00000000f91481fabee3466a1e5422b8",
+      "declaredWidth": 1025,
+      "declaredHeight": 1534,
+      "promptReferenceFileIds": [
+        "file_000000005eec81faa5d0c7dff15e36b4"
+      ],
+      "bytes": 2481867,
+      "sha256": "30feea9c297a3d77595367bc7112a44cab30d28b2c1e5a5e43f7cf4f19e50494",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T05:57:35.371239+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝3-33.png",
+      "addedAt": "2026-12-09T05:57:35.371272+00:00",
+      "addedOrder": 33,
+      "promptFile": "images/Dress3/深V換裝3-33.md"
+    }
+  ]
+}

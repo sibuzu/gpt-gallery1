@@ -14,7 +14,7 @@
     1
   ],
   "duplicateCheckScope": "gallery1 only; gallery2 excluded",
-  "imported": 1,
+  "imported": 0,
   "duplicateSkipped": 0,
   "notSelectedCount": 0,
   "assumedExistingPrefixCount": 0,
@@ -36,11 +36,13 @@
       "sha256": "76c1b842cb5c1f814a2069a21c73fa0e9215baa99a129d9c5d294468c1d2d642",
       "mimeType": "image/png",
       "retrievedAt": "2026-12-09T03:18:52.761089+00:00",
-      "status": "imported",
+      "status": "removed",
       "image": "images/Dress3/深V換裝2-50.png",
       "addedAt": "2026-12-09T03:18:52.761117+00:00",
       "addedOrder": 100,
-      "promptFile": "images/Dress3/深V換裝2-50.md"
+      "promptFile": "images/Dress3/深V換裝2-50.md",
+      "removedAt": "2026-12-09T06:57:08.250780+00:00"
     }
-  ]
+  ],
+  "removed": 1
 }

@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b18f1d0-5660-83ee-80bb-4c25164e996d",
+  "shareId": "6b18f1d0-5660-83ee-80bb-4c25164e996d",
+  "title": "Draw swimsuit",
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "sourceJsonSHA256": "40e0568a0a1cab5dd4d0ce36cb75affe5b57d9fabd6b5fe4767103f1dfc2e7b4",
+  "sourceFetchedAt": "2026-12-09T06:15:22.274755+00:00",
+  "taskId": "t_d697488d8ba443a9a525",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000a654820bbb2da5afa6981d70",
+      "messageId": "942f67e8-41c8-4879-b262-c8f3597b732e",
+      "promptMessageId": "8fc2ffbb-0597-46f0-98e6-b78af217eb99",
+      "prompt": "@draw fallen angel with ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b18f1d0-5660-83ee-80bb-4c25164e996d/file/file_00000000a654820bbb2da5afa6981d70",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000ab3c821190350a1146c883b8"
+      ],
+      "bytes": 2493355,
+      "sha256": "bba6c1df2537638e20190c97263848c2098a4cc22411b6808a3d45f201c0577b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T06:15:25.073310+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝3-43.png",
+      "addedAt": "2026-12-09T06:15:25.073341+00:00",
+      "addedOrder": 43,
+      "promptFile": "images/Dress3/深V換裝3-43.md"
+    }
+  ]
+}
