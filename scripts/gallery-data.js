@@ -1,6 +1,106 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/床上-10.png",
+    "hasDescription": true,
+    "title": "床上-10",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-09T07:13:28.080647+00:00",
+    "addedOrder": 10
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-09.png",
+    "hasDescription": true,
+    "title": "床上-09",
+    "width": 1536,
+    "height": 1024,
+    "addedAt": "2026-12-09T07:13:25.493713+00:00",
+    "addedOrder": 9
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-08.png",
+    "hasDescription": true,
+    "title": "床上-08",
+    "width": 1536,
+    "height": 1024,
+    "addedAt": "2026-12-09T07:13:25.493706+00:00",
+    "addedOrder": 8
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-07.png",
+    "hasDescription": true,
+    "title": "床上-07",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-09T07:12:41.702409+00:00",
+    "addedOrder": 7
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-06.png",
+    "hasDescription": true,
+    "title": "床上-06",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-09T07:12:41.702401+00:00",
+    "addedOrder": 6
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-05.png",
+    "hasDescription": true,
+    "title": "床上-05",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-09T07:12:41.702398+00:00",
+    "addedOrder": 5
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-04.png",
+    "hasDescription": true,
+    "title": "床上-04",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-09T07:12:41.702394+00:00",
+    "addedOrder": 4
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-03.png",
+    "hasDescription": true,
+    "title": "床上-03",
+    "width": 1672,
+    "height": 941,
+    "addedAt": "2026-12-09T07:12:41.702390+00:00",
+    "addedOrder": 3
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-02.png",
+    "hasDescription": true,
+    "title": "床上-02",
+    "width": 1672,
+    "height": 941,
+    "addedAt": "2026-12-09T07:12:41.702386+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/床上-01.png",
+    "hasDescription": true,
+    "title": "床上-01",
+    "width": 1672,
+    "height": 941,
+    "addedAt": "2026-12-09T07:12:41.702378+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V換裝3-52.png",
     "hasDescription": true,
     "title": "深V換裝3-52",

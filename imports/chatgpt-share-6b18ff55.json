@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b18ff55-5174-83ec-8508-dc2b3bb627cd",
+  "shareId": "6b18ff55-5174-83ec-8508-dc2b3bb627cd",
+  "title": "床上拍攝動作列表",
+  "category": "Dress3",
+  "basename": "床上",
+  "sourceJsonSHA256": "b59e1879ff109bce27b103fd40693deeef01312ffdedce5d472353c74e3d5625",
+  "sourceFetchedAt": "2026-12-09T07:13:11.140398+00:00",
+  "taskId": "t_f9ebb3aaa5bf4b2a8c40",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fef882118c13d2327078beee",
+      "messageId": "62bf2923-0477-42fb-a46d-8dea5252d06d",
+      "promptMessageId": "38bdab76-0f3b-4fee-b9ed-f260edfee1c9",
+      "prompt": "請直接生成一張圖片：俯臥在床上，雙手托住下巴，一位氣質高貴優雅的成年日本年輕女性，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b18ff55-5174-83ec-8508-dc2b3bb627cd/file/file_00000000fef882118c13d2327078beee",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "bytes": 2038810,
+      "sha256": "c2eacbf644e8e7fdc2dc9938e6c1d7327331e1e7fb53e2a61827aabca103895c",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T07:13:25.493670+00:00",
+      "status": "imported",
+      "image": "images/Dress3/床上-08.png",
+      "addedAt": "2026-12-09T07:13:25.493706+00:00",
+      "addedOrder": 8,
+      "promptFile": "images/Dress3/床上-08.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000682082129be05c821ec5d252",
+      "messageId": "0e82a588-4dc7-4dc9-97b9-e4608a1be02f",
+      "promptMessageId": "b262d4aa-6c45-4874-8e6f-6615daca534c",
+      "prompt": "半躺在床頭，單手輕撫髮絲，一位氣質高貴優雅的成年日本年輕女性，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b18ff55-5174-83ec-8508-dc2b3bb627cd/file/file_00000000682082129be05c821ec5d252",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "bytes": 2191635,
+      "sha256": "0ac638ea1538fc2dc8393343b38aa0afeca2c6cc85a480cd0eb8840985f6242b",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T07:13:24.712356+00:00",
+      "status": "imported",
+      "image": "images/Dress3/床上-09.png",
+      "addedAt": "2026-12-09T07:13:25.493713+00:00",
+      "addedOrder": 9,
+      "promptFile": "images/Dress3/床上-09.md"
+    }
+  ]
+}

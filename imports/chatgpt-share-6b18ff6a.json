@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b18ff6a-7e24-83ec-8136-33b00e2b894a",
+  "shareId": "6b18ff6a-7e24-83ec-8136-33b00e2b894a",
+  "title": "生成日系人像提示詞",
+  "category": "Dress3",
+  "basename": "床上",
+  "sourceJsonSHA256": "534c397213c834b1ff7b543136ac67e3c690bb612230e0ca9c299fd57b1c7441",
+  "sourceFetchedAt": "2026-12-09T07:13:11.149920+00:00",
+  "taskId": "t_f9ebb3aaa5bf4b2a8c40",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000275882308d6db99b00b99162",
+      "messageId": "fdfb5a98-a80f-4a06-b13f-f3b2a9e2354b",
+      "promptMessageId": "f828687c-8433-4d43-a3f7-e5f76d564103",
+      "prompt": "模特兒自然地雙膝跪在柔軟的白色床鋪上，一位氣質高貴優雅的成年日本年輕女性，半寫實日系動畫風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b18ff6a-7e24-83ec-8136-33b00e2b894a/file/file_00000000275882308d6db99b00b99162",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 2113836,
+      "sha256": "748586036765072b45caacb48898a3d7d9da1e430f57816011a39b818d53dc06",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T07:13:28.080606+00:00",
+      "status": "imported",
+      "image": "images/Dress3/床上-10.png",
+      "addedAt": "2026-12-09T07:13:28.080647+00:00",
+      "addedOrder": 10,
+      "promptFile": "images/Dress3/床上-10.md"
+    }
+  ]
+}
