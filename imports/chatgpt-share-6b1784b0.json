@@ -3,7 +3,7 @@
   "shareId": "6b1784b0-a0c4-83e8-9a2c-c9253d56e7de",
   "title": "兩件式雪紡泳裝",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "6bedc88cfa5e3c6b3a980f09ec0a4ef77d17e39da96a01de3e62f8ea453585df",
   "sourceFetchedAt": "2026-12-08T04:19:24.738563+00:00",
   "taskId": "t_29b19c14328a4930a492",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:19:27.421288+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-03.png",
+      "image": "images/Dress3/深V換裝1-03.png",
       "addedAt": "2026-12-08T04:19:27.421318+00:00",
       "addedOrder": 3,
-      "promptFile": "images/Dress3/深V換裝-03.md"
+      "promptFile": "images/Dress3/深V換裝1-03.md"
     }
   ]
 }

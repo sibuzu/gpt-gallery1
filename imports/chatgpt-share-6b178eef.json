@@ -3,7 +3,7 @@
   "shareId": "6b178eef-fd04-83ee-bd8c-56349cbcd62a",
   "title": "Swimsuit Description",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "60f8c4404b7164ec71588dafe3a06d243367c27308962b30def7f9db277e4a78",
   "sourceFetchedAt": "2026-12-08T05:02:33.205768+00:00",
   "taskId": "t_1c2fa15b2b22403d8cc4",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T05:02:36.076305+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-17.png",
+      "image": "images/Dress3/深V換裝1-17.png",
       "addedAt": "2026-12-08T05:02:36.076342+00:00",
       "addedOrder": 17,
-      "promptFile": "images/Dress3/深V換裝-17.md"
+      "promptFile": "images/Dress3/深V換裝1-17.md"
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "source": "https://chatgpt.com/share/6b18df5d-e044-83ec-9b15-5dafab7f5878",
+  "shareId": "6b18df5d-e044-83ec-9b15-5dafab7f5878",
+  "title": "Draw Swimsuit Design",
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "sourceJsonSHA256": "3bf95375f01b399707044a97b1f715123f93ca26a554654d4aea220f38f99520",
+  "sourceFetchedAt": "2026-12-09T04:57:46.430491+00:00",
+  "taskId": "t_cd48aad5d36449c6ab45",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001e68820b9e6ca0e16cdcbfc7",
+      "messageId": "48aef3b3-7f09-41f7-8362-599894a1693c",
+      "promptMessageId": "e04afb06-60a8-4fe5-a2fa-ddb399a66fd0",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit created from living jade vines and gentle golden fire.",
+      "source": "https://chatgpt.com/backend-anon/share/6b18df5d-e044-83ec-9b15-5dafab7f5878/file/file_000000001e68820b9e6ca0e16cdcbfc7",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000008de0820bbaffde9b4233799d"
+      ],
+      "bytes": 2386971,
+      "sha256": "b9980c912bd8f2f019f9cba1dc6d52bd37bc936be017a16ffb58a86bdff3c080",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T04:57:49.275479+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝3-12.png",
+      "addedAt": "2026-12-09T04:57:49.275505+00:00",
+      "addedOrder": 12,
+      "promptFile": "images/Dress3/深V換裝3-12.md",
+      "relocatedTo": {
+        "repository": "gpt-gallery3",
+        "image": "images/深V/深V-14.png"
+      }
+    }
+  ]
+}

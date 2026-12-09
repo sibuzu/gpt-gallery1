@@ -3,7 +3,7 @@
   "shareId": "6b17a1dc-3ccc-83e8-8824-e238af80c86b",
   "title": "Chiffon超深V領連身泳裝",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "9be1936a61ed66c7e52621e567195d46df48749be82f75d048a12b0f4dd87f7e",
   "sourceFetchedAt": "2026-12-08T06:24:21.655182+00:00",
   "taskId": "t_bd3da852b86a477daf68",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T06:24:26.267182+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-51.png",
+      "image": "images/Dress3/深V換裝1-32.png",
       "addedAt": "2026-12-08T06:24:26.267220+00:00",
       "addedOrder": 32,
-      "promptFile": "images/Dress3/深V換裝-51.md",
-      "originalImage": "images/Dress3/深V換裝-32.png",
-      "originalPromptFile": "images/Dress3/深V換裝-32.md"
+      "promptFile": "images/Dress3/深V換裝1-32.md",
+      "originalImage": "images/Dress3/深V換裝1-36.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-36.md"
     }
   ]
 }

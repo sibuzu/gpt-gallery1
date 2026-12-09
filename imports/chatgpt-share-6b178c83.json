@@ -3,7 +3,7 @@
   "shareId": "6b178c83-c504-83ec-a79e-07cf8428e8a9",
   "title": "服裝圖像描述",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "a4529928bae003efd5780bead673c80d423a599a1f9a5a73a35c48af134c365f",
   "sourceFetchedAt": "2026-12-08T04:51:11.265432+00:00",
   "taskId": "t_0b62ef61fdb540e5a405",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:51:14.057866+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-13.png",
+      "image": "images/Dress3/深V換裝1-13.png",
       "addedAt": "2026-12-08T04:51:14.057896+00:00",
       "addedOrder": 13,
-      "promptFile": "images/Dress3/深V換裝-13.md"
+      "promptFile": "images/Dress3/深V換裝1-13.md"
     }
   ]
 }

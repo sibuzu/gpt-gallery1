@@ -3,7 +3,7 @@
   "shareId": "6b178461-6190-83ee-8965-7ce4c1f4ddf5",
   "title": "更換極深V泳裝",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "f390701273bed21d4a18d5ec1e687d90e0072154a33018c0b8964e3b76d7db4e",
   "sourceFetchedAt": "2026-12-08T04:16:30.236045+00:00",
   "taskId": "t_019bbc9e2ad749a6bcd8",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:16:32.964303+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-02.png",
+      "image": "images/Dress3/深V換裝1-01.png",
       "addedAt": "2026-12-08T04:16:32.964349+00:00",
       "addedOrder": 1,
-      "promptFile": "images/Dress3/深V換裝-02.md",
+      "promptFile": "images/Dress3/深V換裝1-01.md",
       "originalImage": "images/Dress3/深V換裝-01.png",
-      "originalPromptFile": "images/Dress3/深V換裝-01.md"
+      "originalPromptFile": "images/Dress3/深V換裝1-04.md"
     }
   ]
 }

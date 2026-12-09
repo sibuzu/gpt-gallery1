@@ -3,7 +3,7 @@
   "shareId": "6b184f67-8260-83ee-92b5-c2304d1dbd38",
   "title": "Draw Chiffon Swimsuit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "2468ef7f7ee60dc3a3f5792e301f68b73fdc09d6de914b753ed13eb298ec739a",
   "sourceFetchedAt": "2026-12-08T18:42:21.625050+00:00",
   "taskId": "t_fe2419623b134a9cb081",
@@ -38,10 +38,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T18:42:24.711031+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-80.png",
+      "image": "images/Dress3/深V換裝2-30.png",
       "addedAt": "2026-12-08T18:42:24.711204+00:00",
       "addedOrder": 80,
-      "promptFile": "images/Dress3/深V換裝-80.md"
+      "promptFile": "images/Dress3/深V換裝2-30.md"
     },
     {
       "index": 2,
@@ -57,10 +57,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T18:42:24.102718+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-81.png",
+      "image": "images/Dress3/深V換裝2-31.png",
       "addedAt": "2026-12-08T18:42:24.711229+00:00",
       "addedOrder": 81,
-      "promptFile": "images/Dress3/深V換裝-81.md"
+      "promptFile": "images/Dress3/深V換裝2-31.md"
     }
   ]
 }

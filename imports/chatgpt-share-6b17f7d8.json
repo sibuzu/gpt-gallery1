@@ -3,7 +3,7 @@
   "shareId": "6b17f7d8-ad08-83ee-ad4b-a2501c321881",
   "title": "Draw Swimsuit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "4a871e87e598a5c1c70ff69302e9993c082b5a0e6c5bdddfc6c5e87e669ad611",
   "sourceFetchedAt": "2026-12-08T12:29:50.448019+00:00",
   "taskId": "t_69edb7b155204b8284e0",
@@ -40,10 +40,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T12:29:57.348837+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-61.png",
+      "image": "images/Dress3/深V換裝2-11.png",
       "addedAt": "2026-12-08T12:29:57.348876+00:00",
       "addedOrder": 61,
-      "promptFile": "images/Dress3/深V換裝-61.md"
+      "promptFile": "images/Dress3/深V換裝2-11.md"
     },
     {
       "index": 2,
@@ -59,10 +59,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T12:29:56.329245+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-62.png",
+      "image": "images/Dress3/深V換裝2-12.png",
       "addedAt": "2026-12-08T12:29:57.348884+00:00",
       "addedOrder": 62,
-      "promptFile": "images/Dress3/深V換裝-62.md"
+      "promptFile": "images/Dress3/深V換裝2-12.md"
     },
     {
       "index": 3,
@@ -78,10 +78,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T12:29:54.945460+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-63.png",
+      "image": "images/Dress3/深V換裝2-13.png",
       "addedAt": "2026-12-08T12:29:57.348889+00:00",
       "addedOrder": 63,
-      "promptFile": "images/Dress3/深V換裝-63.md"
+      "promptFile": "images/Dress3/深V換裝2-13.md"
     },
     {
       "index": 4,
@@ -97,10 +97,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T12:29:53.717993+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-64.png",
+      "image": "images/Dress3/深V換裝2-14.png",
       "addedAt": "2026-12-08T12:29:57.348892+00:00",
       "addedOrder": 64,
-      "promptFile": "images/Dress3/深V換裝-64.md"
+      "promptFile": "images/Dress3/深V換裝2-14.md"
     }
   ]
 }

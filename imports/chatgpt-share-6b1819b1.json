@@ -3,7 +3,7 @@
   "shareId": "6b1819b1-2b0c-83e8-90e7-a45d2d1e7228",
   "title": "繪製雪紡深V連身泳衣",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "fee157cb9660fa06d6cea50bc8b3059b226cd64d1787791e9ead28e46095a5f3",
   "sourceFetchedAt": "2026-12-08T14:54:40.642034+00:00",
   "taskId": "t_f0421c9fb6b74ddb82e1",
@@ -52,10 +52,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T14:55:10.806020+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-72.png",
+      "image": "images/Dress3/深V換裝2-22.png",
       "addedAt": "2026-12-08T14:55:10.806051+00:00",
       "addedOrder": 72,
-      "promptFile": "images/Dress3/深V換裝-72.md"
+      "promptFile": "images/Dress3/深V換裝2-22.md"
     },
     {
       "index": 3,
@@ -85,10 +85,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T14:55:11.476285+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-73.png",
+      "image": "images/Dress3/深V換裝2-23.png",
       "addedAt": "2026-12-08T14:55:11.476319+00:00",
       "addedOrder": 73,
-      "promptFile": "images/Dress3/深V換裝-73.md"
+      "promptFile": "images/Dress3/深V換裝2-23.md"
     }
   ]
 }

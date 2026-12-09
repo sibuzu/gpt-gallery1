@@ -3,7 +3,7 @@
   "shareId": "6b17e584-b144-83ee-8a1e-b0411f7ef680",
   "title": "製作泳裝圖像",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "b34e4c6c07d756b192f19904add518f6f7450d9231db651b9fab7bddbedf83d6",
   "sourceFetchedAt": "2026-12-08T11:11:36.907351+00:00",
   "taskId": "t_4f97f3bfe96d43d6a706",
@@ -40,12 +40,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:11:42.521359+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-37.png",
+      "image": "images/Dress3/深V換裝1-41.png",
       "addedAt": "2026-12-08T11:11:42.521402+00:00",
       "addedOrder": 41,
-      "promptFile": "images/Dress3/深V換裝-37.md",
-      "originalImage": "images/Dress3/深V換裝-41.png",
-      "originalPromptFile": "images/Dress3/深V換裝-41.md"
+      "promptFile": "images/Dress3/深V換裝1-41.md",
+      "originalImage": "images/Dress3/深V換裝1-45.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-45.md"
     },
     {
       "index": 2,
@@ -61,12 +61,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:11:41.793526+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-38.png",
+      "image": "images/Dress3/深V換裝1-42.png",
       "addedAt": "2026-12-08T11:11:42.521411+00:00",
       "addedOrder": 42,
-      "promptFile": "images/Dress3/深V換裝-38.md",
-      "originalImage": "images/Dress3/深V換裝-42.png",
-      "originalPromptFile": "images/Dress3/深V換裝-42.md"
+      "promptFile": "images/Dress3/深V換裝1-42.md",
+      "originalImage": "images/Dress3/深V換裝1-46.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-46.md"
     },
     {
       "index": 3,
@@ -82,12 +82,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:11:41.120440+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-39.png",
+      "image": "images/Dress3/深V換裝1-43.png",
       "addedAt": "2026-12-08T11:11:42.521416+00:00",
       "addedOrder": 43,
-      "promptFile": "images/Dress3/深V換裝-39.md",
-      "originalImage": "images/Dress3/深V換裝-43.png",
-      "originalPromptFile": "images/Dress3/深V換裝-43.md"
+      "promptFile": "images/Dress3/深V換裝1-43.md",
+      "originalImage": "images/Dress3/深V換裝1-47.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-47.md"
     },
     {
       "index": 4,
@@ -103,12 +103,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:11:39.758066+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-40.png",
+      "image": "images/Dress3/深V換裝1-44.png",
       "addedAt": "2026-12-08T11:11:42.521420+00:00",
       "addedOrder": 44,
-      "promptFile": "images/Dress3/深V換裝-40.md",
-      "originalImage": "images/Dress3/深V換裝-44.png",
-      "originalPromptFile": "images/Dress3/深V換裝-44.md"
+      "promptFile": "images/Dress3/深V換裝1-44.md",
+      "originalImage": "images/Dress3/深V換裝1-48.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-48.md"
     }
   ]
 }

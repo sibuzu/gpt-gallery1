@@ -3,7 +3,7 @@
   "shareId": "6b17888f-7324-83ee-bbc4-dbbdcb398ca3",
   "title": "雪紡深V泳裝人體藝術生成",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "7dc1c4804394792593babbaadb015d248bf6544b027e4bc791a3d5bc59527303",
   "sourceFetchedAt": "2026-12-08T04:34:01.336819+00:00",
   "taskId": "t_2c82b4d38f7c480e9c4d",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:34:04.269667+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-09.png",
+      "image": "images/Dress3/深V換裝1-08.png",
       "addedAt": "2026-12-08T04:34:04.269717+00:00",
       "addedOrder": 8,
-      "promptFile": "images/Dress3/深V換裝-09.md",
-      "originalImage": "images/Dress3/深V換裝-08.png",
-      "originalPromptFile": "images/Dress3/深V換裝-08.md"
+      "promptFile": "images/Dress3/深V換裝1-08.md",
+      "originalImage": "images/Dress3/深V換裝1-07.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-07.md"
     }
   ]
 }

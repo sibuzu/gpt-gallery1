@@ -3,7 +3,7 @@
   "shareId": "6b17ab67-91e8-83ee-b943-3aea93914f18",
   "title": "Change Swimsuit Outfit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "9a43eb7f92a982d62fed74ee1b15b31eb96c36fc79b16e147d38adedfaa2fc0c",
   "sourceFetchedAt": "2026-12-08T07:03:24.733698+00:00",
   "taskId": "t_74813a6db68f4978a73c",
@@ -37,8 +37,8 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T07:03:25.773382+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-30.png",
-      "promptFile": "images/Dress3/深V換裝-30.md",
+      "image": "images/Dress3/深V換裝1-34.png",
+      "promptFile": "images/Dress3/深V換裝1-34.md",
       "addedAt": "2026-12-08T07:04:07.836610+00:00",
       "addedOrder": 34,
       "transformation": {
@@ -53,8 +53,8 @@
         "outputHeight": 1502,
         "outputSHA256": "07542f5bb700145f04a2ab3ab0acc9ce7c565e3ae44f7bf575f0775dcbc21bcc"
       },
-      "originalImage": "images/Dress3/深V換裝-34.png",
-      "originalPromptFile": "images/Dress3/深V換裝-34.md"
+      "originalImage": "images/Dress3/深V換裝1-38.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-38.md"
     }
   ]
 }

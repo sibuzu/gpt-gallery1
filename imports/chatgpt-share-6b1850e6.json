@@ -3,7 +3,7 @@
   "shareId": "6b1850e6-2f44-83e8-83c7-6f7880c9c0ad",
   "title": "Draw swimsuit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "6975172612b077628bfc7e78ac3728a034a5d7cae264763555ea214976b3b0d5",
   "sourceFetchedAt": "2026-12-08T18:48:53.500779+00:00",
   "taskId": "t_f74b25dd3ff3488e928d",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T18:48:56.051424+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-83.png",
+      "image": "images/Dress3/深V換裝2-33.png",
       "addedAt": "2026-12-08T18:48:56.051452+00:00",
       "addedOrder": 83,
-      "promptFile": "images/Dress3/深V換裝-83.md"
+      "promptFile": "images/Dress3/深V換裝2-33.md"
     }
   ]
 }

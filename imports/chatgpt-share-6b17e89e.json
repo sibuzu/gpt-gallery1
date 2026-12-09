@@ -3,7 +3,7 @@
   "shareId": "6b17e89e-978c-83ee-9d0e-605a676aefdb",
   "title": "製作超深V連身泳裝圖像",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "385a789f948d395f910e748fdc51282e9513255516698a4a53e7693c87adaf62",
   "sourceFetchedAt": "2026-12-08T11:24:51.581657+00:00",
   "taskId": "t_9c4f49f35f564ea4950d",
@@ -38,12 +38,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:24:54.946145+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-42.png",
+      "image": "images/Dress3/深V換裝1-46.png",
       "addedAt": "2026-12-08T11:24:54.946209+00:00",
       "addedOrder": 46,
-      "promptFile": "images/Dress3/深V換裝-42.md",
-      "originalImage": "images/Dress3/深V換裝-46.png",
-      "originalPromptFile": "images/Dress3/深V換裝-46.md"
+      "promptFile": "images/Dress3/深V換裝1-46.md",
+      "originalImage": "images/Dress3/深V換裝1-50.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-50.md"
     },
     {
       "index": 2,
@@ -59,12 +59,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:24:54.166128+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-43.png",
+      "image": "images/Dress3/深V換裝1-47.png",
       "addedAt": "2026-12-08T11:24:54.946217+00:00",
       "addedOrder": 47,
-      "promptFile": "images/Dress3/深V換裝-43.md",
-      "originalImage": "images/Dress3/深V換裝-47.png",
-      "originalPromptFile": "images/Dress3/深V換裝-47.md"
+      "promptFile": "images/Dress3/深V換裝1-47.md",
+      "originalImage": "images/Dress3/深V換裝2-01.png",
+      "originalPromptFile": "images/Dress3/深V換裝2-01.md"
     }
   ]
 }

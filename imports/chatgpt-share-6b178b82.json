@@ -3,7 +3,7 @@
   "shareId": "6b178b82-1900-83e8-8d38-d5a22b90444b",
   "title": "性感服裝描述",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "3acf8ce22b7a3711b8b177318f1406657e399e4516345f2199c11e03789f8661",
   "sourceFetchedAt": "2026-12-08T04:46:35.279768+00:00",
   "taskId": "t_b9b82fefcac34ae98034",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:46:39.619261+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-12.png",
+      "image": "images/Dress3/深V換裝1-12.png",
       "addedAt": "2026-12-08T04:46:39.619295+00:00",
       "addedOrder": 12,
-      "promptFile": "images/Dress3/深V換裝-12.md"
+      "promptFile": "images/Dress3/深V換裝1-12.md"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "shareId": "6b18c4ce-43f8-83ec-b88e-720b2fa34620",
   "title": "設計泳裝",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "bfb1b50c01b056c9b78610cf2ad266e32c35441cff962f016e87b151fa6c65ae",
   "sourceFetchedAt": "2026-12-09T03:03:25.606202+00:00",
   "taskId": "t_11113a2f96054eaab340",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-09T03:03:28.415166+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-92.png",
+      "image": "images/Dress3/深V換裝2-42.png",
       "addedAt": "2026-12-09T03:03:28.415192+00:00",
       "addedOrder": 92,
-      "promptFile": "images/Dress3/深V換裝-92.md"
+      "promptFile": "images/Dress3/深V換裝2-42.md"
     }
   ]
 }

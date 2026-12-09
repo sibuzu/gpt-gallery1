@@ -3,7 +3,7 @@
   "shareId": "6b181a09-1fcc-83ec-b610-6e7a4ed4ed18",
   "title": "Design swimsuit人體藝術",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "50060c79bc9f69195e8c699160d0e0353c9e804114841048b5f5da747ea06c56",
   "sourceFetchedAt": "2026-12-08T14:57:19.188359+00:00",
   "taskId": "t_faaa4b498aa140ff9523",
@@ -38,10 +38,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T14:57:22.590599+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-75.png",
+      "image": "images/Dress3/深V換裝2-25.png",
       "addedAt": "2026-12-08T14:57:22.590641+00:00",
       "addedOrder": 75,
-      "promptFile": "images/Dress3/深V換裝-75.md"
+      "promptFile": "images/Dress3/深V換裝2-25.md"
     },
     {
       "index": 2,
@@ -57,10 +57,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T14:57:21.715221+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-76.png",
+      "image": "images/Dress3/深V換裝2-26.png",
       "addedAt": "2026-12-08T14:57:22.590649+00:00",
       "addedOrder": 76,
-      "promptFile": "images/Dress3/深V換裝-76.md"
+      "promptFile": "images/Dress3/深V換裝2-26.md"
     }
   ]
 }

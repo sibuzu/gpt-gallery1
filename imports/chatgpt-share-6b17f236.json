@@ -3,7 +3,7 @@
   "shareId": "6b17f236-d4b4-83ec-bff8-9e363a5b2753",
   "title": "Draw Swimsuit Design",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "03d0b1f219ab5f16a98da11dfd4b4abf0b238b7d6aa0193e68888eed2bfc4397",
   "sourceFetchedAt": "2026-12-08T12:05:39.665283+00:00",
   "taskId": "t_6ac64f0c41704fe390b4",
@@ -38,10 +38,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T12:05:43.857807+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-53.png",
+      "image": "images/Dress3/深V換裝2-03.png",
       "addedAt": "2026-12-08T12:05:43.857861+00:00",
       "addedOrder": 53,
-      "promptFile": "images/Dress3/深V換裝-53.md"
+      "promptFile": "images/Dress3/深V換裝2-03.md"
     },
     {
       "index": 2,
@@ -57,10 +57,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T12:05:42.964270+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-54.png",
+      "image": "images/Dress3/深V換裝2-04.png",
       "addedAt": "2026-12-08T12:05:43.857869+00:00",
       "addedOrder": 54,
-      "promptFile": "images/Dress3/深V換裝-54.md"
+      "promptFile": "images/Dress3/深V換裝2-04.md"
     }
   ]
 }

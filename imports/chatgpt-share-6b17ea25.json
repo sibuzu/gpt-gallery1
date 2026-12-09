@@ -3,7 +3,7 @@
   "shareId": "6b17ea25-5d0c-83e8-99a5-217ab28cfda0",
   "title": "製作泳裝圖像",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "0b7228f30188bf82b3678255b9c4ccc0fa57d4246d761fc863dd451d98052491",
   "sourceFetchedAt": "2026-12-08T11:31:31.507313+00:00",
   "taskId": "t_4836a09d47af4bc78d36",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T11:31:34.543879+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-45.png",
+      "image": "images/Dress3/深V換裝1-49.png",
       "addedAt": "2026-12-08T11:31:34.543919+00:00",
       "addedOrder": 49,
-      "promptFile": "images/Dress3/深V換裝-45.md",
-      "originalImage": "images/Dress3/深V換裝-49.png",
-      "originalPromptFile": "images/Dress3/深V換裝-49.md"
+      "promptFile": "images/Dress3/深V換裝1-49.md",
+      "originalImage": "images/Dress3/深V換裝1-30.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-30.md"
     }
   ]
 }

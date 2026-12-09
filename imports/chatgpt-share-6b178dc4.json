@@ -3,7 +3,7 @@
   "shareId": "6b178dc4-1544-83ec-89a7-0e2bc67756d4",
   "title": "Deep V Neck Swimsuit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "7cd4c3558f8819fe71c8ac874ba517d735a43ae0fd777463f6627e64b80c3738",
   "sourceFetchedAt": "2026-12-08T04:56:17.947145+00:00",
   "taskId": "t_d7141c1da77f421e92c7",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:56:20.737224+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-15.png",
+      "image": "images/Dress3/深V換裝1-15.png",
       "addedAt": "2026-12-08T04:56:20.737256+00:00",
       "addedOrder": 15,
-      "promptFile": "images/Dress3/深V換裝-15.md"
+      "promptFile": "images/Dress3/深V換裝1-15.md"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "shareId": "6b184dab-b3c4-83ee-bb55-99a595030331",
   "title": "分支 · 分支 · 分支 · 移除文字",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝2",
   "sourceJsonSHA256": "19fb15a0894b30faef5efe48ca1863665ef580d73775f3db7cdb24435647c11c",
   "sourceFetchedAt": "2026-12-08T18:36:07.947164+00:00",
   "taskId": "t_f7957887c0cd474b874c",
@@ -70,10 +70,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T18:36:31.874849+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-78.png",
+      "image": "images/Dress3/深V換裝2-28.png",
       "addedAt": "2026-12-08T18:36:31.874885+00:00",
       "addedOrder": 78,
-      "promptFile": "images/Dress3/深V換裝-78.md"
+      "promptFile": "images/Dress3/深V換裝2-28.md"
     }
   ]
 }

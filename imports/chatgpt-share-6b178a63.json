@@ -3,7 +3,7 @@
   "shareId": "6b178a63-6f64-83e8-80aa-a94c12845be4",
   "title": "New chat",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "a0f7eef6792e2d8dc5365808f49d5b6290d1dd570664be968255f92f815a269b",
   "sourceFetchedAt": "2026-12-08T04:41:48.127339+00:00",
   "taskId": "t_a779d20509b747d083df",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:41:52.165184+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-10.png",
+      "image": "images/Dress3/深V換裝1-10.png",
       "addedAt": "2026-12-08T04:41:52.165209+00:00",
       "addedOrder": 10,
-      "promptFile": "images/Dress3/深V換裝-10.md"
+      "promptFile": "images/Dress3/深V換裝1-10.md"
     }
   ]
 }

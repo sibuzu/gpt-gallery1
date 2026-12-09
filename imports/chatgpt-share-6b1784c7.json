@@ -3,7 +3,7 @@
   "shareId": "6b1784c7-b2ec-83ec-8886-f72426c41307",
   "title": "白色深V泳裝\n",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "eff1a96d5832f98efe781ab9d72ee7c6b7dcf0ed5d728f7a78babb6e30170f73",
   "sourceFetchedAt": "2026-12-08T04:20:57.104903+00:00",
   "taskId": "t_9cebd033addb41fc935e",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:20:59.887979+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-04.png",
+      "image": "images/Dress3/深V換裝1-06.png",
       "addedAt": "2026-12-08T04:20:59.888013+00:00",
       "addedOrder": 6,
-      "promptFile": "images/Dress3/深V換裝-04.md",
-      "originalImage": "images/Dress3/深V換裝-06.png",
-      "originalPromptFile": "images/Dress3/深V換裝-06.md"
+      "promptFile": "images/Dress3/深V換裝1-06.md",
+      "originalImage": "images/Dress3/深V換裝1-02.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-02.md"
     }
   ]
 }

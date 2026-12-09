@@ -3,7 +3,7 @@
   "shareId": "6b178488-ddec-83ec-af1f-15e194333a9a",
   "title": "生成深V泳裝人體藝術 vel?",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "e479da61871535499336ec6aa34c845e19b4eb9d89edef69951f95b4bc646bcc",
   "sourceFetchedAt": "2026-12-08T04:18:02.196356+00:00",
   "taskId": "t_826a146dcfc448bc8c23",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T04:18:05.146967+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-06.png",
+      "image": "images/Dress3/深V換裝1-02.png",
       "addedAt": "2026-12-08T04:18:05.146999+00:00",
       "addedOrder": 2,
-      "promptFile": "images/Dress3/深V換裝-06.md",
-      "originalImage": "images/Dress3/深V換裝-02.png",
-      "originalPromptFile": "images/Dress3/深V換裝-02.md"
+      "promptFile": "images/Dress3/深V換裝1-02.md",
+      "originalImage": "images/Dress3/深V換裝1-01.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-01.md"
     }
   ]
 }

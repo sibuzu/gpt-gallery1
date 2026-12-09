@@ -3,7 +3,7 @@
   "shareId": "6b17ad86-61f0-83ee-b7cf-fc2c66b5b362",
   "title": "Chiffon Deep V Swimsuit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "ba09ca90c7944f67b7c6586a33b20c8bda5e1d03ef306dd3940cb6d1e715872b",
   "sourceFetchedAt": "2026-12-08T07:12:13.599479+00:00",
   "taskId": "t_3ebd65fc5e564c1bbb97",
@@ -38,12 +38,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T07:12:20.063687+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-32.png",
+      "image": "images/Dress3/深V換裝1-36.png",
       "addedAt": "2026-12-08T07:12:20.063722+00:00",
       "addedOrder": 36,
-      "promptFile": "images/Dress3/深V換裝-32.md",
-      "originalImage": "images/Dress3/深V換裝-36.png",
-      "originalPromptFile": "images/Dress3/深V換裝-36.md"
+      "promptFile": "images/Dress3/深V換裝1-36.md",
+      "originalImage": "images/Dress3/深V換裝1-40.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-40.md"
     },
     {
       "index": 2,
@@ -62,12 +62,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T07:12:16.921173+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-33.png",
+      "image": "images/Dress3/深V換裝1-37.png",
       "addedAt": "2026-12-08T07:12:20.063728+00:00",
       "addedOrder": 37,
-      "promptFile": "images/Dress3/深V換裝-33.md",
-      "originalImage": "images/Dress3/深V換裝-37.png",
-      "originalPromptFile": "images/Dress3/深V換裝-37.md"
+      "promptFile": "images/Dress3/深V換裝1-37.md",
+      "originalImage": "images/Dress3/深V換裝1-41.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-41.md"
     }
   ]
 }

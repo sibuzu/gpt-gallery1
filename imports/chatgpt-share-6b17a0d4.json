@@ -3,7 +3,7 @@
   "shareId": "6b17a0d4-e41c-83ee-9b36-ad06e93c1c3b",
   "title": "Ultra Deep V Neck Swimsuit",
   "category": "Dress3",
-  "basename": "深V換裝",
+  "basename": "深V換裝1",
   "sourceJsonSHA256": "d3a00a3e8c88ced9b087d0f227c52fd9b6115af0fde565baf069c314c4412212",
   "sourceFetchedAt": "2026-12-08T06:17:55.615714+00:00",
   "taskId": "t_b87590a1542b4955a482",
@@ -37,12 +37,12 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-08T06:17:58.982193+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝-48.png",
+      "image": "images/Dress3/深V換裝1-29.png",
       "addedAt": "2026-12-08T06:17:58.982241+00:00",
       "addedOrder": 29,
-      "promptFile": "images/Dress3/深V換裝-48.md",
-      "originalImage": "images/Dress3/深V換裝-29.png",
-      "originalPromptFile": "images/Dress3/深V換裝-29.md"
+      "promptFile": "images/Dress3/深V換裝1-29.md",
+      "originalImage": "images/Dress3/深V換裝1-33.png",
+      "originalPromptFile": "images/Dress3/深V換裝1-33.md"
     }
   ]
 }
