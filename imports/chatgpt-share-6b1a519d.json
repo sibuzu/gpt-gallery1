@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b1a519d-5ff4-83ee-bef0-1b139e4f784b",
+  "shareId": "6b1a519d-5ff4-83ee-bef0-1b139e4f784b",
+  "title": "Draw swimsuit",
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "sourceJsonSHA256": "959b744d7e228f8cbb94033cd1504b1b02153b5a0b88207f556ac674125bd898",
+  "sourceFetchedAt": "2026-12-10T07:17:42.933551+00:00",
+  "taskId": "t_272e31e699a44913b6ad",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000af7081fabd9ddde4368f9eb5",
+      "messageId": "4687807d-7b5b-4a2c-8a8a-006381d3deb1",
+      "promptMessageId": "bbb214e4-3cee-4942-a980-94e39ae0e390",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b1a519d-5ff4-83ee-bef0-1b139e4f784b/file/file_00000000af7081fabd9ddde4368f9eb5",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "promptReferenceFileIds": [
+        "file_0000000001e08211b856e546703f2b92"
+      ],
+      "bytes": 1990293,
+      "sha256": "11cf0727436c6454fde5ab15040057a5f210a095183068125e40bd695d7297f8",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-10T07:17:49.528351+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-10.png",
+      "addedAt": "2026-12-10T07:17:49.528392+00:00",
+      "addedOrder": 60,
+      "promptFile": "images/Dress3/深V換裝4-10.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000005df081faac23c9795fdcb4d4",
+      "messageId": "a06b9669-4704-4522-95e5-d42be31079b6",
+      "promptMessageId": "bbb21e15-6994-4c82-b5e5-1d9e00db155f",
+      "prompt": "@draw chiffon ultra-deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b1a519d-5ff4-83ee-bef0-1b139e4f784b/file/file_000000005df081faac23c9795fdcb4d4",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "bytes": 1976147,
+      "sha256": "d408da6177c106ed158e88112f643fa38a6029ab108e54516b240222c784aed0",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-10T07:17:47.864910+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-11.png",
+      "addedAt": "2026-12-10T07:17:49.528399+00:00",
+      "addedOrder": 61,
+      "promptFile": "images/Dress3/深V換裝4-11.md"
+    }
+  ]
+}

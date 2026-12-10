@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b1a515f-69f8-83ee-b7c5-cb72d21d40d7",
+  "shareId": "6b1a515f-69f8-83ee-b7c5-cb72d21d40d7",
+  "title": "繪製日系泳裝人像",
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "sourceJsonSHA256": "95508e9e98f6ca32ddbee638b3b02fe4afd56357fd430c08e1c22fee8a4c66a9",
+  "sourceFetchedAt": "2026-12-10T07:17:42.933551+00:00",
+  "taskId": "t_272e31e699a44913b6ad",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; gallery2 excluded",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e8f481fab1d8dd3487c095c8",
+      "messageId": "ab1f7a0a-3f38-458c-9dcf-96e25f14d79a",
+      "promptMessageId": "bbb21074-c6aa-4abb-818d-d009e36ccd28",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit，日系風格人像，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，其餘畫面採用精緻動畫渲染，呈現自然光影與柔和的日系美感。圓潤的胸前、纖細的腰身、修長的雙腿。",
+      "source": "https://chatgpt.com/backend-anon/share/6b1a515f-69f8-83ee-b7c5-cb72d21d40d7/file/file_00000000e8f481fab1d8dd3487c095c8",
+      "declaredWidth": 1122,
+      "declaredHeight": 1402,
+      "promptReferenceFileIds": [
+        "file_000000000678821198c35b036778b3a0"
+      ],
+      "bytes": 2302976,
+      "sha256": "c046ec599eef7ad588b88ea22bd9de56b4b42005cdbbbd9729da83e70993b36a",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-10T07:17:45.956026+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-09.png",
+      "addedAt": "2026-12-10T07:17:45.956087+00:00",
+      "addedOrder": 59,
+      "promptFile": "images/Dress3/深V換裝4-09.md"
+    }
+  ]
+}

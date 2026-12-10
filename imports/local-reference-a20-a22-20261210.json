@@ -1,0 +1,37 @@
+{
+  "category": "Dress3",
+  "basename": "深V換裝3",
+  "taskId": "t_272e31e699a44913b6ad",
+  "images": [
+    {
+      "source": "D:\\tmp\\a20.webp",
+      "image": "images/Dress3/深V換裝4-06.webp",
+      "promptFile": "images/Dress3/深V換裝4-06.md",
+      "status": "imported",
+      "role": "reference image",
+      "sha256": "dc4cca1072b8ca546b22cc154dddd1975ec86b8f90630515343491a5d7a572b2",
+      "addedAt": "2026-12-10T07:17:45.956084+00:00",
+      "addedOrder": 56
+    },
+    {
+      "source": "D:\\tmp\\a21.png",
+      "image": "images/Dress3/深V換裝4-07.png",
+      "promptFile": "images/Dress3/深V換裝4-07.md",
+      "status": "imported",
+      "role": "reference image",
+      "sha256": "f12c75cff0e79ed2982c381b45746b4c46133ef2e02ecbf66b3e2d1393074cbd",
+      "addedAt": "2026-12-10T07:17:45.956085+00:00",
+      "addedOrder": 57
+    },
+    {
+      "source": "D:\\tmp\\a22.webp",
+      "image": "images/Dress3/深V換裝4-08.webp",
+      "promptFile": "images/Dress3/深V換裝4-08.md",
+      "status": "imported",
+      "role": "reference image",
+      "sha256": "8e1fe4df193e1a516e174ee58a953f620ef569121afede1300aa956735b2f9fa",
+      "addedAt": "2026-12-10T07:17:45.956086+00:00",
+      "addedOrder": 58
+    }
+  ]
+}

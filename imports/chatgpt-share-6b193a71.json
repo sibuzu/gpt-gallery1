@@ -22,7 +22,7 @@
   "boundary": {
     "index": 1,
     "sha256": "2900367b550b527bef71f6a38e6e7a41fd501072f8061e9ea2f5fb9e9013a933",
-    "duplicateOf": "images/Dress3/深V換裝3-54.png"
+    "duplicateOf": "images/Dress3/深V換裝4-04.png"
   },
   "images": [
     {
@@ -42,7 +42,7 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-09T11:25:25.808391+00:00",
       "status": "duplicate_skipped",
-      "duplicateOf": "images/Dress3/深V換裝3-54.png"
+      "duplicateOf": "images/Dress3/深V換裝4-04.png"
     },
     {
       "index": 2,
@@ -58,10 +58,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-09T11:25:24.996483+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V換裝3-55.png",
+      "image": "images/Dress3/深V換裝4-05.png",
       "addedAt": "2026-12-09T11:25:25.808432+00:00",
       "addedOrder": 55,
-      "promptFile": "images/Dress3/深V換裝3-55.md"
+      "promptFile": "images/Dress3/深V換裝4-05.md"
     }
   ]
 }

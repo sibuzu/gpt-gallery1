@@ -1,0 +1,84 @@
+{
+  "description": "深V換裝3第51至61張依序改為深V換裝4第01至11張，保留加入時間",
+  "taskId": "t_90f498581b594b2cb9b2",
+  "createdAt": "2026-12-10T07:26:43.959102+00:00",
+  "images": [
+    {
+      "from": "images/Dress3/深V換裝3-51.png",
+      "to": "images/Dress3/深V換裝4-01.png",
+      "sha256": "0d7be2e3afb7cd4b841401e5f7712481207c4df24be2d16acc6a9eeffb666636",
+      "addedAt": "2026-12-09T06:31:39.846582+00:00",
+      "addedOrder": 51
+    },
+    {
+      "from": "images/Dress3/深V換裝3-52.png",
+      "to": "images/Dress3/深V換裝4-02.png",
+      "sha256": "4f8a0a900274ca5848a1b871d01414c0e23c936886e989f9eb561756f62b7bda",
+      "addedAt": "2026-12-09T06:31:39.846590+00:00",
+      "addedOrder": 52
+    },
+    {
+      "from": "images/Dress3/深V換裝3-53.webp",
+      "to": "images/Dress3/深V換裝4-03.webp",
+      "sha256": "7ac170051b5b62cd290db2750db8a29d519501249b00c366693a098e9ffeb711",
+      "addedAt": "2026-12-09T11:16:34.958324+00:00",
+      "addedOrder": 53
+    },
+    {
+      "from": "images/Dress3/深V換裝3-54.png",
+      "to": "images/Dress3/深V換裝4-04.png",
+      "sha256": "2900367b550b527bef71f6a38e6e7a41fd501072f8061e9ea2f5fb9e9013a933",
+      "addedAt": "2026-12-09T11:16:37.744159+00:00",
+      "addedOrder": 54
+    },
+    {
+      "from": "images/Dress3/深V換裝3-55.png",
+      "to": "images/Dress3/深V換裝4-05.png",
+      "sha256": "551126262305576674ee14aacddd344607b01c372bcab270b687774f4df15802",
+      "addedAt": "2026-12-09T11:25:25.808432+00:00",
+      "addedOrder": 55
+    },
+    {
+      "from": "images/Dress3/深V換裝3-56.webp",
+      "to": "images/Dress3/深V換裝4-06.webp",
+      "sha256": "dc4cca1072b8ca546b22cc154dddd1975ec86b8f90630515343491a5d7a572b2",
+      "addedAt": "2026-12-10T07:17:45.956084+00:00",
+      "addedOrder": 56
+    },
+    {
+      "from": "images/Dress3/深V換裝3-57.png",
+      "to": "images/Dress3/深V換裝4-07.png",
+      "sha256": "f12c75cff0e79ed2982c381b45746b4c46133ef2e02ecbf66b3e2d1393074cbd",
+      "addedAt": "2026-12-10T07:17:45.956085+00:00",
+      "addedOrder": 57
+    },
+    {
+      "from": "images/Dress3/深V換裝3-58.webp",
+      "to": "images/Dress3/深V換裝4-08.webp",
+      "sha256": "8e1fe4df193e1a516e174ee58a953f620ef569121afede1300aa956735b2f9fa",
+      "addedAt": "2026-12-10T07:17:45.956086+00:00",
+      "addedOrder": 58
+    },
+    {
+      "from": "images/Dress3/深V換裝3-59.png",
+      "to": "images/Dress3/深V換裝4-09.png",
+      "sha256": "c046ec599eef7ad588b88ea22bd9de56b4b42005cdbbbd9729da83e70993b36a",
+      "addedAt": "2026-12-10T07:17:45.956087+00:00",
+      "addedOrder": 59
+    },
+    {
+      "from": "images/Dress3/深V換裝3-60.png",
+      "to": "images/Dress3/深V換裝4-10.png",
+      "sha256": "11cf0727436c6454fde5ab15040057a5f210a095183068125e40bd695d7297f8",
+      "addedAt": "2026-12-10T07:17:49.528392+00:00",
+      "addedOrder": 60
+    },
+    {
+      "from": "images/Dress3/深V換裝3-61.png",
+      "to": "images/Dress3/深V換裝4-11.png",
+      "sha256": "d408da6177c106ed158e88112f643fa38a6029ab108e54516b240222c784aed0",
+      "addedAt": "2026-12-10T07:17:49.528399+00:00",
+      "addedOrder": 61
+    }
+  ]
+}
