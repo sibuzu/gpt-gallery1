@@ -8,6 +8,8 @@ import time
 from pathlib import Path
 
 from PIL import Image
+
+from latest_cover import update_latest
 from image_chronology import ImageChronology, timestamp
 
 
@@ -454,6 +456,7 @@ def main() -> None:
         "padded": normalize_number_padding(),
     }
     images, report = scan_gallery_images()
+    update_latest(GALLERY_SITE_DIR, images, chronological=True)
     data_updated = write_text_if_changed(GALLERY_DATA_JS, render_runtime_data(images, GALLERY_DATA_JS, "gallery1"))
     report_updated = write_text_if_changed(REPORT_JSON, json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     update_asset_cache_bust(GALLERY_INDEX_HTML, GALLERY_BUILT_ASSETS, str(int(time.time())))
