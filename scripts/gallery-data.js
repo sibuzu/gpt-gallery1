@@ -1,6 +1,106 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-17.png",
+    "hasDescription": true,
+    "title": "深V換裝4-17",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-13T15:49:12.436593+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-16.webp",
+    "hasDescription": true,
+    "title": "深V換裝4-16",
+    "width": 699,
+    "height": 1242,
+    "addedAt": "2026-12-13T15:49:12.436592+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-15.png",
+    "hasDescription": true,
+    "title": "深V換裝4-15",
+    "width": 846,
+    "height": 1859,
+    "addedAt": "2026-12-13T15:39:57.100259+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-14.webp",
+    "hasDescription": true,
+    "title": "深V換裝4-14",
+    "width": 699,
+    "height": 1242,
+    "addedAt": "2026-12-13T15:39:57.100258+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-13.png",
+    "hasDescription": true,
+    "title": "深V換裝4-13",
+    "width": 846,
+    "height": 1859,
+    "addedAt": "2026-12-13T15:25:58.478997+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-12.webp",
+    "hasDescription": true,
+    "title": "深V換裝4-12",
+    "width": 699,
+    "height": 1238,
+    "addedAt": "2026-12-13T15:25:58.478996+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-33.png",
+    "hasDescription": true,
+    "title": "深V動漫-33",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-12T12:34:20.327647+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-32.png",
+    "hasDescription": true,
+    "title": "深V動漫-32",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-12T12:31:52.182591+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-31.png",
+    "hasDescription": true,
+    "title": "深V動漫-31",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-12T10:27:50.973054+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-30.png",
+    "hasDescription": true,
+    "title": "深V動漫-30",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-12T10:21:07.312054+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V換裝4-11.png",
     "hasDescription": true,
     "title": "深V換裝4-11",
@@ -2098,6 +2198,16 @@ window.__GALLERY_IMAGES__ = [
     "height": 1672,
     "addedAt": "2026-12-07T19:13:38.710663+00:00",
     "addedOrder": 49
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V動漫-29.png",
+    "hasDescription": true,
+    "title": "深V動漫-29",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-07T19:11:33.000000+00:00",
+    "addedOrder": 0
   },
   {
     "category": "Dress3",

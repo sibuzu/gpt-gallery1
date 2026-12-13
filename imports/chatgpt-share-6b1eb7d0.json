@@ -1,0 +1,29 @@
+{
+  "shareId": "6b1eb7d0-1f0c-83e8-beab-3a00f37f9f2e",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "selection": "last generated image only",
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    3
+  ],
+  "notSelectedCount": 2,
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 3,
+      "fileId": "file_00000000c9ec8206b55d130b81ef29b7",
+      "messageId": "b57a1715-8cb1-4668-b368-feb8376b356b",
+      "promptMessageId": "bbb21741-ed30-493c-b30a-a580b49ec3f2",
+      "sha256": "2796fc5ce1991bf839188e435deea5c331908bb6704a0d75c21b58206bfc3622",
+      "bytes": 1967127,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-13.png",
+      "promptFile": "images/Dress3/深V換裝4-13.md",
+      "addedAt": "2026-12-13T15:25:58.478997+00:00",
+      "addedOrder": 2
+    }
+  ]
+}

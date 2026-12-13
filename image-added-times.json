@@ -12349,6 +12349,36 @@
       "source": "import:chatgpt-share-6b162c56.json",
       "sha256": "b8f9487c2b523212474dee7598ea91f8eb8084f2bcc4e2513fa01f4ce5891dc2"
     },
+    "images/Dress3/深V動漫-29.png": {
+      "addedAt": "2026-12-07T19:11:33.000000+00:00",
+      "addedOrder": 0,
+      "source": "git_first_seen",
+      "sha256": "72134b4fe602bc35fb0415649e586172fc01bcd272746c57c7847efbe53aafc5"
+    },
+    "images/Dress3/深V動漫-30.png": {
+      "addedAt": "2026-12-12T10:21:07.312054+00:00",
+      "addedOrder": 1,
+      "source": "import:chatgpt-share-6b1d1f66.json",
+      "sha256": "948407b0417fa96c1677cef1c86237fed5d9e78f9be9e2051e50d8c063908916"
+    },
+    "images/Dress3/深V動漫-31.png": {
+      "addedAt": "2026-12-12T10:27:50.973054+00:00",
+      "addedOrder": 1,
+      "source": "import:chatgpt-share-6b1d2169.json",
+      "sha256": "ab78c3ffd9cacaacc7414d11ec17906322954e9fdcadb05568931194acbbf6fe"
+    },
+    "images/Dress3/深V動漫-32.png": {
+      "addedAt": "2026-12-12T12:31:52.182591+00:00",
+      "addedOrder": 1,
+      "source": "import:chatgpt-share-6b1d3df0.json",
+      "sha256": "56d9b661bb57197139548e5ae41abdcf6ae5905550d83f6b68e64fc0c3c14430"
+    },
+    "images/Dress3/深V動漫-33.png": {
+      "addedAt": "2026-12-12T12:34:20.327647+00:00",
+      "addedOrder": 1,
+      "source": "import:chatgpt-share-6b1d2179.json",
+      "sha256": "a978f775c3797b5be4c35ee601ee4a0ab95c2f12dfab550104d99c87c66c8302"
+    },
     "images/Dress3/深V換裝1-01.png": {
       "addedAt": "2026-12-08T04:16:32.964349+00:00",
       "addedOrder": 1,
@@ -13308,6 +13338,42 @@
       "addedOrder": 61,
       "source": "import:chatgpt-share-6b1a519d.json",
       "sha256": "d408da6177c106ed158e88112f643fa38a6029ab108e54516b240222c784aed0"
+    },
+    "images/Dress3/深V換裝4-12.webp": {
+      "addedAt": "2026-12-13T15:25:58.478996+00:00",
+      "addedOrder": 1,
+      "source": "import:local-reference-a23-20261214.json",
+      "sha256": "8ff8c93a811e55c7e288f4f7609e06fc4c618f1197d692b64881829efef10224"
+    },
+    "images/Dress3/深V換裝4-13.png": {
+      "addedAt": "2026-12-13T15:25:58.478997+00:00",
+      "addedOrder": 2,
+      "source": "import:chatgpt-share-6b1eb7d0.json",
+      "sha256": "2796fc5ce1991bf839188e435deea5c331908bb6704a0d75c21b58206bfc3622"
+    },
+    "images/Dress3/深V換裝4-14.webp": {
+      "addedAt": "2026-12-13T15:39:57.100258+00:00",
+      "addedOrder": 1,
+      "source": "import:local-reference-a24-20261214.json",
+      "sha256": "17b3aa46acde3ab3013436c12d89f953ce7489a7ef58ae53900d6b59bea85d74"
+    },
+    "images/Dress3/深V換裝4-15.png": {
+      "addedAt": "2026-12-13T15:39:57.100259+00:00",
+      "addedOrder": 2,
+      "source": "import:chatgpt-share-6b1ebbd2.json",
+      "sha256": "9ca6b2cd3eb9391598f1f6bfc21e477461448fa3eb75454ae42879d3c6e298e1"
+    },
+    "images/Dress3/深V換裝4-16.webp": {
+      "addedAt": "2026-12-13T15:49:12.436592+00:00",
+      "addedOrder": 1,
+      "source": "import:local-reference-a25-20261214.json",
+      "sha256": "540d7fe889fc0419c55248659a2b73ce18774fa90df68ba10668d10db4e59971"
+    },
+    "images/Dress3/深V換裝4-17.png": {
+      "addedAt": "2026-12-13T15:49:12.436593+00:00",
+      "addedOrder": 2,
+      "source": "import:chatgpt-share-6b1ebdcf.json",
+      "sha256": "c2721acb0585c832380ad0cccf21000baccfc94ebcf7a71141b49f19d94541e9"
     },
     "images/Dress3/深V旗袍-01.png": {
       "addedAt": "2026-12-07T06:13:26.025234+00:00",

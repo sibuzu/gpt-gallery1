@@ -1,0 +1,29 @@
+{
+  "shareId": "6b1d1f66-e584-83ee-8f13-d6027bf8b070",
+  "category": "Dress3",
+  "basename": "深V動漫",
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, all existing images including uncommitted files",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b2a88206bc842cc55a9e3591",
+      "messageId": "54b0aa3d-e3df-483e-a535-2bd49f9a5347",
+      "promptMessageId": "018e1cd1-d145-498c-a220-8189de0d1499",
+      "sha256": "948407b0417fa96c1677cef1c86237fed5d9e78f9be9e2051e50d8c063908916",
+      "bytes": 2581082,
+      "status": "imported",
+      "image": "images/Dress3/深V動漫-30.png",
+      "promptFile": "images/Dress3/深V動漫-30.md",
+      "addedAt": "2026-12-12T10:21:07.312054+00:00",
+      "addedOrder": 1
+    }
+  ]
+}

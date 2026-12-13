@@ -1,0 +1,27 @@
+{
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "images": [
+    {
+      "source": "D:\\tmp\\a24.webp",
+      "image": "images/Dress3/深V換裝4-14.webp",
+      "promptFile": "images/Dress3/深V換裝4-14.md",
+      "status": "imported",
+      "role": "reference image",
+      "sourceSha256": "32e65a6dd34a26c5a8187daaacbff1c40227b9cb0000acaf93a704dfa43a49b1",
+      "sha256": "17b3aa46acde3ab3013436c12d89f953ce7489a7ef58ae53900d6b59bea85d74",
+      "cropBox": [
+        0,
+        143,
+        699,
+        1385
+      ],
+      "outputSize": [
+        699,
+        1242
+      ],
+      "addedAt": "2026-12-13T15:39:57.100258+00:00",
+      "addedOrder": 1
+    }
+  ]
+}
