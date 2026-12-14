@@ -13405,6 +13405,18 @@
       "source": "import:chatgpt-share-6b1f5d0f.json",
       "sha256": "8a982d3654c3b2bd5c4332caa8a2439ae0b5f6f6d400bce3d9a929aaaef2b6af"
     },
+    "images/Dress3/深V換裝4-23.webp": {
+      "addedAt": "2026-12-14T11:31:27.787921+00:00",
+      "addedOrder": 1,
+      "source": "import:local-reference-a28-20261214.json",
+      "sha256": "6ee4eac2d644e0533c06f1fdf9bad198d462d8a92dd73f31708b7c2336187748"
+    },
+    "images/Dress3/深V換裝4-24.png": {
+      "addedAt": "2026-12-14T11:31:27.787922+00:00",
+      "addedOrder": 2,
+      "source": "import:chatgpt-share-6b1fd30e.json",
+      "sha256": "8c1cc98eb4ed5ce4a7fec5fc9e9e2b00deb5ad9ae07cfe7c6d3921513b8fd17c"
+    },
     "images/Dress3/深V旗袍-01.png": {
       "addedAt": "2026-12-07T06:13:26.025234+00:00",
       "addedOrder": 1,

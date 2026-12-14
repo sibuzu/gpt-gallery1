@@ -1,6 +1,26 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-24.png",
+    "hasDescription": true,
+    "title": "深V換裝4-24",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-14T11:31:27.787922+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-23.webp",
+    "hasDescription": true,
+    "title": "深V換裝4-23",
+    "width": 699,
+    "height": 931,
+    "addedAt": "2026-12-14T11:31:27.787921+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V換裝4-22.png",
     "hasDescription": true,
     "title": "深V換裝4-22",
