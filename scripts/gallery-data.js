@@ -81,16 +81,6 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress3",
-    "src": "images/Dress3/深V換裝4-22.png",
-    "hasDescription": true,
-    "title": "深V換裝4-22",
-    "width": 1024,
-    "height": 1536,
-    "addedAt": "2026-12-14T03:07:26.767123+00:00",
-    "addedOrder": 2
-  },
-  {
-    "category": "Dress3",
     "src": "images/Dress3/深V換裝4-21.png",
     "hasDescription": true,
     "title": "深V換裝4-21",
