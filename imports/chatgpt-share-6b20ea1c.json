@@ -1,0 +1,39 @@
+{
+  "source": "https://chatgpt.com/share/6b20ea1c-5b90-83e8-b37c-c549f1ceeb20",
+  "shareId": "6b20ea1c-5b90-83e8-b37c-c549f1ceeb20",
+  "title": "繪製深V連身泳衣\n",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "sourceJsonSHA256": "b0ea91d3316ae92527cac13f283c02f89c5d898cd6697f8d0c71b3bd7d425668",
+  "sourceFetchedAt": "2026-12-15T15:20:47.061044+08:00",
+  "selection": "all generated images; check from the end to the first existing gallery1 image",
+  "sourceImageCount": 1,
+  "sourceImageReferenceCount": 2,
+  "checkedIndices": [
+    1
+  ],
+  "boundary": null,
+  "assumedExistingPrefixCount": 0,
+  "notSelectedCount": 0,
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007d9c81f594e5168f2d71e564",
+      "messageId": "07e66103-4fb2-47d5-b2c1-0b0e00b5aad6",
+      "promptMessageId": "bbb213ea-a07b-4a61-b5e0-c88ef2883773",
+      "sha256": "4a84778b5a45e7480f4900ff8b34d32f8b7b4f7c89b949d78046391032bf4cf8",
+      "bytes": 1929242,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-28.png",
+      "promptFile": "images/Dress3/深V換裝4-28.md",
+      "addedAt": "2026-12-15T15:21:34.206478+08:00",
+      "addedOrder": 1,
+      "promptReferenceFileIds": [
+        "file_000000008cb08230892a89d9003ea4e3"
+      ]
+    }
+  ]
+}

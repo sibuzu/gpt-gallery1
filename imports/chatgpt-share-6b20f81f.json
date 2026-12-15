@@ -1,0 +1,34 @@
+{
+  "source": "https://chatgpt.com/share/6b20f81f-9a18-83ee-b84f-d9d46914f344",
+  "shareId": "6b20f81f-9a18-83ee-b84f-d9d46914f344",
+  "title": "Draw Swimsuit\n",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "sourceJsonSHA256": "eae38b75891493d994a185094abbefd7d9f1f0c5df9e1994a525a1c21acdb0ad",
+  "sourceFetchedAt": "2026-12-15T16:20:52.207757+08:00",
+  "selection": "last generated image only",
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    3
+  ],
+  "notSelectedCount": 2,
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 3,
+      "fileId": "file_000000007dec82118353fc15ff3d2408",
+      "messageId": "56506cb7-c3d7-419c-9dbc-cc72fbfb5bb3",
+      "promptMessageId": "bbb21672-ef50-4114-92f2-90f15703f2aa",
+      "sha256": "a5d7d986ce9cf140b0695bde2b5ebaffeab8f926eedc32e1eeda19a3c3cb30fe",
+      "bytes": 2044396,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-29.png",
+      "promptFile": "images/Dress3/深V換裝4-29.md",
+      "addedAt": "2026-12-15T16:21:40.381452+08:00",
+      "addedOrder": 3,
+      "contextPromptMessageId": "bbb21509-f961-4d3b-828e-bf8ef287a092"
+    }
+  ]
+}

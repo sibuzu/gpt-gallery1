@@ -1,0 +1,50 @@
+{
+  "source": "https://chatgpt.com/share/6b204616-feb0-83e8-8dd1-f4e2c6fbefa9",
+  "shareId": "6b204616-feb0-83e8-8dd1-f4e2c6fbefa9",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "sourceJsonSHA256": "3fb41e2e5ecca19382d78efca019a3b34b47fe79d6469fc7a3931ab997ccf1e2",
+  "sourceFetchedAt": "2026-12-15T03:43:20.895775+08:00",
+  "selection": "first and last generated images only",
+  "sourceImageCount": 8,
+  "checkedIndices": [
+    1,
+    8
+  ],
+  "notSelectedCount": 6,
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000000948206a37656cae42c66c2",
+      "messageId": "8be63b22-1500-4ccb-ac68-3f4449064972",
+      "promptMessageId": "32966c29-d337-4c19-ab0a-73b0ef71728e",
+      "sha256": "b5c16d1a876301391e7a5c317205ce6c630f84361e7375d1803452bb4e625616",
+      "bytes": 2559455,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-25.png",
+      "promptFile": "images/Dress3/深V換裝4-25.md",
+      "addedAt": "2026-12-15T03:45:36.671762+08:00",
+      "addedOrder": 1,
+      "promptReferenceFileIds": [
+        "file_00000000edec82068b4a8440d0243246"
+      ]
+    },
+    {
+      "index": 8,
+      "fileId": "file_00000000da60820698546d021a795efd",
+      "messageId": "7e1f6657-6d54-4504-a892-19fc7b419b14",
+      "promptMessageId": "bbb218df-2a3f-4b6b-8f30-85a2ad7f33f0",
+      "sha256": "1b95059db6fe76f5699ea21ceba92fafef4d5f91ef551d31d1966ba1e901d88a",
+      "bytes": 2442126,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-26.png",
+      "promptFile": "images/Dress3/深V換裝4-26.md",
+      "addedAt": "2026-12-15T03:45:36.671762+08:00",
+      "addedOrder": 8,
+      "contextPromptMessageId": "bbb21b21-411b-4c88-a239-facb07bd5b21"
+    }
+  ]
+}

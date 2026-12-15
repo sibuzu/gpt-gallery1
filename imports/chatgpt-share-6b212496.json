@@ -1,0 +1,34 @@
+{
+  "source": "https://chatgpt.com/share/6b212496-5a08-83e8-9128-5b91269009f4",
+  "shareId": "6b212496-5a08-83e8-9128-5b91269009f4",
+  "title": "泳裝圖像編輯\n",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "sourceJsonSHA256": "1c8890fe525765452db0663ef4ee22bfc7de732b4ec7f6ad81480039435f2014",
+  "sourceFetchedAt": "2026-12-15T19:30:09.331989+08:00",
+  "selection": "last generated image only",
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "notSelectedCount": 1,
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 2,
+      "fileId": "file_00000000a6e482119ebf3941f46cca94",
+      "messageId": "fbaf804f-0894-4d94-89ff-6deceb946a17",
+      "promptMessageId": "bbb21d6b-2069-4b24-8db9-fca4311ad193",
+      "sha256": "6786bbf347b5221096f7e3517904a56c88bc8177d56b7153f6cfedcecdfe6ba2",
+      "bytes": 2236713,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-30.png",
+      "promptFile": "images/Dress3/深V換裝4-30.md",
+      "addedAt": "2026-12-15T19:31:08.702441+08:00",
+      "addedOrder": 2,
+      "contextPromptMessageId": "bbb213f9-2d0d-4f94-b189-99c17f738a71"
+    }
+  ]
+}

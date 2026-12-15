@@ -1,0 +1,35 @@
+{
+  "source": "https://chatgpt.com/share/6b20482e-d5fc-83ee-9e22-3fa86ac93d9e",
+  "shareId": "6b20482e-d5fc-83ee-9e22-3fa86ac93d9e",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "sourceJsonSHA256": "65bac251a1858aa49f50a98dd9c4f6102b1b299b2bdd6fc8a3a8467b1d209ed5",
+  "sourceFetchedAt": "2026-12-15T03:49:28.899810+08:00",
+  "selection": "last generated image only",
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "notSelectedCount": 0,
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000bc54820681638e96b7b41b63",
+      "messageId": "f46893ab-0bf3-4c19-b01d-b7bea91ed293",
+      "promptMessageId": "bbb21c04-87b1-488d-9b7b-174c829a3a32",
+      "sha256": "0bede41fd2448762ada1c15a154f175901eb1a642aef3391d846521a703b0928",
+      "bytes": 2227367,
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-27.png",
+      "promptFile": "images/Dress3/深V換裝4-27.md",
+      "addedAt": "2026-12-15T03:50:19.474919+08:00",
+      "addedOrder": 1,
+      "promptReferenceFileIds": [
+        "file_0000000042b082069e4d6f1fdc12a4d9"
+      ]
+    }
+  ]
+}
