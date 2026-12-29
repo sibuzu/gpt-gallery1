@@ -1,6 +1,26 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/水墨解構-17.png",
+    "hasDescription": true,
+    "title": "水墨解構-17",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-29T19:04:35.584838+00:00",
+    "addedOrder": 17
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-16.png",
+    "hasDescription": true,
+    "title": "水墨解構-16",
+    "width": 1086,
+    "height": 1449,
+    "addedAt": "2026-12-29T19:04:34.968919+00:00",
+    "addedOrder": 16
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/水墨解構-15.png",
     "hasDescription": true,
     "title": "水墨解構-15",
