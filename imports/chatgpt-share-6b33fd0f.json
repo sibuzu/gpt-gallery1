@@ -1,0 +1,60 @@
+{
+  "source": "https://chatgpt.com/share/6b33fd0f-a134-83ee-8a6e-34d88fa173fe",
+  "shareId": "6b33fd0f-a134-83ee-8a6e-34d88fa173fe",
+  "title": "生成水墨人像\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_2dd3500fc5cc4117a094",
+  "sourceJsonSHA256": "625bcc1c60fe7e797042b7f65f2a1b67f4bde10db97d0b781ed54e820e67d24f",
+  "sourceFetchedAt": "2026-12-29T18:35:09.757637+00:00",
+  "selection": "last generated image only, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000032849206bacc850a026f328e",
+      "messageId": "c13bb79e-d997-4263-8839-4ec32c31a547",
+      "promptMessageId": "f6a2aeba-bd10-4d75-bdbb-dc35f964d23a",
+      "prompt": null,
+      "source": "https://chatgpt.com/backend-anon/share/6b33fd0f-a134-83ee-8a6e-34d88fa173fe/file/file_0000000032849206bacc850a026f328e",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000060389206bb830681fdd75f5b"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ec649206a4442538527d4100",
+      "messageId": "f787e37c-be30-404c-8199-5a5eca294ec1",
+      "promptMessageId": "36769288-ace4-41c9-a033-5628420c1a66",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33fd0f-a134-83ee-8a6e-34d88fa173fe/file/file_00000000ec649206a4442538527d4100",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000f8209206a4dac3ef317dd9ba"
+      ],
+      "sha256": "026643a8f364323e12b98600b3ec3d94cf34bbe36be9e814bd2c8a3a7a3270c0",
+      "bytes": 3263976,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T18:35:12.888225+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-34.png",
+      "addedAt": "2026-12-29T18:35:12.906741+00:00",
+      "addedOrder": 34,
+      "promptFile": "images/Dress3/深V服裝-34.md"
+    }
+  ]
+}
