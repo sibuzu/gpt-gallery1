@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b33fa20-682c-83ee-936c-712cfb284961",
+  "shareId": "6b33fa20-682c-83ee-936c-712cfb284961",
+  "title": "數位故障墮天使人體藝術\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_ac07729f02644156b64e",
+  "sourceJsonSHA256": "5273eb61c1c00174677ef06cba6ad69574b1297bb0b9e5d2648efd68eba2fec3",
+  "sourceFetchedAt": "2026-12-29T18:23:50.264025+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000a6b89211a03a5f1fa5b082bd",
+      "messageId": "13f11971-7eca-443e-95e4-84c06d9656a9",
+      "promptMessageId": "bbb21572-bcae-4189-8093-e7be6edebd57",
+      "prompt": "28歲成年東亞真人女性，自然精緻五官、立體鼻樑、深棕色波浪長髮，胸部圓潤、疏離而帶有神性威嚴，髮絲受到失重氣流影響自然向外飄散。\n \n身穿全部由冰藍色輕盈雪紡構成的不對稱高訂短禮服，深V雪紡胸衣、腰度露空、雪紡迷你短裙，在失重氣流中自然飄散。\n \n人物背部延伸出一對極其巨大的數位故障羽翼，由數千片具藍色發光雪紗、破碎像素矩陣與不規則數位訊號裁片構成。羽翼呈現尖銳放射狀結構，邊緣持續發生RGB色彩偏移、訊號錯位、像素解體與數位碎片剝落。\n \n人物懸浮於巨型圓柱形地下伺服器核心中央，雙膝自然彎曲收攏，雙腳前後錯落，雙臂向身體兩側自然垂落，手指放鬆，頭部微微後仰，視線向下俯視鏡頭，呈現失重狀態下的墮天使降臨姿態。\n \n場景為極度高聳的環形數據機房，四周排列密集黑色伺服器機櫃、藍色訊號燈、環形天井及冷白色科技照明。底部瀰漫稀薄冷霧，巨型數位羽翼幾乎填滿畫面上半部。\n \n攝影鏡位：18mm超廣角極低角度仰拍，強烈近大遠小透視，中央垂直放射構圖，環形建築形成深邃空間隧道，前景人物肢體、中景數位羽翼、後景伺服器建築具有明確空間層次。\n \n唯一巨大視覺爆點：一對正在崩潰、卻仍維持完整神聖輪廓的巨型數位故障羽翼。\n \n真人寫實攝影×數位故障藝術×賽博龐克×未來神祇×超現實雪紡高訂。冷鈷藍、電光青、冰藍與深黑色調，真實光學折射、雪紡輕透織物光影與飄逸皺褶、體積光、自然肌膚毛孔、細緻髮絲與合理人體結構。\n \n電影級超寫實RAW攝影，9:16超級直式完整全身構圖，極致空間尺度、強烈視覺壓迫感、神聖與系統崩潰並存的黑暗美學。\n \n禁止動漫臉、塑膠肌膚、金屬或硬質服裝材質、廉價LED翅膀、傳統羽毛翅膀、平面像素貼圖、肢體變形、多餘手指、文字、浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33fa20-682c-83ee-936c-712cfb284961/file/file_00000000a6b89211a03a5f1fa5b082bd",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "740a421bf7f5194409686d11d981fe4ddac64cc892e7d9956ac711c1c04864eb",
+      "bytes": 2957647,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T18:23:53.438999+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-28.png",
+      "addedAt": "2026-12-29T18:23:53.457988+00:00",
+      "addedOrder": 28,
+      "promptFile": "images/Dress3/深V服裝-28.md"
+    }
+  ]
+}

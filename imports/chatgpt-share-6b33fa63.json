@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b33fa63-25b4-83ee-af15-f716d289caec",
+  "shareId": "6b33fa63-25b4-83ee-af15-f716d289caec",
+  "title": "銀河海洋人像提示詞",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_ac07729f02644156b64e",
+  "sourceJsonSHA256": "a8349cc0be24f539bedcb1cda391a938ba5a8c1010a2bbeb4decb8668903e5c8",
+  "sourceFetchedAt": "2026-12-29T18:23:50.653592+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b5c092118da5120a6e89a877",
+      "messageId": "79b2df46-34a8-4547-8e59-adbd18d2a189",
+      "promptMessageId": "bbb21633-fb50-4efb-ab65-a24cf9c6f57b",
+      "prompt": "9：16直式七分身構圖，頭頂至膝上完整入鏡，人物約佔畫面高度80%。Ultra Photorealistic，8K HDR，RAW全片幅攝影，85mm人像鏡頭，電影級夢幻光影，超寫實真人奇幻時尚攝影。\n\n25歲以上成年東亞女性，肌膚呈現真實細膩質感。\n\n【髮型】玫瑰可可棕蓬鬆短捲鮑伯頭，輕盈空氣感碎瀏海，頭頂自然蓬鬆，耳側柔軟彈性捲度，髮尾微微外翹，髮絲隨海風輕盈飄動，不添加髮飾。\n\n【服裝設計】整件禮服由透明海水、珍珠泡沫與月光凝結而成。胸前以層層透明水波交疊形成優雅立體心形胸衣，肩部延伸出半透明流動水袖，腰部由柔美水流自然環繞塑形，向下延伸成層疊交錯的透明水波禮服。水流具有柔軟薄紗般的輕盈感，邊緣鑲嵌細緻珍珠泡沫與晶瑩水珠。整體採冰晶薄荷、月光銀藍、珍珠象牙白及少量星雲薰紫漸層。服裝完全由水體構成，禁止生成普通布料禮服。\n\n【妝容】夢幻星海精緻妝容，香檳銀紫漸層珠光眼影，眼尾細緻深棕眼線，纖長濃密睫毛，柔和自然眉型，精緻立體修容，冰透玫瑰粉腮紅，水潤玫瑰豆沙色唇妝，眼周帶有細微星塵光澤，妝容清晰精緻。\n\n【人物動作】身體微微側身，肩膀自然轉向鏡頭，頭部輕柔回望，眼神溫柔而神秘。一隻手輕觸身旁透明水幕，另一隻手優雅向外伸展，彷彿正在引導海潮流動。手指自然舒展，姿態輕盈優雅。\n\n【核心場景】人物置身於夢幻銀河海洋中央，巨大的透明海浪以優雅連續的螺旋曲線環繞人物，形成具有空間縱深的星潮漩渦。外圈海浪向上拱起，形成環抱人物的巨大水之光環；中圈水流沿著腰部及身體周圍盤旋，逐漸融入水之禮服；內圈漂浮著晶瑩泡沫、珍珠光點與細碎星塵。水流呈現絲帶般的柔美曲線，浪花邊緣散發冰晶般的透光質感。\n\n【宇宙背景】深邃的銀河星空融合冰藍、淡紫與銀白色星雲，遠方懸掛巨大發光彎月，璀璨螺旋星系與星塵散落天際。海面映照銀河光芒，水天交界處呈現夢幻朦朧的光暈，彷彿整片宇宙與海洋融為一體。\n\n【攝影氛圍】柔和月光勾勒人物臉部與肩頸輪廓，銀白星光穿透透明水體，形成細膩折射與夢幻光斑。高速攝影凝結懸浮水珠，水流具有流暢的立體動態。整體唯美、空靈、浪漫、神秘，呈現宛如夢境般的銀河海洋藝術世界。\n\n【禁止事項】禁止狂暴海嘯、黑暗恐怖漩渦、厚重水牆遮臉、普通布料禮服、過度繁雜裝飾、卡通動漫風、塑膠肌膚、過度磨皮、陌生人臉、額外人物、文字、浮水印及標誌。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33fa63-25b4-83ee-af15-f716d289caec/file/file_00000000b5c092118da5120a6e89a877",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "6ffa1e9a9ab7d4466377ad9a8a11c152696a168a7aeadfd4ab03c6d2850effe9",
+      "bytes": 2865831,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T18:23:59.361718+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-32.png",
+      "addedAt": "2026-12-29T18:23:59.374690+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress3/深V服裝-32.md"
+    }
+  ]
+}
