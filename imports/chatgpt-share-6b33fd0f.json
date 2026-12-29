@@ -3,7 +3,7 @@
   "shareId": "6b33fd0f-a134-83ee-8a6e-34d88fa173fe",
   "title": "生成水墨人像\n",
   "category": "Dress3",
-  "basename": "深V服裝",
+  "basename": "水墨解構",
   "taskId": "t_2dd3500fc5cc4117a094",
   "sourceJsonSHA256": "625bcc1c60fe7e797042b7f65f2a1b67f4bde10db97d0b781ed54e820e67d24f",
   "sourceFetchedAt": "2026-12-29T18:35:09.757637+00:00",
@@ -51,10 +51,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-29T18:35:12.888225+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-34.png",
+      "image": "images/Dress3/水墨解構-01.png",
       "addedAt": "2026-12-29T18:35:12.906741+00:00",
       "addedOrder": 34,
-      "promptFile": "images/Dress3/深V服裝-34.md"
+      "promptFile": "images/Dress3/水墨解構-01.md"
     }
   ]
 }
