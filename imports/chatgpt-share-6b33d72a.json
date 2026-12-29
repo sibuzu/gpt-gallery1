@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d72a-3df0-83ec-875e-1f936842e138",
+  "shareId": "6b33d72a-3df0-83ec-875e-1f936842e138",
+  "title": "聖誕光繪生成\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "b823e1350125a25ff4993eb7a8770cee82c59f93eeae76878eae508f53ec4a4e",
+  "sourceFetchedAt": "2026-12-29T15:59:47.383988+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000002878920bb090ab206bfe7b24",
+      "messageId": "6550c5ca-89e9-4f48-a779-553c2fff432a",
+      "promptMessageId": "bbb214e5-91b2-48ef-aa10-c8a5104ccbdf",
+      "prompt": "直接採用自然飛揚的深棕色長髮東方女性生成",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d72a-3df0-83ec-875e-1f936842e138/file/file_000000002878920bb090ab206bfe7b24",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "7d03044ef6365dae81d3e34563a6a11249ec0989b9f9a28f2cd41a57fca55bd2",
+      "bytes": 2469130,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:01:53.518941+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-01.png",
+      "addedAt": "2026-12-29T16:01:53.551439+00:00",
+      "addedOrder": 1,
+      "promptFile": "images/Dress3/深V服裝-01.md"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d888-271c-83ec-90cb-c1046ed46cfd",
+  "shareId": "6b33d888-271c-83ec-90cb-c1046ed46cfd",
+  "title": "圖像提示詞整理",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "b580aef627064d5c46343c6cec635cf23261650e167a6a3a6cc49d3b37258998",
+  "sourceFetchedAt": "2026-12-29T16:00:23.674199+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001bfc920680c5ee429b1e1719",
+      "messageId": "0c3b47d7-b180-4ab3-bae9-a1d9e3d0c072",
+      "promptMessageId": "bbb21e3b-d0dd-4891-bdc9-ecc73f245e6e",
+      "prompt": "> ​東方女性，全身，**凌空躍起的瞬間，身體呈現優美的弓形曲線，雙臂如展翅般向斜上方伸展，雪紡布料與長髮因躍動感向後方大幅度飄散，充滿輕盈而華麗的動態張力**，身穿淡粉色深V領雪紡上衣與低腰雪紡三角短褲，絲帶隨微風輕輕飄揚。現代東方奇幻氛圍，柔和微光，空中飄落櫻花花瓣，溫暖的日落天空背景。細緻的雙眼，飄逸的黑色長髮，精細的布料皺褶與輕透雪紡質感，傑作，高品質，鮮明而柔和的色彩搭配",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d888-271c-83ec-90cb-c1046ed46cfd/file/file_000000001bfc920680c5ee429b1e1719",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "sha256": "253b9610111c2232445c438e17af9767c20136a4ce91282cdf0d7a2557bdd841",
+      "bytes": 2608330,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:11.434857+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-23.png",
+      "addedAt": "2026-12-29T16:02:11.455394+00:00",
+      "addedOrder": 23,
+      "promptFile": "images/Dress3/深V服裝-23.md"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d83c-5d88-83ee-acf6-fa04c1053b86",
+  "shareId": "6b33d83c-5d88-83ee-acf6-fa04c1053b86",
+  "title": "描寫東方女性\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "3e9f88e8f3a4fa61ad292f8ec9384c9d5de7f70f13eecf533379d4013532e0b5",
+  "sourceFetchedAt": "2026-12-29T16:00:22.877656+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007d08920685eb59e61869a0d8",
+      "messageId": "eb66e80b-d5b1-4965-8743-83b249fce2d5",
+      "promptMessageId": "bbb21b22-4bdc-4500-a2a2-f1062e468a32",
+      "prompt": "生圖 東方女性，身穿淡粉色深V領雪紡上衣與荷葉邊雪紡迷你裙，絲帶隨微風輕輕飄揚。現代東方奇幻氛圍，柔和微光，空中飄落櫻花花瓣，溫暖的日落天空背景。細緻的雙眼，飄逸的黑色長髮，精細的布料皺褶與輕透雪紡質感，傑作，高品質，鮮明而柔和的色彩搭配",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d83c-5d88-83ee-acf6-fa04c1053b86/file/file_000000007d08920685eb59e61869a0d8",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "959f887a4c75bc23dc6a364b65ee0a76a441dd0b8dbf402552d91d30fc0534f9",
+      "bytes": 2421147,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:07.388246+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-17.png",
+      "addedAt": "2026-12-29T16:02:07.401154+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/Dress3/深V服裝-17.md"
+    }
+  ]
+}

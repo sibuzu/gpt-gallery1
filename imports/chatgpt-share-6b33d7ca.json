@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d7ca-0db0-83ec-b0f1-dc4abfc6321d",
+  "shareId": "6b33d7ca-0db0-83ec-b0f1-dc4abfc6321d",
+  "title": "水下櫻花寫真提示詞",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "24743a2730af8ea16ea5c5bf576210c9d91bf91e5296dd36f0a60899f86f029e",
+  "sourceFetchedAt": "2026-12-29T16:00:22.081112+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e5f092068f9a24011ef83716",
+      "messageId": "81658a68-44f2-480a-b5ec-7e2e6e612bf6",
+      "promptMessageId": "bbb21850-742f-458b-8a76-ad72c33eed4e",
+      "prompt": "一位28歲成年東亞真人女性，置身於清澈蔚藍的水下世界，身穿淡粉色櫻花立體刺繡雪紡迷你洋裝，隨水流自然舒展。深棕色長髮在水中自由飄散，髮間點綴粉嫩櫻花。\n\n人物雙膝自然彎曲，呈現漂浮蜷坐姿態，雙手輕柔捧著一簇粉色櫻花，微微低頭凝視掌心，嘴角帶著恬靜柔和的微笑，五官自然精緻，保留真實肌膚紋理。\n\n大量粉色櫻花花瓣懸浮於水中，形成富有層次的前景、中景與後景。陽光穿透波動水面，在人物肌膚、髮絲與薄紗上形成細膩的水下焦散光紋，微小氣泡與浮游微粒增添空間深度。\n\n採用50mm水下攝影鏡頭，斜側面近距離構圖，人物佔據畫面主要比例，前景花瓣自然失焦，背景呈現清透的藍綠色水域。\n\n櫻花粉、透明水藍與珍珠白配色，夢幻唯美、清新空靈、柔和浪漫，電影級超寫實RAW攝影，真實水下折射、自然浮力、細膩髮絲、柔和自然光影、高細節材質、9:16直式構圖。\n\n無文字、無浮水印、無塑膠肌膚、無過度磨皮、無不自然肢體、無動漫感。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d7ca-0db0-83ec-b0f1-dc4abfc6321d/file/file_00000000e5f092068f9a24011ef83716",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "732f3bcc8618370af5329d2791a4800e7d72318c2db3d2c89e7e40696efb3e52",
+      "bytes": 2454384,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:01:59.986166+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-08.png",
+      "addedAt": "2026-12-29T16:01:59.997224+00:00",
+      "addedOrder": 8,
+      "promptFile": "images/Dress3/深V服裝-08.md"
+    }
+  ]
+}

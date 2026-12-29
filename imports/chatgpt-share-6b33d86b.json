@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d86b-ec08-83ec-8e36-38f5bcb80283",
+  "shareId": "6b33d86b-ec08-83ec-8e36-38f5bcb80283",
+  "title": "櫻花女性圖像描述",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "f6345c3bfe1e8dcbe863e8492e5e1f1efdb473bea6add4b1894208c2567fbd28",
+  "sourceFetchedAt": "2026-12-29T16:00:23.241509+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000071e49206aaaf254379d55e86",
+      "messageId": "7a5d06e0-1b99-45c2-b481-2875571ed802",
+      "promptMessageId": "bbb210bf-3c15-4fb8-8ad7-179c69c9738c",
+      "prompt": "> ​東方女性，全身，**迎風向前輕盈漫步，一腳微跨步，雙臂自然微展彷彿接住飄落的櫻花瓣，身體微微仰起享受微風**，身穿淡粉色深V領雪紡上衣與低腰雪紡三角短褲，絲帶隨微風輕輕飄揚。現代東方奇幻氛圍，柔和微光，空中飄落櫻花花瓣，溫暖的日落天空背景。細緻的雙眼，飄逸的黑色長髮，精細的布料皺褶與輕透雪紡質感，傑作，高品質，鮮明而柔和的色彩搭配。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d86b-ec08-83ec-8e36-38f5bcb80283/file/file_0000000071e49206aaaf254379d55e86",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "5606c51974bcc1d873a5c0ece48a8a527479f1351cef370af08371c945b2146a",
+      "bytes": 2700294,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:10.076212+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-21.png",
+      "addedAt": "2026-12-29T16:02:10.086935+00:00",
+      "addedOrder": 21,
+      "promptFile": "images/Dress3/深V服裝-21.md"
+    }
+  ]
+}

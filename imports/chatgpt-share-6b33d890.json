@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d890-6edc-83e8-9200-116d2faad3a3",
+  "shareId": "6b33d890-6edc-83e8-9200-116d2faad3a3",
+  "title": "Cosplay攝影提示詞\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "c0afbb38043cdc20cd3a1243c71ca0d8ed6945e8e40064c1eb6362d528f9e85b",
+  "sourceFetchedAt": "2026-12-29T16:00:23.743037+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000043689206b543f18da70050b8",
+      "messageId": "45997455-e24e-4bfe-abd3-6fa5bbf6c7e5",
+      "promptMessageId": "bbb21c80-2663-42fd-8ed3-8c550dab41b4",
+      "prompt": "> ​超逼真 Cosplay 攝影，一位美麗的成年東亞女性，扮演《遊戲王》中的黑魔導女孩，飄逸的金色長髮與標誌性劉海，精緻的五官，富有表現力的雙眼，柔嫩粉唇，精緻迷人的妝容，曲線優美的身材，深V上衣，超大的尖頂螺旋巫師帽，紅寶石飾品，金色紅寶石腰帶，半透明粉色多層次短裙，藍色過膝長靴，一手持藍金相間的螺旋魔法杖，身體微微前傾，另一手輕觸帽簷，直視鏡頭，古埃及神殿遺跡，刻滿象形文字的砂岩柱，溫暖的自然陽光，電影級光影，真實的皮膚質感，細緻的服裝材質，淺景深，專業 Cosplay 攝影，85mm 人像鏡頭，f/2.8，HDR，超精細，8K，傑作。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d890-6edc-83e8-9200-116d2faad3a3/file/file_0000000043689206b543f18da70050b8",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "73cad43e27355fe77b50ad5bf54557b71404866a9f2aa3ffd4e5a771f27f06d6",
+      "bytes": 2507083,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:12.265683+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-24.png",
+      "addedAt": "2026-12-29T16:02:12.284786+00:00",
+      "addedOrder": 24,
+      "promptFile": "images/Dress3/深V服裝-24.md"
+    }
+  ]
+}

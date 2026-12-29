@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d824-3928-83ee-a0dc-3a3776c44ef3",
+  "shareId": "6b33d824-3928-83ee-a0dc-3a3776c44ef3",
+  "title": "人像攝影提示詞\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "1a2674de9c037377d15627ead7b212e19c133b40669d388e2817750e6479dad6",
+  "sourceFetchedAt": "2026-12-29T16:00:23.064499+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000065d092069edf8919c07f2b6d",
+      "messageId": "c1ad2d70-5f02-4303-8595-7b36bdf5bc24",
+      "promptMessageId": "bbb21746-feb9-407e-adde-be87fe8ac6b2",
+      "prompt": "全身人像攝影，一位東亞女性身穿現代新西式服裝：淡青瓷綠色的低胸深V領雪紡無袖短上衣，搭配低腰迷你三角短褲。長髮以極簡髮簪鬆散盤起。背景為薄霧繚繞的傳統東方園林，有石燈籠與柔和晨光。空靈氛圍，夢幻柔焦，藝術人像攝影，高解析度",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d824-3928-83ee-a0dc-3a3776c44ef3/file/file_0000000065d092069edf8919c07f2b6d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "6b7ef68d369537e899721f900664dd98ac188894845a4ca11ca56c91a3258d77",
+      "bytes": 2217017,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:05.951406+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-15.png",
+      "addedAt": "2026-12-29T16:02:05.967039+00:00",
+      "addedOrder": 15,
+      "promptFile": "images/Dress3/深V服裝-15.md"
+    }
+  ]
+}

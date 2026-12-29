@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d791-c970-83e8-a21d-069c088fa72c",
+  "shareId": "6b33d791-c970-83e8-a21d-069c088fa72c",
+  "title": "Cosplay Photography Prompt",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "01180cac98c6ec0bff51e14c9f4c4ce48d57dacf4c6fcc13c8b4bf9deed20565",
+  "sourceFetchedAt": "2026-12-29T16:00:22.012275+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000bbfc92119e92a2be82a99286",
+      "messageId": "97d0c51d-9463-45ec-b427-993d9feea248",
+      "promptMessageId": "bbb2128c-d3e9-4d18-af21-c76cc2503811",
+      "prompt": "Ultra-photorealistic cosplay photography of a beautiful adult East Asian woman dressed as Dark Magician Girl from Yu-Gi-Oh!, long flowing golden blonde hair, delicate facial features, expressive eyes, soft pink lips, glamorous makeup, curvy figure, glossy royal blue magical armor with pink trim, oversized pointed spiral wizard hat, ruby gemstone accessories, golden waist belt, translucent pink layered skirt, blue thigh-high boots, holding a blue and golden magical staff, leaning slightly forward, one hand touching the brim of her hat, looking directly at the camera, ancient Egyptian temple ruins, sandstone pillars covered in hieroglyphics, warm natural sunlight, cinematic lighting, realistic skin texture, detailed costume materials, shallow depth of field, professional cosplay photography, 85mm portrait lens, f/2.8, HDR, ultra-detailed, 8K, masterpiece.",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d791-c970-83e8-a21d-069c088fa72c/file/file_00000000bbfc92119e92a2be82a99286",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "bce2836c888a4deb288e15207529b70bd27222fd133a7690d49ab88c20f9487c",
+      "bytes": 2680415,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:01:59.135337+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-07.png",
+      "addedAt": "2026-12-29T16:01:59.150744+00:00",
+      "addedOrder": 7,
+      "promptFile": "images/Dress3/深V服裝-07.md"
+    }
+  ]
+}

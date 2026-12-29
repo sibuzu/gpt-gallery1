@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d75a-1ea8-83ec-9ea4-ef9da402ca36",
+  "shareId": "6b33d75a-1ea8-83ec-9ea4-ef9da402ca36",
+  "title": "新年光繪生成\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "68804cd06721f402a44704672e42144b016b255002ebdce717720b57358a1f32",
+  "sourceFetchedAt": "2026-12-29T16:00:22.090946+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b1389230ad548694a55f7761",
+      "messageId": "86fe059c-67fa-46da-9c39-95c99fae600a",
+      "promptMessageId": "bbb21173-572c-4489-89ba-49f637beb034",
+      "prompt": "直接生成",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d75a-1ea8-83ec-9ea4-ef9da402ca36/file/file_00000000b1389230ad548694a55f7761",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "dc154e10dadf25ff468d7dea50a2168ee895d93cc0062183c7ed7d5ccbe30f86",
+      "bytes": 2563379,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:01:55.515505+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-03.png",
+      "addedAt": "2026-12-29T16:01:55.528163+00:00",
+      "addedOrder": 3,
+      "promptFile": "images/Dress3/深V服裝-03.md"
+    }
+  ]
+}

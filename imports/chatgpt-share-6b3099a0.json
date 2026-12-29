@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b3099a0-878c-83ec-853e-17ba851ddbf2",
+  "shareId": "6b3099a0-878c-83ec-853e-17ba851ddbf2",
+  "title": "夢幻女王圖像描述",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "b159001f451de7936d3b34f1705a0d41d871a9f00080bed35c206178c4a5c7eb",
+  "sourceFetchedAt": "2026-12-29T16:00:23.595528+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000638c921182c12aa88aa09d18",
+      "messageId": "0c33df54-a730-4487-9ddb-16e862b8cbac",
+      "promptMessageId": "bbb21bbb-0006-46d1-a7c7-9eb707f2914d",
+      "prompt": "一位絕美的成年東亞夢幻女王，精緻五官，胸部圓潤，白皙透亮肌膚，栗棕色波浪長髮隨風飄逸，幸福甜美的微笑，微微仰頭，優雅地張開雙臂，身穿香檳深V緊身衣與低腰短褲，精細金絲刺繡，虹彩歐根紗披風，薄紗隨風飛舞，呈現珍珠般的光澤與彩虹折射。背景為歐洲中世紀皇家宮殿街道、紅底金色百合紋章旗幟、歡呼群眾、飄落的粉紅花瓣。自然暖陽、電影級逆光、淺景深、超寫實攝影、精緻肌膚紋理、夢幻奢華高級訂製服裝、8K畫質、直式構圖。",
+      "source": "https://chatgpt.com/backend-anon/share/6b3099a0-878c-83ec-853e-17ba851ddbf2/file/file_00000000638c921182c12aa88aa09d18",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "2c93d348a7b946c4d704f272c31f35405c9490703455cfd1e0d67a601a10bff2",
+      "bytes": 2801065,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:13.057411+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-25.png",
+      "addedAt": "2026-12-29T16:02:13.066846+00:00",
+      "addedOrder": 25,
+      "promptFile": "images/Dress3/深V服裝-25.md"
+    }
+  ]
+}

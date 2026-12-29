@@ -1,0 +1,42 @@
+{
+  "source": "https://chatgpt.com/share/6b33d85f-f584-83e8-b23a-87290deaae07",
+  "shareId": "6b33d85f-f584-83e8-b23a-87290deaae07",
+  "title": "東方奇幻場景描寫",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "8ae676545516bc869baa029a38a27d9f74cefcc97028d59399c63ce76b46efe5",
+  "sourceFetchedAt": "2026-12-29T16:00:23.349682+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007b909206bc3c9cb4a5fdaa83",
+      "messageId": "71330ff3-fa45-4dda-ba05-62bd97ad5234",
+      "promptMessageId": "bbb214af-9060-4b91-8b28-2b97a35db940",
+      "prompt": "> 東方女性，全身，**優雅地側坐在古老的石階上，雙腿自然交疊斜放，單手撐地微微後仰，另一手輕捧一瓣櫻花，眼神溫柔望向遠方**，身穿淡粉色深V領雪紡上衣與低腰雪紡三角短褲，絲帶隨微風輕輕飄揚。現代東方奇幻氛圍，柔和微光，空中飄落櫻花花瓣，溫暖的日落天空背景。細緻的雙眼，飄逸的黑色長髮，精細的布料皺褶與輕透雪紡質感，傑作，高品質，鮮明而柔和的色彩搭配。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d85f-f584-83e8-b23a-87290deaae07/file/file_000000007b909206bc3c9cb4a5fdaa83",
+      "declaredWidth": 1184,
+      "declaredHeight": 1328,
+      "sha256": "dfaf3d9405c825eb1e611c7fd7b0e8c70fdd1b296d0c6c6e98a031e97b8ec57d",
+      "bytes": 2644301,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:09.382228+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-20.png",
+      "addedAt": "2026-12-29T16:02:09.401591+00:00",
+      "addedOrder": 20,
+      "promptFile": "images/Dress3/深V服裝-20.md"
+    }
+  ]
+}

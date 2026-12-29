@@ -1,0 +1,62 @@
+{
+  "source": "https://chatgpt.com/share/6b33d8af-c6d4-83ee-8a39-7eca8c9d0d11",
+  "shareId": "6b33d8af-c6d4-83ee-8a39-7eca8c9d0d11",
+  "title": "生成時尚攝影\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "sourceJsonSHA256": "4c8a050bf5a87359192c42347d97ab1eadfca3b89740bd91b33dbe246cd4b792",
+  "sourceFetchedAt": "2026-12-29T16:00:23.782372+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cc5c9206beb5e3c9d799f715",
+      "messageId": "84d38359-6ded-440d-919b-fd13828fb293",
+      "promptMessageId": "bbb21244-0ed8-4d7a-9ed0-6a98ddd78862",
+      "prompt": "> 全身時尚攝影，一位年輕的東亞女性，身穿飄逸的象牙白深V領雪紡迷你連身裙，帶有柔美的垂墜袖口與輕盈百褶雪紡迷你裙擺。優雅的現代東方美學，細緻的絲質微光感，自然清透妝容，黑色長捲髮。站在陽光灑落的極簡東方庭院中，背景有建築線條與竹影。85mm 鏡頭拍攝，淺景深，黃金時刻自然光，極致細膩的布料紋理，照片級寫實，8K 畫質，電影感調色。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d8af-c6d4-83ee-8a39-7eca8c9d0d11/file/file_00000000cc5c9206beb5e3c9d799f715",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "1dabcfb121585df6dcdea8c54c6c7afadad16654322b4383dda875e31ef147f5",
+      "bytes": 2044793,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:14.251239+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-26.png",
+      "addedAt": "2026-12-29T16:02:14.270328+00:00",
+      "addedOrder": 26,
+      "promptFile": "images/Dress3/深V服裝-26.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000010649206ba4e8f5ecefb5ead",
+      "messageId": "53e3b7c6-6bb4-4d36-b500-134912ecdf3a",
+      "promptMessageId": "bbb21244-0ed8-4d7a-9ed0-6a98ddd78862",
+      "prompt": "> 全身時尚攝影，一位年輕的東亞女性，身穿飄逸的象牙白深V領雪紡迷你連身裙，帶有柔美的垂墜袖口與輕盈百褶雪紡迷你裙擺。優雅的現代東方美學，細緻的絲質微光感，自然清透妝容，黑色長捲髮。站在陽光灑落的極簡東方庭院中，背景有建築線條與竹影。85mm 鏡頭拍攝，淺景深，黃金時刻自然光，極致細膩的布料紋理，照片級寫實，8K 畫質，電影感調色。",
+      "source": "https://chatgpt.com/backend-anon/share/6b33d8af-c6d4-83ee-8a39-7eca8c9d0d11/file/file_0000000010649206ba4e8f5ecefb5ead",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "a35b523142db142a91f2df1a8e83aef4bf88d30cd48220e234233a351212efc5",
+      "bytes": 2230844,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T16:02:13.663918+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-27.png",
+      "addedAt": "2026-12-29T16:02:14.270335+00:00",
+      "addedOrder": 27,
+      "promptFile": "images/Dress3/深V服裝-27.md"
+    }
+  ]
+}
