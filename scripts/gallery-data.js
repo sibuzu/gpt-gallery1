@@ -1,6 +1,66 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/水墨解構-08.png",
+    "hasDescription": true,
+    "title": "水墨解構-08",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-29T18:48:06.224855+00:00",
+    "addedOrder": 8
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-07.png",
+    "hasDescription": true,
+    "title": "水墨解構-07",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-29T18:48:05.650795+00:00",
+    "addedOrder": 7
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-06.png",
+    "hasDescription": true,
+    "title": "水墨解構-06",
+    "width": 1083,
+    "height": 1452,
+    "addedAt": "2026-12-29T18:48:05.063604+00:00",
+    "addedOrder": 6
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-05.png",
+    "hasDescription": true,
+    "title": "水墨解構-05",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-29T18:48:04.327460+00:00",
+    "addedOrder": 5
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-04.png",
+    "hasDescription": true,
+    "title": "水墨解構-04",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-29T18:48:03.621447+00:00",
+    "addedOrder": 4
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-03.png",
+    "hasDescription": true,
+    "title": "水墨解構-03",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-29T18:48:02.132344+00:00",
+    "addedOrder": 3
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/水墨解構-02.png",
     "hasDescription": true,
     "title": "水墨解構-02",

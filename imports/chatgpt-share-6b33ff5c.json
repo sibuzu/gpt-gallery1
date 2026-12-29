@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b33ff5c-4d5c-83ee-a7d4-64f306adf1fc",
+  "shareId": "6b33ff5c-4d5c-83ee-a7d4-64f306adf1fc",
+  "title": "數位水墨人像設計",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_b7a830d53994416e8324",
+  "sourceJsonSHA256": "66a80c5832dbe56dfb0efc3f7b30c498eb3c7082f3241c717bd342f305455f99",
+  "sourceFetchedAt": "2026-12-29T18:47:59.313987+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007cb89206b880be5588f5b28a",
+      "messageId": "0789420d-de2c-4ae4-9134-d639d2b22bb3",
+      "promptMessageId": "30a99725-3118-432a-a97a-7016acba79df",
+      "prompt": "**真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。**\\\n\\\n**【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。**\\\n**【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b33ff5c-4d5c-83ee-a7d4-64f306adf1fc/file/file_000000007cb89206b880be5588f5b28a",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_00000000a51892069681ffb2f3c4060a"
+      ],
+      "sha256": "130a51e5ca05249098c721f02ea01826df8ef92ad2406258ebf9e4d222b139c7",
+      "bytes": 2996161,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-29T18:48:04.312492+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-05.png",
+      "addedAt": "2026-12-29T18:48:04.327460+00:00",
+      "addedOrder": 5,
+      "promptFile": "images/Dress3/水墨解構-05.md"
+    }
+  ]
+}
