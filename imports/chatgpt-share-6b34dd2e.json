@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34dd2e-6c80-83e8-b453-555e99a336dd",
+  "shareId": "6b34dd2e-6c80-83e8-b453-555e99a336dd",
+  "title": "生成圖片提示詞審核",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_1774c554bc9a44d6a2cd",
+  "sourceJsonSHA256": "4f52fa0fff107e4263c300104b0dad8bbe361d90181dd764c2d90aceab151aaf",
+  "sourceFetchedAt": "2026-12-30T10:31:46.973853+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000013389211beee8275a6888810",
+      "messageId": "31474aa4-a632-4bfa-a140-c3c6ad748425",
+      "promptMessageId": "509f5bc2-a44c-4674-8810-926b60fa8aa1",
+      "prompt": "@生圖 兩位氣質溫婉的東方女性在陽光灑落的純白走廊牆邊，一人單手輕撐在對方耳側的牆面上，微微傾身地親吻著對方；靠在牆上的女孩微微仰首、雙手輕抓著對方的手臂。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過窗紗灑落，勾勒出細膩的刺繡紋理、雪紡皺褶與柔和的光影層次，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34dd2e-6c80-83e8-b453-555e99a336dd/file/file_0000000013389211beee8275a6888810",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "9556aac9b4d5c3ed7d0b1fae7495883d2306d0f1c8c26caed44f1e12d9f64935",
+      "bytes": 2221186,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:31:50.325115+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-27.png",
+      "addedAt": "2026-12-30T10:31:50.355658+00:00",
+      "addedOrder": 27,
+      "promptFile": "images/Dress4/双人世界-27.md"
+    }
+  ]
+}
