@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34d4b2-abac-83e8-94e5-2d20ee9251a8",
+  "shareId": "6b34d4b2-abac-83e8-94e5-2d20ee9251a8",
+  "title": "生成寫實親吻圖\n",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_ccec1cd0c52b405f977b",
+  "sourceJsonSHA256": "01444d3db7549759908ef148926a477197f45458c1bf352570edb1acbfa2e1d5",
+  "sourceFetchedAt": "2026-12-30T09:55:31.818092+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000012c09211a9869e9fffb2f4fc",
+      "messageId": "8809cff7-0a38-4795-82b3-3c5671d815ec",
+      "promptMessageId": "1c0db263-e287-4694-84c8-09368f81584a",
+      "prompt": "@生圖 兩位氣質溫婉的東方女性在陽光灑落的純白臥室大床上親密互動，一人將另一人溫柔地撲倒在柔軟的被褥與枕間，雙手撐在對方身側、俯身深情地親吻著她的雙唇；被撲倒的女孩長髮散落於純白床單上，雙手輕環著對方的脖頸，神情沉醉而充滿依戀。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過薄紗窗簾灑落，勾勒出交疊的柔美身姿、細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，唯美寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d4b2-abac-83e8-94e5-2d20ee9251a8/file/file_0000000012c09211a9869e9fffb2f4fc",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "sha256": "a82f54b68f488300813db0cb7ec0816ea84a305bb3b10a018b23348492b34ea4",
+      "bytes": 2180841,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T09:55:34.830498+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-23.png",
+      "addedAt": "2026-12-30T09:55:34.853217+00:00",
+      "addedOrder": 23,
+      "promptFile": "images/Dress4/双人世界-23.md"
+    }
+  ]
+}
