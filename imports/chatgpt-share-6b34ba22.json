@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34ba22-7c2c-83ec-9eed-356a7159bae9",
+  "shareId": "6b34ba22-7c2c-83ec-9eed-356a7159bae9",
+  "title": "生成唯美人像圖片",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_7b7b8ef17ae74b47b79d",
+  "sourceJsonSHA256": "029974c2e7117c6fda8823489d0eca2538190dc06c096f9ea942045f859fb7eb",
+  "sourceFetchedAt": "2026-12-30T08:01:34.851410+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001a4891fa88b0fa83385d8777",
+      "messageId": "6b64f5da-4a6e-4242-b5e4-d84429537956",
+      "promptMessageId": "b669aa0e-7050-4b0d-b850-c4161e67301c",
+      "prompt": "@生圖 兩位氣質優雅的東方女性在陽光灑落的純白臥室窗邊親密依偎，一人伸手溫柔地撫摸著對方的臉頰與長髮，神情眷戀而放鬆。她們身穿輕盈飄逸的深V領雪紡迷你連身裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過薄紗窗簾灑落，勾勒出細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34ba22-7c2c-83ec-9eed-356a7159bae9/file/file_000000001a4891fa88b0fa83385d8777",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "sha256": "84521c0986c9dfdda1f727223ea73b60bd75caf41027ef91efa74bd5624dd662",
+      "bytes": 2257941,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T08:01:38.006357+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-43.png",
+      "addedAt": "2026-12-30T08:01:38.030012+00:00",
+      "addedOrder": 43,
+      "promptFile": "images/Dress3/深V服裝-43.md"
+    }
+  ]
+}
