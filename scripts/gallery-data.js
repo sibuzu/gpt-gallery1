@@ -1,6 +1,16 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/水墨解構-58.png",
+    "hasDescription": true,
+    "title": "水墨解構-58",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-30T08:07:51.716396+00:00",
+    "addedOrder": 58
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V服裝-44.png",
     "hasDescription": true,
     "title": "深V服裝-44",
