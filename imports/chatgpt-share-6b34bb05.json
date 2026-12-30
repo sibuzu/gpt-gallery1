@@ -2,8 +2,8 @@
   "source": "https://chatgpt.com/share/6b34bb05-9994-83ec-a32c-f3a4dcfa2c25",
   "shareId": "6b34bb05-9994-83ec-a32c-f3a4dcfa2c25",
   "title": "生成唯美人像圖片",
-  "category": "Dress3",
-  "basename": "深V服裝",
+  "category": "Dress4",
+  "basename": "双人世界",
   "taskId": "t_a140ad55b75e4046b929",
   "sourceJsonSHA256": "f60cfcc23f2655bc3876fb618db5665ccfda6f785f9e72cb54b24429577a04cd",
   "sourceFetchedAt": "2026-12-30T08:06:02.668179+00:00",
@@ -22,7 +22,7 @@
   "boundary": {
     "index": 1,
     "sha256": "84521c0986c9dfdda1f727223ea73b60bd75caf41027ef91efa74bd5624dd662",
-    "duplicateOf": "images/Dress3/深V服裝-43.png"
+    "duplicateOf": "images/Dress4/双人世界-10.png"
   },
   "images": [
     {
@@ -39,7 +39,7 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T08:06:07.641548+00:00",
       "status": "duplicate_skipped",
-      "duplicateOf": "images/Dress3/深V服裝-43.png"
+      "duplicateOf": "images/Dress4/双人世界-10.png"
     },
     {
       "index": 2,
@@ -55,10 +55,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T08:06:05.852609+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-44.png",
+      "image": "images/Dress4/双人世界-11.png",
       "addedAt": "2026-12-30T08:06:07.651850+00:00",
       "addedOrder": 44,
-      "promptFile": "images/Dress3/深V服裝-44.md"
+      "promptFile": "images/Dress4/双人世界-11.md"
     }
   ]
 }

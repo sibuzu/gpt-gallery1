@@ -2,8 +2,8 @@
   "source": "https://chatgpt.com/share/6b348f8c-516c-83ec-8595-f6a9150e6817",
   "shareId": "6b348f8c-516c-83ec-8595-f6a9150e6817",
   "title": "生成城市花園人像\n",
-  "category": "Dress3",
-  "basename": "深V服裝",
+  "category": "Dress4",
+  "basename": "双人世界",
   "taskId": "t_1de95544d17240449f01",
   "sourceJsonSHA256": "5f336883a36002d0320050a02ee2550cda160bb1b121066340d6a488187d388a",
   "sourceFetchedAt": "2026-12-30T05:00:27.908866+00:00",
@@ -39,10 +39,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T05:00:36.246844+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-34.png",
+      "image": "images/Dress4/双人世界-01.png",
       "addedAt": "2026-12-30T05:00:36.254483+00:00",
       "addedOrder": 34,
-      "promptFile": "images/Dress3/深V服裝-34.md"
+      "promptFile": "images/Dress4/双人世界-01.md"
     },
     {
       "index": 2,
@@ -58,10 +58,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T05:00:35.329359+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-35.png",
+      "image": "images/Dress4/双人世界-02.png",
       "addedAt": "2026-12-30T05:00:36.254493+00:00",
       "addedOrder": 35,
-      "promptFile": "images/Dress3/深V服裝-35.md"
+      "promptFile": "images/Dress4/双人世界-02.md"
     },
     {
       "index": 3,
@@ -77,10 +77,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T05:00:34.538760+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-36.png",
+      "image": "images/Dress4/双人世界-03.png",
       "addedAt": "2026-12-30T05:00:36.254498+00:00",
       "addedOrder": 36,
-      "promptFile": "images/Dress3/深V服裝-36.md"
+      "promptFile": "images/Dress4/双人世界-03.md"
     },
     {
       "index": 4,
@@ -96,10 +96,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T05:00:33.299180+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-37.png",
+      "image": "images/Dress4/双人世界-04.png",
       "addedAt": "2026-12-30T05:00:36.254502+00:00",
       "addedOrder": 37,
-      "promptFile": "images/Dress3/深V服裝-37.md"
+      "promptFile": "images/Dress4/双人世界-04.md"
     },
     {
       "index": 5,
@@ -115,10 +115,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T05:00:32.235288+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-38.png",
+      "image": "images/Dress4/双人世界-05.png",
       "addedAt": "2026-12-30T05:00:36.254506+00:00",
       "addedOrder": 38,
-      "promptFile": "images/Dress3/深V服裝-38.md"
+      "promptFile": "images/Dress4/双人世界-05.md"
     },
     {
       "index": 6,
@@ -134,10 +134,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T05:00:31.337324+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-39.png",
+      "image": "images/Dress4/双人世界-06.png",
       "addedAt": "2026-12-30T05:00:36.254510+00:00",
       "addedOrder": 39,
-      "promptFile": "images/Dress3/深V服裝-39.md"
+      "promptFile": "images/Dress4/双人世界-06.md"
     }
   ]
 }
