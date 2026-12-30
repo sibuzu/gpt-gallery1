@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b34d8d9-7f68-83ec-92ee-cbedd8202ecd",
+  "shareId": "6b34d8d9-7f68-83ec-92ee-cbedd8202ecd",
+  "title": "日系數位水墨人像񎟝",
+  "category": "Dress4",
+  "basename": "双人水墨",
+  "taskId": "t_d2041d33342a44c7bbc2",
+  "sourceJsonSHA256": "410f59a98620a5ea7c525cda4f0b8da97163f521498f562d56dfed44e02ebfed",
+  "sourceFetchedAt": "2026-12-30T10:13:54.440831+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000084fc92118579d7db822bd9de",
+      "messageId": "58bc1622-bdf5-5d0f-aece-11458e72b59d",
+      "promptMessageId": "9b316e89-5b44-410b-9dd6-38cb4d79d8b0",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d8d9-7f68-83ec-92ee-cbedd8202ecd/file/file_0000000084fc92118579d7db822bd9de",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_000000003964921188b35de0d4051d9a"
+      ],
+      "sha256": "049ef83ce9ae2c6eb35236bac5efe01d0df94ca90101b49ab5ae00155bff497c",
+      "bytes": 3074370,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:14:00.723312+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-22.png",
+      "addedAt": "2026-12-30T10:14:00.734496+00:00",
+      "addedOrder": 22,
+      "promptFile": "images/Dress4/双人水墨-22.md"
+    }
+  ]
+}

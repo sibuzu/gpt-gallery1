@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b34d8a9-acd4-83ec-a0e5-84ea249579e7",
+  "shareId": "6b34d8a9-acd4-83ec-a0e5-84ea249579e7",
+  "title": "生成雙人寫真影像",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_d2041d33342a44c7bbc2",
+  "sourceJsonSHA256": "895b3186b992dd23dedf6fcdbddec0d2855b8586eb488b0d757b0af0a40957af",
+  "sourceFetchedAt": "2026-12-30T10:13:54.529460+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fe9c921180e4bd0e0165dbe8",
+      "messageId": "d996dd91-0669-4cea-a975-21cc275aac41",
+      "promptMessageId": "19bb3692-5df2-41c6-ab25-046a3ae205e9",
+      "prompt": "@生圖 兩位氣質溫婉的東方女性在陽光灑落的純白臥室落地窗前背對背緊密相貼，兩人肩膀與背脊緊靠在一起，微微側首、雙手在身後自然輕觸，神情靜謐而充滿默契。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過薄紗窗簾灑落，勾勒出柔美的雙人輪廓、細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d8a9-acd4-83ec-a0e5-84ea249579e7/file/file_00000000fe9c921180e4bd0e0165dbe8",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "5014729dda3bd186e99a5240fa1ea065b0d71d82d21e31a7fa69192adc5e1c21",
+      "bytes": 2042095,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:13:59.603714+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-24.png",
+      "addedAt": "2026-12-30T10:13:59.617433+00:00",
+      "addedOrder": 24,
+      "promptFile": "images/Dress4/双人世界-24.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000d634921181f9172f733c92a4",
+      "messageId": "05521c34-2f8f-4ecd-a132-ca71bb7e8d78",
+      "promptMessageId": "24e9de01-f2e6-45e5-bb1c-273677777f75",
+      "prompt": "兩位氣質溫婉的東方女性在陽光灑落的純白臥室大床上親密互動，一人伏在柔軟的純白被褥與靠墊上、微微回眸，另一人跪坐於其身側，氛圍靜謐而充滿依戀。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過薄紗窗簾灑落，勾勒出柔美的身體曲線、細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，唯美寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d8a9-acd4-83ec-a0e5-84ea249579e7/file/file_00000000d634921181f9172f733c92a4",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "b47523817e12bc5acfec11eb562fff15e3c1086f92f44c089b4401ed2cd8959e",
+      "bytes": 2068846,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:13:58.464032+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-25.png",
+      "addedAt": "2026-12-30T10:13:59.617443+00:00",
+      "addedOrder": 25,
+      "promptFile": "images/Dress4/双人世界-25.md"
+    }
+  ]
+}

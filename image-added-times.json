@@ -14965,6 +14965,18 @@
       "source": "import:chatgpt-share-6b34d4b2.json",
       "sha256": "a82f54b68f488300813db0cb7ec0816ea84a305bb3b10a018b23348492b34ea4"
     },
+    "images/Dress4/双人世界-24.png": {
+      "addedAt": "2026-12-30T10:13:59.617433+00:00",
+      "addedOrder": 24,
+      "source": "import:chatgpt-share-6b34d8a9.json",
+      "sha256": "5014729dda3bd186e99a5240fa1ea065b0d71d82d21e31a7fa69192adc5e1c21"
+    },
+    "images/Dress4/双人世界-25.png": {
+      "addedAt": "2026-12-30T10:13:59.617443+00:00",
+      "addedOrder": 25,
+      "source": "import:chatgpt-share-6b34d8a9.json",
+      "sha256": "b47523817e12bc5acfec11eb562fff15e3c1086f92f44c089b4401ed2cd8959e"
+    },
     "images/Dress4/双人水墨-01.png": {
       "addedAt": "2026-12-30T04:58:54.968627+00:00",
       "addedOrder": 51,
@@ -15090,6 +15102,18 @@
       "addedOrder": 21,
       "source": "import:chatgpt-share-6b34d4cb.json",
       "sha256": "e82db8192321cacee4491ee2dbb0eea65cd59b0ce975890945fc3cdff3d72d88"
+    },
+    "images/Dress4/双人水墨-22.png": {
+      "addedAt": "2026-12-30T10:14:00.734496+00:00",
+      "addedOrder": 22,
+      "source": "import:chatgpt-share-6b34d8d9.json",
+      "sha256": "049ef83ce9ae2c6eb35236bac5efe01d0df94ca90101b49ab5ae00155bff497c"
+    },
+    "images/Dress4/双人水墨-23.png": {
+      "addedAt": "2026-12-30T10:14:01.727341+00:00",
+      "addedOrder": 23,
+      "source": "import:chatgpt-share-6b34d914.json",
+      "sha256": "61fd55435b75d086160551849c20ef4e30401f2a2d2c30338973c55398dcacd7"
     }
   }
 }

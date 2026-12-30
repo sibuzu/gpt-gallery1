@@ -1,6 +1,46 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/双人水墨-23.png",
+    "hasDescription": true,
+    "title": "双人水墨-23",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T10:14:01.727341+00:00",
+    "addedOrder": 23
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/双人水墨-22.png",
+    "hasDescription": true,
+    "title": "双人水墨-22",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T10:14:00.734496+00:00",
+    "addedOrder": 22
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/双人世界-25.png",
+    "hasDescription": true,
+    "title": "双人世界-25",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T10:13:59.617443+00:00",
+    "addedOrder": 25
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/双人世界-24.png",
+    "hasDescription": true,
+    "title": "双人世界-24",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T10:13:59.617433+00:00",
+    "addedOrder": 24
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/双人水墨-21.png",
     "hasDescription": true,
     "title": "双人水墨-21",
