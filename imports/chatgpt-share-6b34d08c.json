@@ -1,0 +1,92 @@
+{
+  "source": "https://chatgpt.com/share/6b34d08c-52d4-83ee-9dd8-796ac838771d",
+  "shareId": "6b34d08c-52d4-83ee-9dd8-796ac838771d",
+  "title": "日系水墨人像插畫\n",
+  "category": "Dress4",
+  "basename": "双人水墨",
+  "taskId": "t_44e205b7bcd249e0989e",
+  "sourceJsonSHA256": "a192ef434bc683ebc58a6c371a0b6315d1eb57b0e8ba793db57800e4a136c11d",
+  "sourceFetchedAt": "2026-12-30T09:37:26.296369+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    3,
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 3,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cc5891fa88c8bc87480d3886",
+      "messageId": "3762dd1a-5e3a-48a0-b0b1-9a74d8219716",
+      "promptMessageId": "c5e20257-5a19-45b3-b0a4-26a677368df0",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d08c-52d4-83ee-9dd8-796ac838771d/file/file_00000000cc5891fa88c8bc87480d3886",
+      "declaredWidth": 1024,
+      "declaredHeight": 1535,
+      "promptReferenceFileIds": [
+        "file_00000000905c92118bccddb69ea0d61d"
+      ],
+      "sha256": "d96c2c36c95b8d13a4292fe53968ff76c67f16974c3d49af4cdd655dbce03dc2",
+      "bytes": 3040801,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T09:37:33.279116+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-16.png",
+      "addedAt": "2026-12-30T09:37:33.297653+00:00",
+      "addedOrder": 16,
+      "promptFile": "images/Dress4/双人水墨-16.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000008a4891faaa2dbc81a6a4757a",
+      "messageId": "62fe520c-c066-4a74-a090-88da7f6ac72e",
+      "promptMessageId": "c5e20257-5a19-45b3-b0a4-26a677368df0",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d08c-52d4-83ee-9dd8-796ac838771d/file/file_000000008a4891faaa2dbc81a6a4757a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1535,
+      "promptReferenceFileIds": [
+        "file_00000000905c92118bccddb69ea0d61d"
+      ],
+      "sha256": "20eb25a616d1615fb34b2dc0f0b602ed27d66a34535e72d0bb4e9a1318d0e6e5",
+      "bytes": 3385141,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T09:37:32.054237+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-17.png",
+      "addedAt": "2026-12-30T09:37:33.297671+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/Dress4/双人水墨-17.md"
+    },
+    {
+      "index": 3,
+      "fileId": "file_0000000079b891faba52241ad02e741f",
+      "messageId": "c8384f88-5b1a-433e-a5b5-57e29ab567e6",
+      "promptMessageId": "5ca4d793-44d2-4588-b0fa-40326caa98be",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力",
+      "source": "https://chatgpt.com/backend-anon/share/6b34d08c-52d4-83ee-9dd8-796ac838771d/file/file_0000000079b891faba52241ad02e741f",
+      "declaredWidth": 1025,
+      "declaredHeight": 1534,
+      "promptReferenceFileIds": [
+        "file_00000000000891fabf62446c507b3cf9"
+      ],
+      "sha256": "94ef2c2cc0ed47e576e06cca769e290cf8c1adece0a0c59a14a2fc6a64c153b1",
+      "bytes": 3038137,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T09:37:29.727579+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-18.png",
+      "addedAt": "2026-12-30T09:37:33.297679+00:00",
+      "addedOrder": 18,
+      "promptFile": "images/Dress4/双人水墨-18.md"
+    }
+  ]
+}
