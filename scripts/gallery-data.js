@@ -1,6 +1,56 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-35.png",
+    "hasDescription": true,
+    "title": "深V換裝4-35",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-30T03:21:09.704493+00:00",
+    "addedOrder": 35
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-34.png",
+    "hasDescription": true,
+    "title": "深V換裝4-34",
+    "width": 846,
+    "height": 1859,
+    "addedAt": "2026-12-30T03:21:08.754734+00:00",
+    "addedOrder": 34
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-33.png",
+    "hasDescription": true,
+    "title": "深V換裝4-33",
+    "width": 846,
+    "height": 1859,
+    "addedAt": "2026-12-30T03:21:08.754727+00:00",
+    "addedOrder": 33
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-32.png",
+    "hasDescription": true,
+    "title": "深V換裝4-32",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T03:21:06.884226+00:00",
+    "addedOrder": 32
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-31.png",
+    "hasDescription": true,
+    "title": "深V換裝4-31",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T03:21:05.783814+00:00",
+    "addedOrder": 31
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/水墨解構-26.png",
     "hasDescription": true,
     "title": "水墨解構-26",

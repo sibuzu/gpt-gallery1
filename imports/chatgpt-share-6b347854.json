@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b347854-eef0-83ee-bca6-9b60850f83b2",
+  "shareId": "6b347854-eef0-83ee-bca6-9b60850f83b2",
+  "title": "泳裝圖像創作\n",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_08b057e8bcfb4537bee2",
+  "sourceJsonSHA256": "36d0ee47444b5eb64be34fc0a8c63b22c2ba0b7b350e5f11194998be141e2cd8",
+  "sourceFetchedAt": "2026-12-30T03:21:02.340037+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000077a89211a857dceea2c55541",
+      "messageId": "ad7bc038-2309-47e4-a3cb-5bbd192e5cbd",
+      "promptMessageId": "bbb21602-ca6d-46d3-898d-873ec57874cc",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit. remove mobile black margin.",
+      "source": "https://chatgpt.com/backend-anon/share/6b347854-eef0-83ee-bca6-9b60850f83b2/file/file_0000000077a89211a857dceea2c55541",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_0000000014009211928009a040e36d41"
+      ],
+      "sha256": "ffcc74c1920ecd0c97199b02c908d899faf88729d917d00b1553214532b0cc3b",
+      "bytes": 1956613,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T03:21:08.739303+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-33.png",
+      "addedAt": "2026-12-30T03:21:08.754727+00:00",
+      "addedOrder": 33,
+      "promptFile": "images/Dress3/深V換裝4-33.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000002cfc91faa5aaede2fd193987",
+      "messageId": "0634284d-b821-45b6-8f65-a789f84e1fc5",
+      "promptMessageId": "bbb213c8-df41-4b63-ad69-8ff953749afb",
+      "prompt": "remove mobile bar ",
+      "source": "https://chatgpt.com/backend-anon/share/6b347854-eef0-83ee-bca6-9b60850f83b2/file/file_000000002cfc91faa5aaede2fd193987",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "sha256": "bd1f225a6a8658dad01c36948aa1768f37bfa88a0b4512a45623fc0521de6b96",
+      "bytes": 1993092,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T03:21:07.702722+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-34.png",
+      "addedAt": "2026-12-30T03:21:08.754734+00:00",
+      "addedOrder": 34,
+      "promptFile": "images/Dress3/深V換裝4-34.md"
+    }
+  ]
+}

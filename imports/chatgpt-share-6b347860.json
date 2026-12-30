@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b347860-68e8-83ec-b810-27db714a63fd",
+  "shareId": "6b347860-68e8-83ec-b810-27db714a63fd",
+  "title": "時尚攝影提示詞",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_08b057e8bcfb4537bee2",
+  "sourceJsonSHA256": "b97052a139c931561430e8e99b6c2412f0c640b4051f71c0e04c45df9d36b75a",
+  "sourceFetchedAt": "2026-12-30T03:21:02.419965+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000a4449211aadad698d0e37adc",
+      "messageId": "eded9533-0047-4cdc-bb5d-c231796cf930",
+      "promptMessageId": "bbb212aa-8905-4779-9f07-1540ccf72585",
+      "prompt": "早安之禮服日～\n超寫實真人時尚攝影 × 9:16 直幅全身構圖 × Cinematic Luxury Boudoir Photography × Elegant Romantic Aesthetic。\n \n一位成年東亞女性，擁有精緻自然的五官、白皙細膩的肌膚、柔和迷人的眼神與自然紅潤的嘴唇。深棕黑色長髮綁成高位長馬尾，髮絲自然垂落至背部與腰際，保留輕盈的瀏海與自然蓬鬆感。\n \n身穿象牙白色高級雪紡長禮服，採用深 V 領口設計，精緻半透明雪紡拼接、細緻花卉刺繡與柔軟薄紗層次，呈現優雅、性感而不俗艷的高級時裝質感。裙身具有自然垂墜感與適度開衩設計。\n \n頸部佩戴一條清楚可見的銀色十字架項鍊，十字架必須完整呈現，不能被頭髮、服裝或其他飾品遮擋。\n \n人物自然站立於復古奢華室內空間，單手輕扶古典窗框，另一手自然垂放，身體微微側轉，展現優雅修長的身體線條。表情自然、自信、帶有淡淡的迷人神情。\n \n背景為深色木質家具、古典裝飾、柔和暖色燈光與復古室內陳設。採用電影級柔和光影、細膩肌膚質感、真實布料紋理、自然景深與高級時尚雜誌攝影風格。\n \n攝影要求：完整頭部至腳部全身入鏡、雙腳不可裁切、人物比例自然、50–70mm 人像鏡頭、避免廣角變形、Photorealistic、Ultra Detailed、8K Quality。\n \n整體風格：優雅、成熟、浪漫、微性感、奢華、自然，避免卡通感、塑膠肌膚及過度人工美顏效果。",
+      "source": "https://chatgpt.com/backend-anon/share/6b347860-68e8-83ec-b810-27db714a63fd/file/file_00000000a4449211aadad698d0e37adc",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "aff09cc8402686680e4a4a21a993546ca4e5d4ba6c69f9899bba59c022269ca1",
+      "bytes": 2289008,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T03:21:09.685555+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-35.png",
+      "addedAt": "2026-12-30T03:21:09.704493+00:00",
+      "addedOrder": 35,
+      "promptFile": "images/Dress3/深V換裝4-35.md"
+    }
+  ]
+}

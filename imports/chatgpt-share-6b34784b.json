@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b34784b-4590-83ee-a220-b720b3c243e1",
+  "shareId": "6b34784b-4590-83ee-a220-b720b3c243e1",
+  "title": "Swimsuit Image Edit",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_08b057e8bcfb4537bee2",
+  "sourceJsonSHA256": "dea9664ce4fb084b5d8d6e7a6c1458ea4fedf0c0a40a5d1901cad67c18341015",
+  "sourceFetchedAt": "2026-12-30T03:21:02.609793+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001e1091f49d09f2d84cbf6b29",
+      "messageId": "5477b60c-5091-438a-bafd-e7b524157185",
+      "promptMessageId": "bbb21f00-697d-4a99-8886-792d7230c4bf",
+      "prompt": "@draw ultra-deep v-neck one-piece chiffon swimsuit. remove mobile black margin.",
+      "source": "https://chatgpt.com/backend-anon/share/6b34784b-4590-83ee-a220-b720b3c243e1/file/file_000000001e1091f49d09f2d84cbf6b29",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000841c91fa9740790d36a903d9"
+      ],
+      "sha256": "e408a32483cda3f855dec168bcb3e6a72db6b0b1b5521f78aca38aefb60ae1dc",
+      "bytes": 2151270,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T03:21:06.872399+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-32.png",
+      "addedAt": "2026-12-30T03:21:06.884226+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress3/深V換裝4-32.md"
+    }
+  ]
+}
