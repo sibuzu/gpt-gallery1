@@ -1,6 +1,66 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V服裝-39.png",
+    "hasDescription": true,
+    "title": "深V服裝-39",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T05:00:36.254510+00:00",
+    "addedOrder": 39
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V服裝-38.png",
+    "hasDescription": true,
+    "title": "深V服裝-38",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T05:00:36.254506+00:00",
+    "addedOrder": 38
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V服裝-37.png",
+    "hasDescription": true,
+    "title": "深V服裝-37",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T05:00:36.254502+00:00",
+    "addedOrder": 37
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V服裝-36.png",
+    "hasDescription": true,
+    "title": "深V服裝-36",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T05:00:36.254498+00:00",
+    "addedOrder": 36
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V服裝-35.png",
+    "hasDescription": true,
+    "title": "深V服裝-35",
+    "width": 1025,
+    "height": 1535,
+    "addedAt": "2026-12-30T05:00:36.254493+00:00",
+    "addedOrder": 35
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V服裝-34.png",
+    "hasDescription": true,
+    "title": "深V服裝-34",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T05:00:36.254483+00:00",
+    "addedOrder": 34
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/水墨解構-53.png",
     "hasDescription": true,
     "title": "水墨解構-53",
