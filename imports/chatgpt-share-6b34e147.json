@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34e147-fc44-83ec-85a6-8d2ea39f1ea3",
+  "shareId": "6b34e147-fc44-83ec-85a6-8d2ea39f1ea3",
+  "title": "生圖廚房親密互動",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_c6b2b972daf8499a9342",
+  "sourceJsonSHA256": "0ac017042655f018d3c6f0b6ab82fd9e94c7fc4aae67f9b85d9de0e1728551c6",
+  "sourceFetchedAt": "2026-12-30T10:49:51.266526+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000008889211815fdb83536287ca",
+      "messageId": "aa37167c-8f08-4686-aee5-0b0f36ac80f3",
+      "promptMessageId": "5c29d2d2-251d-474f-b0ab-ad3d7c100df4",
+      "prompt": "@生圖 側面視角，兩位氣質溫婉的東方女性在陽光灑落的純白居家廚房中親密互動。一人坐在潔白的流理台檯面上，雙腿自然地環繞在另一人的腰際，雙手捧著一只白色馬克杯、低頭帶著羞澀溫柔的微笑；另一人面對面站立在檯面邊，雙手環抱著對方的腰臀，微微傾身輕輕親吻她的額角與髮際。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。清晨柔和的自然光從窗外灑入，勾勒出細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34e147-fc44-83ec-85a6-8d2ea39f1ea3/file/file_0000000008889211815fdb83536287ca",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "ec2f189d22f9dd3d20cfcf0b5772ef00367bcdd7b331518a9fe750b912403cf4",
+      "bytes": 2163662,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:49:55.612761+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-29.png",
+      "addedAt": "2026-12-30T10:49:55.628908+00:00",
+      "addedOrder": 29,
+      "promptFile": "images/Dress4/双人世界-29.md"
+    }
+  ]
+}

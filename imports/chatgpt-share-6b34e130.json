@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34e130-186c-83ec-a139-452d5fb2af37",
+  "shareId": "6b34e130-186c-83ec-a139-452d5fb2af37",
+  "title": "沙灘寫實攝影描述",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_c6b2b972daf8499a9342",
+  "sourceJsonSHA256": "3700d77059acf7104316741efbda847e678126f4e6296067921e5635f90c24a5",
+  "sourceFetchedAt": "2026-12-30T10:49:51.197827+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d6789211a14921f6441cfb6f",
+      "messageId": "ca413733-dd5d-4514-af7f-2cf53c9e8177",
+      "promptMessageId": "ac0c7923-8500-4837-b14e-416a8af82688",
+      "prompt": "側面中近景構圖，兩位氣質溫婉的東方女性在陽光灑落的細白沙灘上親密互動，兩人身體呈相反方向延伸、頭對頭交錯。一人平躺在畫面右側的柔軟沙地上，頭部朝左、身體向右延伸，長髮散開、雙眸輕閉，微張的雙唇帶著溫柔而期待的笑意；另一人位於畫面左側，從對方的頭頂上方俯身靠近，身體朝左延伸，雙手撐在對方頭側的沙地上，微微低頭將臉龐貼近，垂落的微濕髮絲輕掃在彼此之間，兩人呈現上下顛倒的親密對視，雙唇近在咫尺、欲吻未吻，眼神深情專注。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白與淡藕粉色，領口與裙襬點綴著細緻的立體花卉刺繡。背景是虛化的蔚藍海面與明亮天光，自然光線勾勒出細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34e130-186c-83ec-a139-452d5fb2af37/file/file_00000000d6789211a14921f6441cfb6f",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "sha256": "dcb7f9ef118f7eda527f9082ce2ab51cdb77cee3625ef77f405dad89330ec9ae",
+      "bytes": 2359159,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:49:54.739850+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-28.png",
+      "addedAt": "2026-12-30T10:49:54.765692+00:00",
+      "addedOrder": 28,
+      "promptFile": "images/Dress4/双人世界-28.md"
+    }
+  ]
+}
