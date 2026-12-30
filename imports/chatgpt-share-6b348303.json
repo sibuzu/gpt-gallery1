@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b348303-0c84-83ee-a901-3b41f607a5af",
+  "shareId": "6b348303-0c84-83ee-a901-3b41f607a5af",
+  "title": "水墨故障人像插畫",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_7ffdb3eb00ee460693e0",
+  "sourceJsonSHA256": "40b2ea249c03e8f6624ea1764afa1456a6539117a1500cef9d95a4ceb783ec87",
+  "sourceFetchedAt": "2026-12-30T04:06:17.053974+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008be891faa0bec5d8ba9eeb25",
+      "messageId": "4612e968-cc73-4981-8a0a-824a4f88bb19",
+      "promptMessageId": "b4656059-7189-4000-a644-83450a4b7f76",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b348303-0c84-83ee-a901-3b41f607a5af/file/file_000000008be891faa0bec5d8ba9eeb25",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_000000002f4491fab3ba9af83d54a4a3"
+      ],
+      "sha256": "b3964cb506ca968f5a14fbe60f558b1cf4f85d3f75cf66f8a5c21a46fc44ddb2",
+      "bytes": 3206939,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T04:06:21.508348+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-32.png",
+      "addedAt": "2026-12-30T04:06:21.535089+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress3/水墨解構-32.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000060309211ab41ec469762fdb8",
+      "messageId": "3797bc6e-0366-4ec0-80b4-ca1f2311f725",
+      "promptMessageId": "ded922c3-8e61-4c3f-92c1-c2405c793ea6",
+      "prompt": "`chest-up shot`",
+      "source": "https://chatgpt.com/backend-anon/share/6b348303-0c84-83ee-a901-3b41f607a5af/file/file_0000000060309211ab41ec469762fdb8",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "sha256": "d3861b9a24039bf92ede48b7537d88f9a76617b0269219e76481b1d47739a175",
+      "bytes": 3127751,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T04:06:20.526242+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-33.png",
+      "addedAt": "2026-12-30T04:06:21.535107+00:00",
+      "addedOrder": 33,
+      "promptFile": "images/Dress3/水墨解構-33.md"
+    }
+  ]
+}
