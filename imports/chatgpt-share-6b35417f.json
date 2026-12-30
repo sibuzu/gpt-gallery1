@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b35417f-717c-83ee-b2eb-0d6eae292b4d",
+  "shareId": "6b35417f-717c-83ee-b2eb-0d6eae292b4d",
+  "title": "水彩暈染畫風",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_86daeef73e2a4f2db1b3",
+  "sourceJsonSHA256": "5c5b6fda0508c984b197dc23b87520c87b455ce0612b98e3c48fcadbcb457962",
+  "sourceFetchedAt": "2026-12-30T17:40:08.362231+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008d2c91faab26bf9e79ba1fe7",
+      "messageId": "f27b364f-b11f-4a19-96e2-979558f0ce76",
+      "promptMessageId": "bbb211aa-da81-4b90-be2c-252987446ae3",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風",
+      "source": "https://chatgpt.com/backend-anon/share/6b35417f-717c-83ee-b2eb-0d6eae292b4d/file/file_000000008d2c91faab26bf9e79ba1fe7",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_00000000f1f891fabc9e6c485668b384"
+      ],
+      "sha256": "f529c8ccb0510bcf0c9a08d07b30f9118e91ffb4631f42e9196361b5a92bb5a6",
+      "bytes": 2480729,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T17:41:01.102473+00:00",
+      "status": "imported",
+      "image": "images/Dress4/水彩插畫-02.png",
+      "promptFile": "images/Dress4/水彩插畫-02.md",
+      "addedAt": "2026-12-30T17:41:01.324540+00:00",
+      "addedOrder": 2
+    }
+  ],
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "boundary": null
+}

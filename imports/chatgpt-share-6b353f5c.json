@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b353f5c-6670-83ee-98a2-d571c455531d",
+  "shareId": "6b353f5c-6670-83ee-98a2-d571c455531d",
+  "title": "數位水墨人像攝影\n",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_da970747668c45d2bcb8",
+  "sourceJsonSHA256": "617cdbbb79725b85888fb89e382c038792cae7020fcb1d250ac1a3b449b2f1bb",
+  "sourceFetchedAt": "2026-12-30T17:32:25.691615+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000084ac92118626db132cc79b57",
+      "messageId": "aff5ee49-2884-4482-b9c7-6fd2c191d39c",
+      "promptMessageId": "bbb21caf-fa2e-4084-87b6-e499a70683d3",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n \n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力",
+      "source": "https://chatgpt.com/backend-anon/share/6b353f5c-6670-83ee-98a2-d571c455531d/file/file_0000000084ac92118626db132cc79b57",
+      "declaredWidth": 1141,
+      "declaredHeight": 1378,
+      "promptReferenceFileIds": [
+        "file_00000000293091fa80375530b032fcab"
+      ],
+      "sha256": "519b7f4bc7ab2ab97c11b4c4b2b333ee43996811a33b851a6dd5a6c710f30b02",
+      "bytes": 3435174,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T17:33:50.144453+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-57.png",
+      "promptFile": "images/Dress3/水墨解構-57.md",
+      "addedAt": "2026-12-30T17:33:50.590785+00:00",
+      "addedOrder": 57
+    }
+  ],
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "boundary": null
+}

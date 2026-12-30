@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b353f3e-1744-83ee-b670-e20d4a1550df",
+  "shareId": "6b353f3e-1744-83ee-b670-e20d4a1550df",
+  "title": "數位水墨肖像設計",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_da970747668c45d2bcb8",
+  "sourceJsonSHA256": "a630537f47d840b79fe4c0483aa5b2e581178fa32d1c5a4bf642ff0657a8acfc",
+  "sourceFetchedAt": "2026-12-30T17:32:24.971297+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000205c9211a94088291f76cca3",
+      "messageId": "ed6c545e-b88c-4801-a5be-c0b06eae48bf",
+      "promptMessageId": "bbb21896-4f48-455e-bef0-d9e1e085e4cb",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n \n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b353f3e-1744-83ee-b670-e20d4a1550df/file/file_00000000205c9211a94088291f76cca3",
+      "declaredWidth": 1194,
+      "declaredHeight": 1317,
+      "promptReferenceFileIds": [
+        "file_00000000d49891fab84d0dde69e198cc"
+      ],
+      "sha256": "b0b79834875a9dae7e5d5f0c88ff0065355138b9514afd6848644a7770c367ae",
+      "bytes": 3141511,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T17:33:49.180811+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-55.png",
+      "promptFile": "images/Dress3/水墨解構-55.md",
+      "addedAt": "2026-12-30T17:33:50.581383+00:00",
+      "addedOrder": 55
+    }
+  ],
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "boundary": null
+}

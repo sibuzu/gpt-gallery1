@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b353f1b-6e74-83ee-92a8-7a6043149810",
+  "shareId": "6b353f1b-6e74-83ee-92a8-7a6043149810",
+  "title": "圖像生成拒絕\n",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_da970747668c45d2bcb8",
+  "sourceJsonSHA256": "547323ea6ca74e1526f3527be1c848d36e9774a19ef9458122edbf8c108ab61d",
+  "sourceFetchedAt": "2026-12-30T17:32:24.640988+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000906c92119d205bcacb5cf9c0",
+      "messageId": "f2faa8d4-ce94-4ded-a839-50f191faee66",
+      "promptMessageId": "bbb21bd3-757a-473b-809d-b1b8c546b834",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n \n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力",
+      "source": "https://chatgpt.com/backend-anon/share/6b353f1b-6e74-83ee-92a8-7a6043149810/file/file_00000000906c92119d205bcacb5cf9c0",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "promptReferenceFileIds": [
+        "file_00000000f0089211a7aa85408415e77e"
+      ],
+      "sha256": "89db1de5feb52c9141ad2362c4345e4092f0e4fa0081a506a412244a14f0bc7c",
+      "bytes": 3209969,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T17:33:49.301281+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-54.png",
+      "promptFile": "images/Dress3/水墨解構-54.md",
+      "addedAt": "2026-12-30T17:33:50.576666+00:00",
+      "addedOrder": 54
+    }
+  ],
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "boundary": null
+}

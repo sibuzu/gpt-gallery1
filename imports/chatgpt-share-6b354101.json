@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b354101-1e48-83ee-9713-e54e23ac06f8",
+  "shareId": "6b354101-1e48-83ee-9713-e54e23ac06f8",
+  "title": "生圖提示詞拒絕\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_56b224259edc40fca7ae",
+  "sourceJsonSHA256": "b92e0be8e2ff8e030c3421252eed1308155bb3bf21ea2a220c03f766643b1a9a",
+  "sourceFetchedAt": "2026-12-30T17:38:08.408460+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000006ae091fab3c395f5afec154e",
+      "messageId": "1f2caa9f-31bb-4d32-9e36-1fb8868b7518",
+      "promptMessageId": "bbb21297-6e38-4345-a463-bab824beae70",
+      "prompt": "@生圖 溫柔東方少女，粉藍雪紡深V掛脖露腰短上衣與三角短褲，手捧藤編花籃，清新淡雅夢幻細緻畫風",
+      "source": "https://chatgpt.com/backend-anon/share/6b354101-1e48-83ee-9713-e54e23ac06f8/file/file_000000006ae091fab3c395f5afec154e",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "sha256": "9bd9bc7361928dd6d93b4e5e5b8cf3181a06220e35ed797bedceba5f8df90c8c",
+      "bytes": 2389032,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T17:39:04.763134+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-36.png",
+      "promptFile": "images/Dress3/深V服裝-36.md",
+      "addedAt": "2026-12-30T17:39:04.828522+00:00",
+      "addedOrder": 36
+    }
+  ],
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "boundary": null
+}
