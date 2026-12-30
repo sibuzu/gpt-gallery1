@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b3485be-bb64-83e8-9aff-50e4abd22121",
+  "shareId": "6b3485be-bb64-83e8-9aff-50e4abd22121",
+  "title": "日系水墨故障人像\n",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_a6119dc6a19d41359bf4",
+  "sourceJsonSHA256": "dca3a275aa74039b7a613beca62389a048d2c34713bc198562684dff6749a4da",
+  "sourceFetchedAt": "2026-12-30T04:17:56.867824+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000399492119b1ad5143f184366",
+      "messageId": "809667b0-707a-4d7b-81d5-0311333f13c0",
+      "promptMessageId": "f07d1b14-f1bb-464b-8458-5c976324733f",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b3485be-bb64-83e8-9aff-50e4abd22121/file/file_00000000399492119b1ad5143f184366",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000c7849211a509e2a8e77a2728"
+      ],
+      "sha256": "9e0f275d726a4047ad66511dd056a6b45880f076d3b4d17c90998482079632fa",
+      "bytes": 3003917,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T04:18:02.404392+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-37.png",
+      "addedAt": "2026-12-30T04:18:02.413559+00:00",
+      "addedOrder": 37,
+      "promptFile": "images/Dress3/水墨解構-37.md"
+    }
+  ]
+}
