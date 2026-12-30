@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34ecec-5768-83e8-96ad-42f2d52db09b",
+  "shareId": "6b34ecec-5768-83e8-96ad-42f2d52db09b",
+  "title": "生成溫婉女性合影",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_7c2ce1a4bf204024acd1",
+  "sourceJsonSHA256": "a524bffee7dc8927c097f133673bb5d675656997d7d80de4433fca091c4d779c",
+  "sourceFetchedAt": "2026-12-30T11:38:45.984932+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ded89211895a3ff043fa3326",
+      "messageId": "5ea57acb-31bd-402a-b226-946a7fbc1e08",
+      "promptMessageId": "03dff0c9-1949-45fb-89bd-3f94c7a4276c",
+      "prompt": "@生圖 三位氣質溫婉的東方女性在陽光灑落的純白臥室窗邊緊密相依，呈現親暱的肩頸交錯貼靠姿態。三人並肩靠攏，一人微微側首將臉頰輕貼在中間女孩的頸側，另一人則將下巴溫柔地靠在她的肩窩上，彼此的肩膀與頸部線條緊密交錯依偎，神情靜謐而充滿依戀。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白、淡藕粉色與淺霧藍色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過薄紗窗簾灑落，勾勒出柔美的肩頸輪廓、細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34ecec-5768-83e8-96ad-42f2d52db09b/file/file_00000000ded89211895a3ff043fa3326",
+      "declaredWidth": 1312,
+      "declaredHeight": 1199,
+      "sha256": "4ed013cc04a449e05ed49a1db9278f07c97b3968b128c86961a192a0fa8df49f",
+      "bytes": 2196115,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T11:38:50.245288+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-32.png",
+      "addedAt": "2026-12-30T11:38:50.265734+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress4/双人世界-32.md"
+    }
+  ]
+}

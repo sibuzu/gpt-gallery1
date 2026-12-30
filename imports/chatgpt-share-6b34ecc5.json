@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b34ecc5-ee9c-83ec-ba2b-57b0b4f641c9",
+  "shareId": "6b34ecc5-ee9c-83ec-ba2b-57b0b4f641c9",
+  "title": "生成溫馨寫實人像\n",
+  "category": "Dress4",
+  "basename": "双人世界",
+  "taskId": "t_7c2ce1a4bf204024acd1",
+  "sourceJsonSHA256": "2356e3a61c184ff0a178aae222c886bd5bc7d384cee1c9b7c5acb7c422f6d803",
+  "sourceFetchedAt": "2026-12-30T11:38:46.034041+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000033f49211befd8980dd6a78b2",
+      "messageId": "c18f37c3-b748-48f8-8726-ac067ce1c295",
+      "promptMessageId": "8fe93500-4c39-42b4-8061-0e3e333511ce",
+      "prompt": "@生圖 三位氣質溫婉的東方女性在陽光灑落的純白臥室落地窗前親密互動，呈現溫柔的夾心環抱姿態。中間的女孩被左右兩側的女孩緊密包圍在懷裡，兩側的女孩分別從前後與側邊環抱著她的腰際與肩頭，將臉頰輕靠在她的肩窩與髮際，三人緊密相貼、神情放鬆而充滿依戀。她們身穿輕盈飄逸的深V領雪紡迷你短裙，分別為象牙白、淡藕粉色與淺霧藍色，領口與裙襬點綴著細緻的立體花卉刺繡。午後溫暖的自然光透過薄紗窗簾灑落，勾勒出細膩的刺繡紋理與雪紡皺褶，85mm人像鏡頭，淺景深，清新唯美的寫實攝影風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34ecc5-ee9c-83ec-ba2b-57b0b4f641c9/file/file_0000000033f49211befd8980dd6a78b2",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "sha256": "f3d3695c6bd77fa006187fb1970fb3f84cd1e62d5995093f9ab122b53a5bbb6d",
+      "bytes": 2373936,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T11:38:49.087322+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人世界-31.png",
+      "addedAt": "2026-12-30T11:38:49.110977+00:00",
+      "addedOrder": 31,
+      "promptFile": "images/Dress4/双人世界-31.md"
+    }
+  ]
+}
