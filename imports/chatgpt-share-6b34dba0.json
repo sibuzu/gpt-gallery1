@@ -1,0 +1,69 @@
+{
+  "source": "https://chatgpt.com/share/6b34dba0-96a8-83e8-9ef1-a1cfa69715c0",
+  "shareId": "6b34dba0-96a8-83e8-9ef1-a1cfa69715c0",
+  "title": "數位水墨人像人體藝術 \n",
+  "category": "Dress4",
+  "basename": "双人水墨",
+  "taskId": "t_4cefd9f78e684c519419",
+  "sourceJsonSHA256": "d4ed9abf11aaab2e4dcb7c1f05e3ae7538d80fc59275e45266ec458ce8e5bf1e",
+  "sourceFetchedAt": "2026-12-30T10:24:32.788649+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ca5c91fa90cc685a257b525e",
+      "messageId": "5b913ad9-ba77-4c08-be35-3916623b33f1",
+      "promptMessageId": "0fe6cb03-998f-4964-94cc-ac70de09db29",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34dba0-96a8-83e8-9ef1-a1cfa69715c0/file/file_00000000ca5c91fa90cc685a257b525e",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "promptReferenceFileIds": [
+        "file_00000000d0409211b41e84689651320d"
+      ],
+      "sha256": "2f9c861ebfaa153f099d149885f7ec5500ffbd8a9034602fc17f6fda7931751b",
+      "bytes": 3000212,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:24:38.061988+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-24.png",
+      "addedAt": "2026-12-30T10:24:38.077086+00:00",
+      "addedOrder": 24,
+      "promptFile": "images/Dress4/双人水墨-24.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ccb492118b3b977fc231b1f0",
+      "messageId": "c1d03974-0332-4a7e-9196-3a8b0622fb0b",
+      "promptMessageId": "0fe6cb03-998f-4964-94cc-ac70de09db29",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34dba0-96a8-83e8-9ef1-a1cfa69715c0/file/file_00000000ccb492118b3b977fc231b1f0",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "promptReferenceFileIds": [
+        "file_00000000d0409211b41e84689651320d"
+      ],
+      "sha256": "1b1976e03d06ba520f3742b17576fbb819df8e7b99e215cf33b62317b6429cbc",
+      "bytes": 2914421,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T10:24:37.070720+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-25.png",
+      "addedAt": "2026-12-30T10:24:38.077096+00:00",
+      "addedOrder": 25,
+      "promptFile": "images/Dress4/双人水墨-25.md"
+    }
+  ]
+}
