@@ -1,0 +1,53 @@
+{
+  "source": "https://chatgpt.com/share/6b34e9df-e538-83e8-819a-cfe42ba32ec6",
+  "shareId": "6b34e9df-e538-83e8-819a-cfe42ba32ec6",
+  "title": "日系水墨人像設計\n",
+  "category": "Dress4",
+  "basename": "双人水墨",
+  "taskId": "t_2e659d70b42140a0a7b5",
+  "sourceJsonSHA256": "e92d62a56b1bcdff9f7f1fc9a170f425d4fb0f3d73bedf52785780892c2be00c",
+  "sourceFetchedAt": "2026-12-30T11:25:52.964286+00:00",
+  "selection": "replace the existing image at the user-specified path",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "replaces": {
+    "shareId": "6b34d8d9-7f68-83ec-92ee-cbedd8202ecd",
+    "index": 1,
+    "sha256": "049ef83ce9ae2c6eb35236bac5efe01d0df94ca90101b49ab5ae00155bff497c",
+    "image": "images/Dress4/双人水墨-22.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007a18921199955c142a64ee9e",
+      "messageId": "f934ac64-76f4-4890-a8a0-4f0a25a36a96",
+      "promptMessageId": "c2d80ea3-a63f-40d0-b5b8-05ea2d2148bf",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b34e9df-e538-83e8-819a-cfe42ba32ec6/file/file_000000007a18921199955c142a64ee9e",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000ed1492118476dfbd82e19bb6"
+      ],
+      "sha256": "2d9e8e7008b2c0d93e4a03bd24fef09a0aab168a15c9a68821a3b7b511a44355",
+      "bytes": 2854880,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T11:26:23.451409+00:00",
+      "status": "imported",
+      "image": "images/Dress4/双人水墨-22.png",
+      "promptFile": "images/Dress4/双人水墨-22.md",
+      "addedAt": "2026-12-30T10:14:00.734496+00:00",
+      "addedOrder": 22,
+      "replacedAt": "2026-12-30T11:26:25.527034+00:00"
+    }
+  ]
+}

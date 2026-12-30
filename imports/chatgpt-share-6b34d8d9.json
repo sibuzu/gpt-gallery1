@@ -14,7 +14,7 @@
     1
   ],
   "duplicateCheckScope": "gallery1 only; content SHA-256",
-  "imported": 1,
+  "imported": 0,
   "duplicateSkipped": 0,
   "notSelectedCount": 0,
   "assumedExistingPrefixCount": 0,
@@ -36,11 +36,13 @@
       "bytes": 3074370,
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:14:00.723312+00:00",
-      "status": "imported",
-      "image": "images/Dress4/双人水墨-22.png",
+      "status": "replaced_by_user_request",
       "addedAt": "2026-12-30T10:14:00.734496+00:00",
       "addedOrder": 22,
-      "promptFile": "images/Dress4/双人水墨-22.md"
+      "previousImage": "images/Dress4/双人水墨-22.png",
+      "previousPromptFile": "images/Dress4/双人水墨-22.md",
+      "replacedAt": "2026-12-30T11:26:25.527034+00:00",
+      "replacementShareId": "6b34e9df-e538-83e8-819a-cfe42ba32ec6"
     }
   ]
 }
