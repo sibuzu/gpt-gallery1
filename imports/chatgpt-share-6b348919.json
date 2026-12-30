@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b348919-ecd8-83ec-9635-e97bf0ca8bcd",
+  "shareId": "6b348919-ecd8-83ec-9635-e97bf0ca8bcd",
+  "title": "選擇人像主體",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_0ff51c7f62534fc18eaf",
+  "sourceJsonSHA256": "c7ae359396605d74e6b9fa88d2812701a3375aad6637d7ee01783ae382abc7f8",
+  "sourceFetchedAt": "2026-12-30T04:43:58.949064+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008168921194fff2e018bda8e8",
+      "messageId": "4b2aecee-902c-406c-92ed-533f811ee4d7",
+      "promptMessageId": "4ec54676-6242-43f9-a30e-63be8d27b018",
+      "prompt": "四位女性合成一張",
+      "source": "https://chatgpt.com/backend-anon/share/6b348919-ecd8-83ec-9635-e97bf0ca8bcd/file/file_000000008168921194fff2e018bda8e8",
+      "declaredWidth": 1448,
+      "declaredHeight": 1086,
+      "sha256": "12a68002b2147e634adfdd966dca3ddf03f03b2e79fa3b571a6a634261f10fd2",
+      "bytes": 3064582,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-30T04:44:12.670704+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-46.png",
+      "addedAt": "2026-12-30T04:44:12.679262+00:00",
+      "addedOrder": 46,
+      "promptFile": "images/Dress3/水墨解構-46.md"
+    }
+  ]
+}
