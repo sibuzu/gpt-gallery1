@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b35c880-dbc0-83ee-b041-7912348291c0",
+  "shareId": "6b35c880-dbc0-83ee-b041-7912348291c0",
+  "title": "夏日寫真提示\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_bd080c71fb61499a8b8b",
+  "sourceJsonSHA256": "68ffdb7b6ae2f43986fe1793eec10dd93d1e2bdd4cc0e9e89fc955c77b0770c0",
+  "sourceFetchedAt": "2026-12-31T03:15:54.095125+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f08c92118999031d5313e379",
+      "messageId": "14a546e4-7a91-4037-bbd2-04390b38e96f",
+      "promptMessageId": "bbb21331-8d92-4e31-ac08-9798b72ba949",
+      "prompt": "單張9:16直式超寫實真人攝影，日系清新唯美自然寫真。\n\n【人物】\n25歲成年東亞女性，柔和自然的鵝蛋臉，精緻但不過度人工化的五官，白皙自然肌膚，豐盈勻稱的身材。黑色及腰長髮，鬆散低馬尾垂落於單側胸前，輕薄碎瀏海，細緻髮絲隨微風吹動。\n\n【服裝】\n白色細肩帶連身洋裝，藍色五瓣小花均勻點綴，胸前蝴蝶結綁帶設計，高腰剪裁，輕盈多層雪紡裙襬，完整不透明內襯，真實布料垂墜與自然皺褶。裙襬隨風向畫面右側飄揚，光著雙腳，無鞋襪。\n\n【人物姿勢與表情】\n人物正面坐在粗壯的橫向樹枝上，身體自然挺直，雙膝靠攏，雙腿自然向下懸垂，雙腳放鬆。一手扶著身旁樹幹支撐身體，另一手自然抬起至肩膀附近，手指微彎，彷彿隨著旋律打拍子。頭部微微仰起並向畫面右側傾斜，雙眼輕閉，嘴巴自然張開唱歌，神情愉悅、陶醉且放鬆，不拿麥克風。\n\n【環境】\n茂密翠綠的夏日大樹，粗糙真實的樹皮紋理，巨大樹幹位於畫面左側，粗壯橫向樹枝穿過畫面中下方。右上方細樹枝停著一隻藍色小鳥，彷彿正在聆聽歌聲。少量藍色小花與花瓣漂浮於空氣中，遠方為柔焦綠色草原、山丘與清澈藍天。\n\n【光影】\n明亮自然的夏日陽光從上方樹冠斜向穿透，經過層疊樹葉遮擋，形成清晰且不規則的斑駁光影。大小不一的葉片陰影與明亮光斑自然分布於人物額頭、臉頰、肩膀、手臂、洋裝、膝蓋、小腿及雙腳。光影隨人體曲面與布料皺褶自然變化，具有真實明暗過渡、柔和半影及環境反射光。髮絲邊緣帶有細緻自然輪廓光，避免人工投影感。\n\n【攝影構圖】\n正面略低機位拍攝，50mm等效焦段，F2.8，完整全身入鏡，頭頂至腳趾皆保留於畫面內。人物位於畫面中央，佔畫面高度約90%，左側樹幹形成天然構圖框架，右上方小鳥形成次要視覺焦點。前景少量失焦樹葉，中景人物與樹枝清晰，背景自然柔焦，具有真實空間深度。\n\n【影像品質】\n超寫實RAW攝影，自然白平衡，真實肌膚毛孔、自然唇紋、細緻髮絲、合理人體骨骼與肌肉結構、真實接觸陰影、自然光學景深。清透藍綠色調，明亮而不過曝，細膩、自由、浪漫、療癒的夏日氛圍。\n\n【負面限制】\n禁止麥克風、鞋襪、動漫臉、塑膠肌膚、過度磨皮、僵硬表情、誇張肢體動作、錯誤手指、畸形腳趾、額外肢體、漂浮人體、不合理樹枝結構、人工光斑、過度曝光、黃色濾鏡、過度飽和、文字、浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b35c880-dbc0-83ee-b041-7912348291c0/file/file_00000000f08c92118999031d5313e379",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "9704c6d6adf105459077390157b3439f521be52ff482c33160de29bce691a0d6",
+      "bytes": 2534109,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-31T03:16:49.503421+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-38.png",
+      "promptFile": "images/Dress3/深V服裝-38.md",
+      "addedAt": "2026-12-31T03:16:49.819918+00:00",
+      "addedOrder": 38
+    }
+  ],
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "boundary": null
+}
