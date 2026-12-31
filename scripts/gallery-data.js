@@ -1,6 +1,126 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/光軌跡-17.png",
+    "hasDescription": true,
+    "title": "光軌跡-17",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.383272+00:00",
+    "addedOrder": 17
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-16.png",
+    "hasDescription": true,
+    "title": "光軌跡-16",
+    "width": 941,
+    "height": 1671,
+    "addedAt": "2026-12-31T12:21:46.379711+00:00",
+    "addedOrder": 16
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-15.png",
+    "hasDescription": true,
+    "title": "光軌跡-15",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.376081+00:00",
+    "addedOrder": 15
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-14.png",
+    "hasDescription": true,
+    "title": "光軌跡-14",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.372502+00:00",
+    "addedOrder": 14
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-13.png",
+    "hasDescription": true,
+    "title": "光軌跡-13",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.368482+00:00",
+    "addedOrder": 13
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-12.png",
+    "hasDescription": true,
+    "title": "光軌跡-12",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.365511+00:00",
+    "addedOrder": 12
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-11.png",
+    "hasDescription": true,
+    "title": "光軌跡-11",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.362620+00:00",
+    "addedOrder": 11
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-10.png",
+    "hasDescription": true,
+    "title": "光軌跡-10",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.358709+00:00",
+    "addedOrder": 10
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-09.png",
+    "hasDescription": true,
+    "title": "光軌跡-09",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.355754+00:00",
+    "addedOrder": 9
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-08.png",
+    "hasDescription": true,
+    "title": "光軌跡-08",
+    "width": 941,
+    "height": 1671,
+    "addedAt": "2026-12-31T12:21:46.352472+00:00",
+    "addedOrder": 8
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-07.png",
+    "hasDescription": true,
+    "title": "光軌跡-07",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.348568+00:00",
+    "addedOrder": 7
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-06.png",
+    "hasDescription": true,
+    "title": "光軌跡-06",
+    "width": 941,
+    "height": 1672,
+    "addedAt": "2026-12-31T12:21:46.345478+00:00",
+    "addedOrder": 6
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/兩人世界-36.png",
     "hasDescription": true,
     "title": "兩人世界-36",
@@ -40,20 +160,20 @@ window.__GALLERY_IMAGES__ = [
     "addedOrder": 33
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-43.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-19.png",
     "hasDescription": true,
-    "title": "深V服裝-43",
+    "title": "光軌跡-19",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-31T12:09:05.064267+00:00",
     "addedOrder": 43
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-42.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-18.png",
     "hasDescription": true,
-    "title": "深V服裝-42",
+    "title": "光軌跡-18",
     "width": 941,
     "height": 1670,
     "addedAt": "2026-12-31T08:09:24.438952+00:00",
@@ -2100,40 +2220,40 @@ window.__GALLERY_IMAGES__ = [
     "addedOrder": 7
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-06.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-05.png",
     "hasDescription": true,
-    "title": "深V服裝-06",
+    "title": "光軌跡-05",
     "width": 941,
     "height": 1671,
     "addedAt": "2026-12-29T16:01:58.272453+00:00",
     "addedOrder": 6
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-05.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-04.png",
     "hasDescription": true,
-    "title": "深V服裝-05",
+    "title": "光軌跡-04",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-29T16:01:58.272433+00:00",
     "addedOrder": 5
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-04.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-03.png",
     "hasDescription": true,
-    "title": "深V服裝-04",
+    "title": "光軌跡-03",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-29T16:01:56.715495+00:00",
     "addedOrder": 4
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-03.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-02.png",
     "hasDescription": true,
-    "title": "深V服裝-03",
+    "title": "光軌跡-02",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-29T16:01:55.528163+00:00",
@@ -2150,10 +2270,10 @@ window.__GALLERY_IMAGES__ = [
     "addedOrder": 2
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V服裝-01.png",
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-01.png",
     "hasDescription": true,
-    "title": "深V服裝-01",
+    "title": "光軌跡-01",
     "width": 941,
     "height": 1672,
     "addedAt": "2026-12-29T16:01:53.551439+00:00",

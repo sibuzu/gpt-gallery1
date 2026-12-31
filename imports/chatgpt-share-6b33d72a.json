@@ -2,8 +2,8 @@
   "source": "https://chatgpt.com/share/6b33d72a-3df0-83ec-875e-1f936842e138",
   "shareId": "6b33d72a-3df0-83ec-875e-1f936842e138",
   "title": "聖誕光繪生成\n",
-  "category": "Dress3",
-  "basename": "深V服裝",
+  "category": "Dress4",
+  "basename": "光軌跡",
   "sourceJsonSHA256": "b823e1350125a25ff4993eb7a8770cee82c59f93eeae76878eae508f53ec4a4e",
   "sourceFetchedAt": "2026-12-29T15:59:47.383988+00:00",
   "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
@@ -33,10 +33,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-29T16:01:53.518941+00:00",
       "status": "imported",
-      "image": "images/Dress3/深V服裝-01.png",
+      "image": "images/Dress4/光軌跡-01.png",
       "addedAt": "2026-12-29T16:01:53.551439+00:00",
       "addedOrder": 1,
-      "promptFile": "images/Dress3/深V服裝-01.md"
+      "promptFile": "images/Dress4/光軌跡-01.md"
     }
   ]
 }
