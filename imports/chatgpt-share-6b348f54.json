@@ -62,10 +62,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T04:58:53.755419+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-01.png",
+      "image": "images/Dress4/兩人水墨-01.png",
       "addedAt": "2026-12-30T04:58:54.968627+00:00",
       "addedOrder": 51,
-      "promptFile": "images/Dress4/双人水墨-01.md"
+      "promptFile": "images/Dress4/兩人水墨-01.md"
     },
     {
       "index": 3,
@@ -84,10 +84,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T04:58:52.903909+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-02.png",
+      "image": "images/Dress4/兩人水墨-02.png",
       "addedAt": "2026-12-30T04:58:54.968632+00:00",
       "addedOrder": 52,
-      "promptFile": "images/Dress4/双人水墨-02.md"
+      "promptFile": "images/Dress4/兩人水墨-02.md"
     },
     {
       "index": 4,
@@ -106,10 +106,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T04:58:51.944737+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-03.png",
+      "image": "images/Dress4/兩人水墨-03.png",
       "addedAt": "2026-12-30T04:58:54.968637+00:00",
       "addedOrder": 53,
-      "promptFile": "images/Dress4/双人水墨-03.md"
+      "promptFile": "images/Dress4/兩人水墨-03.md"
     }
   ]
 }

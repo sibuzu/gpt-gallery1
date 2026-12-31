@@ -3,7 +3,7 @@
   "shareId": "6b34e147-fc44-83ec-85a6-8d2ea39f1ea3",
   "title": "生圖廚房親密互動",
   "category": "Dress4",
-  "basename": "双人世界",
+  "basename": "兩人世界",
   "taskId": "t_c6b2b972daf8499a9342",
   "sourceJsonSHA256": "0ac017042655f018d3c6f0b6ab82fd9e94c7fc4aae67f9b85d9de0e1728551c6",
   "sourceFetchedAt": "2026-12-30T10:49:51.266526+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:49:55.612761+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-29.png",
+      "image": "images/Dress4/兩人世界-29.png",
       "addedAt": "2026-12-30T10:49:55.628908+00:00",
       "addedOrder": 29,
-      "promptFile": "images/Dress4/双人世界-29.md"
+      "promptFile": "images/Dress4/兩人世界-29.md"
     }
   ]
 }

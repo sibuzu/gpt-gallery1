@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b360e39-8f88-83ec-9bc5-e32a432424ce",
+  "shareId": "6b360e39-8f88-83ec-9bc5-e32a432424ce",
+  "title": "雪紡聖誕短裙",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_34c7ffaa5ccb432e9c41",
+  "sourceJsonSHA256": "0927ceb88a0f7be218db9118da76634ee8bab98437d07555686a80dc3e57c96c",
+  "sourceFetchedAt": "2026-12-31T12:08:01.183588+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000005fc9211a0ebdfbfe480f58b",
+      "messageId": "4ee73cd8-e0fa-4c9b-af76-504abd8a004a",
+      "promptMessageId": "d5f328d2-4349-4174-a345-b43182cb513e",
+      "prompt": "雪紡深V無袖聖誕迷你短裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b360e39-8f88-83ec-9bc5-e32a432424ce/file/file_0000000005fc9211a0ebdfbfe480f58b",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000d8309211affa21f21a36029d"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-43.png",
+      "promptFile": "images/Dress3/深V服裝-43.md",
+      "sha256": "1364f2125613d5fcfc3c10ba416de4b8eb6787f8c27ad243fd6f49b106e60abe",
+      "bytes": 2321171,
+      "retrievedAt": "2026-12-31T12:08:23.877537+00:00",
+      "addedAt": "2026-12-31T12:09:05.064267+00:00",
+      "addedOrder": 43
+    }
+  ]
+}

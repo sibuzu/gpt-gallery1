@@ -3,7 +3,7 @@
   "shareId": "6b34e175-e574-83ec-97bc-8f8d29e682f4",
   "title": "生成水墨故障人像人體藝術",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_c6b2b972daf8499a9342",
   "sourceJsonSHA256": "9c6fcaf1d3fe8204d1f634131b8b0f7b78073c6b4e90d0dfebe21b1d0fefcd94",
   "sourceFetchedAt": "2026-12-30T10:49:51.668904+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:50:00.206899+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-28.png",
+      "image": "images/Dress4/兩人水墨-28.png",
       "addedAt": "2026-12-30T10:50:00.226300+00:00",
       "addedOrder": 28,
-      "promptFile": "images/Dress4/双人水墨-28.md"
+      "promptFile": "images/Dress4/兩人水墨-28.md"
     }
   ]
 }

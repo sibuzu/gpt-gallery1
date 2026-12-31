@@ -3,7 +3,7 @@
   "shareId": "6b34dba0-96a8-83e8-9ef1-a1cfa69715c0",
   "title": "數位水墨人像人體藝術 \n",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_4cefd9f78e684c519419",
   "sourceJsonSHA256": "d4ed9abf11aaab2e4dcb7c1f05e3ae7538d80fc59275e45266ec458ce8e5bf1e",
   "sourceFetchedAt": "2026-12-30T10:24:32.788649+00:00",
@@ -38,10 +38,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:24:38.061988+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-24.png",
+      "image": "images/Dress4/兩人水墨-24.png",
       "addedAt": "2026-12-30T10:24:38.077086+00:00",
       "addedOrder": 24,
-      "promptFile": "images/Dress4/双人水墨-24.md"
+      "promptFile": "images/Dress4/兩人水墨-24.md"
     },
     {
       "index": 2,
@@ -60,10 +60,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:24:37.070720+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-25.png",
+      "image": "images/Dress4/兩人水墨-25.png",
       "addedAt": "2026-12-30T10:24:38.077096+00:00",
       "addedOrder": 25,
-      "promptFile": "images/Dress4/双人水墨-25.md"
+      "promptFile": "images/Dress4/兩人水墨-25.md"
     }
   ]
 }

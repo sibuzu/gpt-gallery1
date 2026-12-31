@@ -3,7 +3,7 @@
   "shareId": "6b34e124-15bc-83ec-9d00-140f2b4e2b52",
   "title": "日系水墨故障人像\n",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_c6b2b972daf8499a9342",
   "sourceJsonSHA256": "eaa15425532134a43a219c734fa3a2f28f82348182a75c35f2fb3b7951f45f28",
   "sourceFetchedAt": "2026-12-30T10:49:51.178199+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:49:59.230840+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-27.png",
+      "image": "images/Dress4/兩人水墨-27.png",
       "addedAt": "2026-12-30T10:49:59.257354+00:00",
       "addedOrder": 27,
-      "promptFile": "images/Dress4/双人水墨-27.md"
+      "promptFile": "images/Dress4/兩人水墨-27.md"
     }
   ]
 }

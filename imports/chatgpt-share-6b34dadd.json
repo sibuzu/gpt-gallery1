@@ -3,7 +3,7 @@
   "shareId": "6b34dadd-26b8-83e8-a69b-882f0f84c9b0",
   "title": "生成親密女性圖像",
   "category": "Dress4",
-  "basename": "双人世界",
+  "basename": "兩人世界",
   "taskId": "t_4cefd9f78e684c519419",
   "sourceJsonSHA256": "417014ee50dada71b57a2fe0d3d1a18af4edf0c529d9a02d6b9656bb32652ad4",
   "sourceFetchedAt": "2026-12-30T10:24:32.896770+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:24:36.000700+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-26.png",
+      "image": "images/Dress4/兩人世界-26.png",
       "addedAt": "2026-12-30T10:24:36.027748+00:00",
       "addedOrder": 26,
-      "promptFile": "images/Dress4/双人世界-26.md"
+      "promptFile": "images/Dress4/兩人世界-26.md"
     }
   ]
 }

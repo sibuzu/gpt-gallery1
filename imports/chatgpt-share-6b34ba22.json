@@ -3,7 +3,7 @@
   "shareId": "6b34ba22-7c2c-83ec-9eed-356a7159bae9",
   "title": "生成唯美人像圖片",
   "category": "Dress4",
-  "basename": "双人世界",
+  "basename": "兩人世界",
   "taskId": "t_7b7b8ef17ae74b47b79d",
   "sourceJsonSHA256": "029974c2e7117c6fda8823489d0eca2538190dc06c096f9ea942045f859fb7eb",
   "sourceFetchedAt": "2026-12-30T08:01:34.851410+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T08:01:38.006357+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-10.png",
+      "image": "images/Dress4/兩人世界-10.png",
       "addedAt": "2026-12-30T08:01:38.030012+00:00",
       "addedOrder": 43,
-      "promptFile": "images/Dress4/双人世界-10.md"
+      "promptFile": "images/Dress4/兩人世界-10.md"
     }
   ]
 }

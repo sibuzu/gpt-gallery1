@@ -3,7 +3,7 @@
   "shareId": "6b34d205-be54-83ee-a909-0e92860df284",
   "title": "水墨故障肖像人體藝術\n",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_06f3ffb0fb0f4489b0e5",
   "sourceJsonSHA256": "7d2e52b9ce125cefeebd9e156835561ae52e8453b2fea05d0dbe335ac55c324a",
   "sourceFetchedAt": "2026-12-30T09:43:24.809607+00:00",
@@ -38,10 +38,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T09:43:29.025151+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-19.png",
+      "image": "images/Dress4/兩人水墨-19.png",
       "addedAt": "2026-12-30T09:43:29.040715+00:00",
       "addedOrder": 19,
-      "promptFile": "images/Dress4/双人水墨-19.md"
+      "promptFile": "images/Dress4/兩人水墨-19.md"
     },
     {
       "index": 2,
@@ -60,10 +60,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T09:43:27.841681+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-20.png",
+      "image": "images/Dress4/兩人水墨-20.png",
       "addedAt": "2026-12-30T09:43:29.040726+00:00",
       "addedOrder": 20,
-      "promptFile": "images/Dress4/双人水墨-20.md"
+      "promptFile": "images/Dress4/兩人水墨-20.md"
     }
   ]
 }

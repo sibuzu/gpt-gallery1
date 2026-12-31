@@ -3,7 +3,7 @@
   "shareId": "6b34d914-0514-83ec-931d-21581b0b2799",
   "title": "水墨故障肖像創作",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_d2041d33342a44c7bbc2",
   "sourceJsonSHA256": "879b86a09c981c8a28f7cec7717004a99fa1af1a2fb0e0a545286035081b7350",
   "sourceFetchedAt": "2026-12-30T10:13:54.430983+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:14:01.715243+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-23.png",
+      "image": "images/Dress4/兩人水墨-23.png",
       "addedAt": "2026-12-30T10:14:01.727341+00:00",
       "addedOrder": 23,
-      "promptFile": "images/Dress4/双人水墨-23.md"
+      "promptFile": "images/Dress4/兩人水墨-23.md"
     }
   ]
 }

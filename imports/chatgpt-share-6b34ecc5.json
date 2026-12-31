@@ -3,7 +3,7 @@
   "shareId": "6b34ecc5-ee9c-83ec-ba2b-57b0b4f641c9",
   "title": "生成溫馨寫實人像\n",
   "category": "Dress4",
-  "basename": "双人世界",
+  "basename": "兩人世界",
   "taskId": "t_7c2ce1a4bf204024acd1",
   "sourceJsonSHA256": "2356e3a61c184ff0a178aae222c886bd5bc7d384cee1c9b7c5acb7c422f6d803",
   "sourceFetchedAt": "2026-12-30T11:38:46.034041+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T11:38:49.087322+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-31.png",
+      "image": "images/Dress4/兩人世界-31.png",
       "addedAt": "2026-12-30T11:38:49.110977+00:00",
       "addedOrder": 31,
-      "promptFile": "images/Dress4/双人世界-31.md"
+      "promptFile": "images/Dress4/兩人世界-31.md"
     }
   ]
 }

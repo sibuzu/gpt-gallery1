@@ -3,7 +3,7 @@
   "shareId": "6b34e187-2038-83ec-a373-17e41ee1ea0d",
   "title": "數位水墨肖像設計",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_c6b2b972daf8499a9342",
   "sourceJsonSHA256": "15b0b79a1c5e65628c46614c52011ee3239dea369e2a67b1414b41b63204b6e8",
   "sourceFetchedAt": "2026-12-30T10:49:51.610019+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:50:01.461480+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-29.png",
+      "image": "images/Dress4/兩人水墨-29.png",
       "addedAt": "2026-12-30T10:50:01.483041+00:00",
       "addedOrder": 29,
-      "promptFile": "images/Dress4/双人水墨-29.md"
+      "promptFile": "images/Dress4/兩人水墨-29.md"
     }
   ]
 }

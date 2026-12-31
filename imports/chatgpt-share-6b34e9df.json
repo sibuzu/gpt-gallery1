@@ -3,7 +3,7 @@
   "shareId": "6b34e9df-e538-83e8-819a-cfe42ba32ec6",
   "title": "日系水墨人像設計\n",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_2e659d70b42140a0a7b5",
   "sourceJsonSHA256": "e92d62a56b1bcdff9f7f1fc9a170f425d4fb0f3d73bedf52785780892c2be00c",
   "sourceFetchedAt": "2026-12-30T11:25:52.964286+00:00",
@@ -23,7 +23,7 @@
     "shareId": "6b34d8d9-7f68-83ec-92ee-cbedd8202ecd",
     "index": 1,
     "sha256": "049ef83ce9ae2c6eb35236bac5efe01d0df94ca90101b49ab5ae00155bff497c",
-    "image": "images/Dress4/双人水墨-22.png"
+    "image": "images/Dress4/兩人水墨-22.png"
   },
   "images": [
     {
@@ -43,8 +43,8 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T11:26:23.451409+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-22.png",
-      "promptFile": "images/Dress4/双人水墨-22.md",
+      "image": "images/Dress4/兩人水墨-22.png",
+      "promptFile": "images/Dress4/兩人水墨-22.md",
       "addedAt": "2026-12-30T10:14:00.734496+00:00",
       "addedOrder": 22,
       "replacedAt": "2026-12-30T11:26:25.527034+00:00"

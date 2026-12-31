@@ -3,7 +3,7 @@
   "shareId": "6b34d216-ddc4-83e8-9121-06592ad546d2",
   "title": "生成擁抱影像",
   "category": "Dress4",
-  "basename": "双人世界",
+  "basename": "兩人世界",
   "taskId": "t_e6b74068a5ea44048772",
   "sourceJsonSHA256": "4bc42ca335ea4b277f838d4dc920df9a871819eed71fa4684305bec94416b6b2",
   "sourceFetchedAt": "2026-12-30T09:45:01.448134+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T09:45:07.957113+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-19.png",
+      "image": "images/Dress4/兩人世界-19.png",
       "addedAt": "2026-12-30T09:45:07.982797+00:00",
       "addedOrder": 19,
-      "promptFile": "images/Dress4/双人世界-19.md"
+      "promptFile": "images/Dress4/兩人世界-19.md"
     },
     {
       "index": 2,
@@ -56,10 +56,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T09:45:06.271076+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-20.png",
+      "image": "images/Dress4/兩人世界-20.png",
       "addedAt": "2026-12-30T09:45:07.982807+00:00",
       "addedOrder": 20,
-      "promptFile": "images/Dress4/双人世界-20.md"
+      "promptFile": "images/Dress4/兩人世界-20.md"
     },
     {
       "index": 3,
@@ -75,10 +75,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T09:45:05.428057+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-21.png",
+      "image": "images/Dress4/兩人世界-21.png",
       "addedAt": "2026-12-30T09:45:07.982812+00:00",
       "addedOrder": 21,
-      "promptFile": "images/Dress4/双人世界-21.md"
+      "promptFile": "images/Dress4/兩人世界-21.md"
     },
     {
       "index": 4,
@@ -94,10 +94,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T09:45:04.408571+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-22.png",
+      "image": "images/Dress4/兩人世界-22.png",
       "addedAt": "2026-12-30T09:45:07.982816+00:00",
       "addedOrder": 22,
-      "promptFile": "images/Dress4/双人世界-22.md"
+      "promptFile": "images/Dress4/兩人世界-22.md"
     }
   ]
 }

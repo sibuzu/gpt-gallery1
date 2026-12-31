@@ -3,7 +3,7 @@
   "shareId": "6b34dd2e-6c80-83e8-b453-555e99a336dd",
   "title": "生成圖片提示詞審核",
   "category": "Dress4",
-  "basename": "双人世界",
+  "basename": "兩人世界",
   "taskId": "t_1774c554bc9a44d6a2cd",
   "sourceJsonSHA256": "4f52fa0fff107e4263c300104b0dad8bbe361d90181dd764c2d90aceab151aaf",
   "sourceFetchedAt": "2026-12-30T10:31:46.973853+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T10:31:50.325115+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人世界-27.png",
+      "image": "images/Dress4/兩人世界-27.png",
       "addedAt": "2026-12-30T10:31:50.355658+00:00",
       "addedOrder": 27,
-      "promptFile": "images/Dress4/双人世界-27.md"
+      "promptFile": "images/Dress4/兩人世界-27.md"
     }
   ]
 }

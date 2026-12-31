@@ -1,0 +1,65 @@
+{
+  "source": "https://chatgpt.com/share/6b360d30-01d8-83ec-92f2-1d30aa561caa",
+  "shareId": "6b360d30-01d8-83ec-92f2-1d30aa561caa",
+  "title": "修改圖片文字\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_f8a23d92b4e04748ad9a",
+  "sourceJsonSHA256": "e60c50bfda9d1474ec258c76327e14e54ca88500795299263e6ba231be07fe22",
+  "sourceFetchedAt": "2026-12-31T08:07:48.617907+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "unavailableIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000006d4c9211aa407a8673643883",
+      "messageId": "f952f393-c18f-4989-9bfd-32e0ce0bd3fb",
+      "promptMessageId": "2b9d7570-94a3-47b9-b7b9-84432d047a33",
+      "prompt": "雪紡深V無袖聖誕迷你短裙\n鏡頭略往後，大腿以上取景\n上面文字改為\"Happy New Year 2027\"",
+      "source": "https://chatgpt.com/backend-anon/share/6b360d30-01d8-83ec-92f2-1d30aa561caa/file/file_000000006d4c9211aa407a8673643883",
+      "declaredWidth": 941,
+      "declaredHeight": 1671,
+      "promptReferenceFileIds": [
+        "file_00000000e6349211b3cbe7611feed6a5"
+      ],
+      "status": "source_unavailable",
+      "httpStatus": 404,
+      "sourceError": "not_found"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000007c7091fa9aee6497e47c2c75",
+      "messageId": "a2455a4b-67d7-43f3-94b6-e6c4746c5a46",
+      "promptMessageId": "309cad15-ddd6-4708-80df-b22fa6611715",
+      "prompt": "圖像 1：\n僅進行要求的編輯。保持構圖、風格、光線及所有與編輯無關的細節不變。以圖像左上角為起點，向右測量 x、向下測量 y，分別以整張圖像寬度與高度的百分比表示。\n1.（x：56.5%，y：74.1%）這個皮帶扣的位置不對，不應該出現\n參考圖不要弄錯了。",
+      "source": "https://chatgpt.com/backend-anon/share/6b360d30-01d8-83ec-92f2-1d30aa561caa/file/file_000000007c7091fa9aee6497e47c2c75",
+      "declaredWidth": 941,
+      "declaredHeight": 1670,
+      "promptReferenceFileIds": [
+        "file_000000006d4c9211aa407a8673643883"
+      ],
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-42.png",
+      "promptFile": "images/Dress3/深V服裝-42.md",
+      "sha256": "59b07bfa324986ff47da2f495f819ed13fab665702c5c8a83b0e68c357244668",
+      "bytes": 2318930,
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-31T08:08:11.284883+00:00",
+      "addedAt": "2026-12-31T08:09:24.438952+00:00",
+      "addedOrder": 42
+    }
+  ]
+}

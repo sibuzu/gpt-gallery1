@@ -3,7 +3,7 @@
   "shareId": "6b34ecff-aa6c-83ee-a954-63d1fd2012ff",
   "title": "日系數位水墨肖像人體藝術\n",
   "category": "Dress4",
-  "basename": "双人水墨",
+  "basename": "兩人水墨",
   "taskId": "t_7c2ce1a4bf204024acd1",
   "sourceJsonSHA256": "7101ab1529c12d1dbacf0fc94269240a097a3259d70ad50cca11f1288df09439",
   "sourceFetchedAt": "2026-12-30T11:38:45.994755+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2026-12-30T11:38:51.693129+00:00",
       "status": "imported",
-      "image": "images/Dress4/双人水墨-30.png",
+      "image": "images/Dress4/兩人水墨-30.png",
       "addedAt": "2026-12-30T11:38:51.703422+00:00",
       "addedOrder": 30,
-      "promptFile": "images/Dress4/双人水墨-30.md"
+      "promptFile": "images/Dress4/兩人水墨-30.md"
     }
   ]
 }
