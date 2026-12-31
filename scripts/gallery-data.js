@@ -1,6 +1,56 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/圖卡-34.png",
+    "hasDescription": true,
+    "title": "圖卡-34",
+    "width": 1234,
+    "height": 1275,
+    "addedAt": "2026-12-31T05:07:33.737591+00:00",
+    "addedOrder": 34
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/圖卡-33.png",
+    "hasDescription": true,
+    "title": "圖卡-33",
+    "width": 1160,
+    "height": 1355,
+    "addedAt": "2026-12-31T05:07:33.734221+00:00",
+    "addedOrder": 33
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/圖卡-32.png",
+    "hasDescription": true,
+    "title": "圖卡-32",
+    "width": 1122,
+    "height": 1402,
+    "addedAt": "2026-12-31T05:07:33.730828+00:00",
+    "addedOrder": 32
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/圖卡-31.png",
+    "hasDescription": true,
+    "title": "圖卡-31",
+    "width": 1254,
+    "height": 1254,
+    "addedAt": "2026-12-31T05:07:33.728111+00:00",
+    "addedOrder": 31
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/圖卡-30.png",
+    "hasDescription": true,
+    "title": "圖卡-30",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-31T05:07:33.724682+00:00",
+    "addedOrder": 30
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/圖卡-29.png",
     "hasDescription": true,
     "title": "圖卡-29",
