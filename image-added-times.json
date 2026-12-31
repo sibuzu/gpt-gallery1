@@ -12241,6 +12241,24 @@
       "source": "import:chatgpt-share-6b354048.json",
       "sha256": "0a482422afcfe1cb60df1bc5790a2f5d3f2f9a1b4072b4dda417541cc85a136a"
     },
+    "images/Dress3/水墨解構-61.png": {
+      "addedAt": "2026-12-30T18:12:10.057883+00:00",
+      "addedOrder": 61,
+      "source": "import:chatgpt-share-6b354929.json",
+      "sha256": "eaf2398c4df57ca489ea8b9a4b1e2c56f4944522ec5f01b56616cd4e8bdf6ab9"
+    },
+    "images/Dress3/水墨解構-62.png": {
+      "addedAt": "2026-12-30T18:12:10.063218+00:00",
+      "addedOrder": 62,
+      "source": "import:chatgpt-share-6b354931.json",
+      "sha256": "1befef013a0681607a42e267a7f6db899cad00e4d94732a846ec4633646aa9ba"
+    },
+    "images/Dress3/水墨解構-63.png": {
+      "addedAt": "2026-12-30T18:17:56.670230+00:00",
+      "addedOrder": 63,
+      "source": "import:chatgpt-share-6b354a7b.json",
+      "sha256": "e0b9b1b72238228c4d8f65628b42953cce15115f6ca44ac05d1d25e82bddfbab"
+    },
     "images/Dress3/深V三角褲-01.png": {
       "addedAt": "2026-12-07T06:47:55.450687+00:00",
       "addedOrder": 14,
@@ -15306,6 +15324,18 @@
       "addedOrder": 3,
       "source": "import:chatgpt-share-6b354189.json",
       "sha256": "22b214958366b7a8feff0c04b0465ad9ded696341d261520a93395c30ba06a11"
+    },
+    "images/Dress4/水彩插畫-04.png": {
+      "addedAt": "2026-12-30T18:38:17.105271+00:00",
+      "addedOrder": 4,
+      "source": "import:chatgpt-share-6b354f1a.json",
+      "sha256": "faa492c540b64afa29db893e21541c9c02b7ad97027437725d385249fc4452ef"
+    },
+    "images/Dress4/水彩插畫-05.png": {
+      "addedAt": "2026-12-30T18:38:17.109750+00:00",
+      "addedOrder": 5,
+      "source": "import:chatgpt-share-6b354f38.json",
+      "sha256": "4b96485c6562755171d4aaf484267da9d934847f8bb49dd30b7da0d227a80319"
     }
   }
 }

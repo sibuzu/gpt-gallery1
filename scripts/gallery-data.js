@@ -1,6 +1,56 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/水彩插畫-05.png",
+    "hasDescription": true,
+    "title": "水彩插畫-05",
+    "width": 1025,
+    "height": 1535,
+    "addedAt": "2026-12-30T18:38:17.109750+00:00",
+    "addedOrder": 5
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/水彩插畫-04.png",
+    "hasDescription": true,
+    "title": "水彩插畫-04",
+    "width": 1312,
+    "height": 1199,
+    "addedAt": "2026-12-30T18:38:17.105271+00:00",
+    "addedOrder": 4
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-63.png",
+    "hasDescription": true,
+    "title": "水墨解構-63",
+    "width": 1086,
+    "height": 1448,
+    "addedAt": "2026-12-30T18:17:56.670230+00:00",
+    "addedOrder": 63
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-62.png",
+    "hasDescription": true,
+    "title": "水墨解構-62",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2026-12-30T18:12:10.063218+00:00",
+    "addedOrder": 62
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/水墨解構-61.png",
+    "hasDescription": true,
+    "title": "水墨解構-61",
+    "width": 1199,
+    "height": 1312,
+    "addedAt": "2026-12-30T18:12:10.057883+00:00",
+    "addedOrder": 61
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/水彩插畫-03.png",
     "hasDescription": true,
     "title": "水彩插畫-03",

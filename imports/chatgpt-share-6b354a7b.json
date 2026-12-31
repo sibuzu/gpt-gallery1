@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b354a7b-c8d0-83ee-a4e6-652c2b321513",
+  "shareId": "6b354a7b-c8d0-83ee-a4e6-652c2b321513",
+  "title": "日系水墨故障人像人體藝術\n",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_752c3fc1c5624e438c39",
+  "sourceJsonSHA256": "0f885465e0f901db0fc8d499453926c73c4a840a470830bc31d015e6c9546c3e",
+  "sourceFetchedAt": "2026-12-30T18:16:53.132350+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e4fc9206a970fc28e1f5c0e9",
+      "messageId": "fdfe98e9-c233-4a2d-88f6-aaf66ee830c0",
+      "promptMessageId": "22fed9c7-d214-40e7-b070-0f7c2050375e",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b354a7b-c8d0-83ee-a4e6-652c2b321513/file/file_00000000e4fc9206a970fc28e1f5c0e9",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_0000000053d892069d3ac81089c1f8f2"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-63.png",
+      "promptFile": "images/Dress3/水墨解構-63.md",
+      "sha256": "e0b9b1b72238228c4d8f65628b42953cce15115f6ca44ac05d1d25e82bddfbab",
+      "bytes": 2985628,
+      "retrievedAt": "2026-12-30T18:17:15.356325+00:00",
+      "addedAt": "2026-12-30T18:17:56.670230+00:00",
+      "addedOrder": 63
+    }
+  ]
+}
