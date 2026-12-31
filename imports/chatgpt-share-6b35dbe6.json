@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b35dbe6-56f8-83ee-9dd3-fbc57b03ecd0",
+  "shareId": "6b35dbe6-56f8-83ee-9dd3-fbc57b03ecd0",
+  "title": "人物標準設定圖",
+  "category": "Dress4",
+  "basename": "圖卡",
+  "taskId": "t_c8b47a7a18574284b070",
+  "sourceJsonSHA256": "1f36e5a282b8196c01c97b25cf3938a5d397da7e386e2e09a52d43d9747f3250",
+  "sourceFetchedAt": "2026-12-31T04:37:57.032035+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000003a6092128484c1b9e5873b00",
+      "messageId": "ca91f9d5-d4e5-4246-a232-e62b75ad9531",
+      "promptMessageId": "57deeae4-2c83-4244-a98a-bdb8503ccb5c",
+      "prompt": "作人物**標準設定圖**，不歪頭，胸部圓潤，合適身高比例",
+      "source": "https://chatgpt.com/backend-anon/share/6b35dbe6-56f8-83ee-9dd3-fbc57b03ecd0/file/file_000000003a6092128484c1b9e5873b00",
+      "declaredWidth": 1230,
+      "declaredHeight": 1278,
+      "promptReferenceFileIds": [
+        "file_00000000790891fa8553dd9c647bfc2d"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/圖卡-01.png",
+      "promptFile": "images/Dress4/圖卡-01.md",
+      "sha256": "c2535f3f245de6b83159834eb0fae3eef09f2664a8b56eaa983a242927d75e9f",
+      "bytes": 2423807,
+      "retrievedAt": "2026-12-31T04:38:18.696655+00:00",
+      "addedAt": "2026-12-31T04:38:58.309218+00:00",
+      "addedOrder": 1
+    }
+  ]
+}

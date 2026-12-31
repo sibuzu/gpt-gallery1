@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b35db9f-2270-83ee-a0f2-dc177b10b510",
+  "shareId": "6b35db9f-2270-83ee-a0f2-dc177b10b510",
+  "title": "生成東方少女圖\n",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_e4c34bac859d4237a7e5",
+  "sourceJsonSHA256": "843267c17e13e698e2e3777b5a5240f5948493daac339cd841075e052020f8b0",
+  "sourceFetchedAt": "2026-12-31T04:36:09.009527+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000085491fa8659fd0591fc78ae",
+      "messageId": "4b745042-9acb-48bb-b4c2-23797fae8df1",
+      "promptMessageId": "5e087124-5572-4d33-955b-0d52c0e5b48a",
+      "prompt": "@生圖 溫柔東方少女，粉藍雪紡深V掛脖露腰短上衣與粉紅三角短褲，手捧藤編花籃，清新淡雅夢幻細緻畫風",
+      "source": "https://chatgpt.com/backend-anon/share/6b35db9f-2270-83ee-a0f2-dc177b10b510/file/file_00000000085491fa8659fd0591fc78ae",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-40.png",
+      "promptFile": "images/Dress3/深V服裝-40.md",
+      "sha256": "8bf92db617ee567fabe4c800160b6818b339c0ef06c6035e1c439b19f0e446ab",
+      "bytes": 2302740,
+      "retrievedAt": "2026-12-31T04:36:31.709444+00:00",
+      "addedAt": "2026-12-31T04:37:14.901273+00:00",
+      "addedOrder": 40
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000db94922fb906dafe3a782c64",
+      "messageId": "c4eb85b2-b3c2-49ee-9e19-37e3159f59bb",
+      "promptMessageId": "fe6a082d-67f6-436c-ad69-73ca1a4a5624",
+      "prompt": "用圖卡人物，開心表情",
+      "source": "https://chatgpt.com/backend-anon/share/6b35db9f-2270-83ee-a0f2-dc177b10b510/file/file_00000000db94922fb906dafe3a782c64",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000597092118752f1c1ca75c54b"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-41.png",
+      "promptFile": "images/Dress3/深V服裝-41.md",
+      "sha256": "9c4f71da15889bc36158abc5cef737693f64752dcc9b9c7b3b24a3c219c96f36",
+      "bytes": 2345803,
+      "retrievedAt": "2026-12-31T04:36:30.815699+00:00",
+      "addedAt": "2026-12-31T04:37:14.904890+00:00",
+      "addedOrder": 41
+    }
+  ]
+}

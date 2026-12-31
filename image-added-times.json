@@ -14197,6 +14197,18 @@
       "source": "import:chatgpt-share-6b35c8b1.json",
       "sha256": "99553549cd12d841f515f86b336c13b388627ee1cb303aa1d5b9c69daa3f9c22"
     },
+    "images/Dress3/深V服裝-40.png": {
+      "addedAt": "2026-12-31T04:37:14.901273+00:00",
+      "addedOrder": 40,
+      "source": "import:chatgpt-share-6b35db9f.json",
+      "sha256": "8bf92db617ee567fabe4c800160b6818b339c0ef06c6035e1c439b19f0e446ab"
+    },
+    "images/Dress3/深V服裝-41.png": {
+      "addedAt": "2026-12-31T04:37:14.904890+00:00",
+      "addedOrder": 41,
+      "source": "import:chatgpt-share-6b35db9f.json",
+      "sha256": "9c4f71da15889bc36158abc5cef737693f64752dcc9b9c7b3b24a3c219c96f36"
+    },
     "images/Dress3/深V泳裝-01.png": {
       "addedAt": "2026-12-07T11:09:12.570953+00:00",
       "addedOrder": 1,
@@ -15318,6 +15330,180 @@
       "addedOrder": 31,
       "source": "import:chatgpt-share-6b34ed0b.json",
       "sha256": "abd6638a1455e23815577e083050440d494f71d52af9aff8177e8c5896980bb2"
+    },
+    "images/Dress4/圖卡-01.png": {
+      "addedAt": "2026-12-31T04:38:58.309218+00:00",
+      "addedOrder": 1,
+      "source": "import:chatgpt-share-6b35dbe6.json",
+      "sha256": "c2535f3f245de6b83159834eb0fae3eef09f2664a8b56eaa983a242927d75e9f"
+    },
+    "images/Dress4/圖卡-02.png": {
+      "addedAt": "2026-12-31T04:40:42.549998+00:00",
+      "addedOrder": 2,
+      "source": "import:chatgpt-share-6b35dc22.json",
+      "sha256": "439da2554371a6e6c48f2ef6c60c0022d3db832578b56be4d462aa03324e7193"
+    },
+    "images/Dress4/圖卡-03.png": {
+      "addedAt": "2026-12-31T04:40:42.553554+00:00",
+      "addedOrder": 3,
+      "source": "import:chatgpt-share-6b35dc22.json",
+      "sha256": "dc0ececa38536730462d12b914eb3494cae6798d96d2b322179c3da9360aafa1"
+    },
+    "images/Dress4/圖卡-04.png": {
+      "addedAt": "2026-12-31T04:42:27.699645+00:00",
+      "addedOrder": 4,
+      "source": "import:chatgpt-share-6b35dc57.json",
+      "sha256": "2890ec1e32df860d53fe87dc495f6fdf7d670740ad9badfd6fbf89066d3c3681"
+    },
+    "images/Dress4/圖卡-05.png": {
+      "addedAt": "2026-12-31T04:42:27.703567+00:00",
+      "addedOrder": 5,
+      "source": "import:chatgpt-share-6b35dc57.json",
+      "sha256": "d22e499db662acd431f7459ce8c89bcef965e7a95a3a2d0c3b5c74f710da448a"
+    },
+    "images/Dress4/圖卡-06.png": {
+      "addedAt": "2026-12-31T04:44:16.466877+00:00",
+      "addedOrder": 6,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "8f161f148c8aaa0d77cc7622294ad569fefd638a093aa227595e36f51c9b6e45"
+    },
+    "images/Dress4/圖卡-07.png": {
+      "addedAt": "2026-12-31T04:44:16.471027+00:00",
+      "addedOrder": 7,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "8dfd23148c7590f7c9015870266872ee82a50995799675625cc5b92519bb6240"
+    },
+    "images/Dress4/圖卡-08.png": {
+      "addedAt": "2026-12-31T04:44:16.474829+00:00",
+      "addedOrder": 8,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "e096a6c54764904612701cddd31d49609c3212007765a036d2b34d09ac4a6bfa"
+    },
+    "images/Dress4/圖卡-09.png": {
+      "addedAt": "2026-12-31T04:44:16.478944+00:00",
+      "addedOrder": 9,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "acf22bb67dcf074169d6de82db911b5eaf8e7db7dad977850e5cf07d0d23ab3e"
+    },
+    "images/Dress4/圖卡-10.png": {
+      "addedAt": "2026-12-31T04:44:16.482898+00:00",
+      "addedOrder": 10,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "debb40adcb9ec8268f6af4e6e3485dec6c03ee3edb2f64000293f9008d764dfe"
+    },
+    "images/Dress4/圖卡-11.png": {
+      "addedAt": "2026-12-31T04:44:16.487058+00:00",
+      "addedOrder": 11,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "a1b299d57b0e1a3c05d40651d7e1e5daca3c437a48e36ece4707b8ff09fad650"
+    },
+    "images/Dress4/圖卡-12.png": {
+      "addedAt": "2026-12-31T04:44:16.490877+00:00",
+      "addedOrder": 12,
+      "source": "import:chatgpt-share-6b35dc69.json",
+      "sha256": "d849254adb4ccc5c7bb16326e4373fd508da329ce44fd0e4f59db89fe68c9649"
+    },
+    "images/Dress4/圖卡-13.png": {
+      "addedAt": "2026-12-31T04:46:20.901680+00:00",
+      "addedOrder": 13,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "fdafe3588e39705ce5aa3e749e3f5756365421e19971204ac52bd00a77c64337"
+    },
+    "images/Dress4/圖卡-14.png": {
+      "addedAt": "2026-12-31T04:46:20.904653+00:00",
+      "addedOrder": 14,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "5acc5fc7b771933e721d14bce3f35a4800f4f391c9ed436fe8db965ce7505188"
+    },
+    "images/Dress4/圖卡-15.png": {
+      "addedAt": "2026-12-31T04:46:20.908066+00:00",
+      "addedOrder": 15,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "c70f636b25b163a4f60dfb0788fcb91931fab282183868efe4885ee3dd45461c"
+    },
+    "images/Dress4/圖卡-16.png": {
+      "addedAt": "2026-12-31T04:46:20.911177+00:00",
+      "addedOrder": 16,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "3e1a39d44c5b4ad97e58830f4b3fc60038be42b97f199892f366089587049f32"
+    },
+    "images/Dress4/圖卡-17.png": {
+      "addedAt": "2026-12-31T04:46:20.914482+00:00",
+      "addedOrder": 17,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "ded144799d9d81e806d5cd8140b227845930e56457ac6cde40c966945c6563a7"
+    },
+    "images/Dress4/圖卡-18.png": {
+      "addedAt": "2026-12-31T04:46:20.917642+00:00",
+      "addedOrder": 18,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "839430f0b045cafdc8b944362f60769afcd8a677484cd9eccf5c16e4dc974acc"
+    },
+    "images/Dress4/圖卡-19.png": {
+      "addedAt": "2026-12-31T04:46:20.920741+00:00",
+      "addedOrder": 19,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "ad3ddf628af2bb9b3eda8bbb0c7472a2438c87116d5c6f583efa3e79afe8ae80"
+    },
+    "images/Dress4/圖卡-20.png": {
+      "addedAt": "2026-12-31T04:46:20.924125+00:00",
+      "addedOrder": 20,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "e4ce46358e21b611a6faa0e04a51626ef5b4e0cc7d9ad97fae18cb7cdee2171a"
+    },
+    "images/Dress4/圖卡-21.png": {
+      "addedAt": "2026-12-31T04:46:20.927298+00:00",
+      "addedOrder": 21,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "b44f675a8570763a8d8dc04b6c53f7db5d11a296d2117e6d780e5f9ed874a8b5"
+    },
+    "images/Dress4/圖卡-22.png": {
+      "addedAt": "2026-12-31T04:46:20.930764+00:00",
+      "addedOrder": 22,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "17e428c198cbaffd01b8367c897f7d17945e81a3085fa82824b07b82ed00454c"
+    },
+    "images/Dress4/圖卡-23.png": {
+      "addedAt": "2026-12-31T04:46:20.934383+00:00",
+      "addedOrder": 23,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "79b4a883684b392ff91525cee81dd7fc6f24c4ef86bb57c7029f5001584762b0"
+    },
+    "images/Dress4/圖卡-24.png": {
+      "addedAt": "2026-12-31T04:46:20.938049+00:00",
+      "addedOrder": 24,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "b2786dcb09fa312ec5e842a2bd20b7cc147bfaa1c00a2bba7c0376a663ce50fb"
+    },
+    "images/Dress4/圖卡-25.png": {
+      "addedAt": "2026-12-31T04:46:20.941450+00:00",
+      "addedOrder": 25,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "46e5512fef5ae4945b4d24df0810270ce52727a8c433b86023c6d50a1998b959"
+    },
+    "images/Dress4/圖卡-26.png": {
+      "addedAt": "2026-12-31T04:46:20.944816+00:00",
+      "addedOrder": 26,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "d68e11d2a8e2924f128290f477167b98cf3e56ea084de26b0cb3383a2766cb44"
+    },
+    "images/Dress4/圖卡-27.png": {
+      "addedAt": "2026-12-31T04:46:20.948652+00:00",
+      "addedOrder": 27,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "09d8bf6d1960bd1a8d7d37776287d49e573e7358730d0e74d4d8bf61603fdf60"
+    },
+    "images/Dress4/圖卡-28.png": {
+      "addedAt": "2026-12-31T04:46:20.952783+00:00",
+      "addedOrder": 28,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "0c5dccaf19cd385de31057fbde248ae38f2dd12043d46245ba25955248c6eefb"
+    },
+    "images/Dress4/圖卡-29.png": {
+      "addedAt": "2026-12-31T04:46:20.956582+00:00",
+      "addedOrder": 29,
+      "source": "import:chatgpt-share-6b35dc81.json",
+      "sha256": "1329837355d16212ac7834e8167356f0a8bfed45e6add137d9aafff8cf059e1d"
     },
     "images/Dress4/水彩插畫-01.png": {
       "addedAt": "2026-12-30T17:41:01.320810+00:00",

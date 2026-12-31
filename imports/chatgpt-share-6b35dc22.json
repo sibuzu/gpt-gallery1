@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b35dc22-9050-83ee-9463-f4d605cc432b",
+  "shareId": "6b35dc22-9050-83ee-9463-f4d605cc432b",
+  "title": "固定AI角色方法",
+  "category": "Dress4",
+  "basename": "圖卡",
+  "taskId": "t_ae9e51aa5f74436b8a75",
+  "sourceJsonSHA256": "1127f5ca50d0288625bdd8eabe83264f58140af839744cc7903726ea58135734",
+  "sourceFetchedAt": "2026-12-31T04:39:38.975649+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b7c091fa969d82081c292585",
+      "messageId": "fbb52707-d15f-4f18-b9ed-4ab30e9fa60d",
+      "promptMessageId": "3c682c2c-99e7-4cbf-8ed6-287ecece81cb",
+      "prompt": "**建立人物標準設定圖**",
+      "source": "https://chatgpt.com/backend-anon/share/6b35dc22-9050-83ee-9463-f4d605cc432b/file/file_00000000b7c091fa969d82081c292585",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/圖卡-02.png",
+      "promptFile": "images/Dress4/圖卡-02.md",
+      "sha256": "439da2554371a6e6c48f2ef6c60c0022d3db832578b56be4d462aa03324e7193",
+      "bytes": 2323321,
+      "retrievedAt": "2026-12-31T04:40:01.378902+00:00",
+      "addedAt": "2026-12-31T04:40:42.549998+00:00",
+      "addedOrder": 2
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ebd09211a7842b756908c334",
+      "messageId": "6fd095c1-5d1f-49ee-a017-1a1e7660f118",
+      "promptMessageId": "3923d003-95e2-476a-93b0-3058a0c99c55",
+      "prompt": "好",
+      "source": "https://chatgpt.com/backend-anon/share/6b35dc22-9050-83ee-9463-f4d605cc432b/file/file_00000000ebd09211a7842b756908c334",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/圖卡-03.png",
+      "promptFile": "images/Dress4/圖卡-03.md",
+      "sha256": "dc0ececa38536730462d12b914eb3494cae6798d96d2b322179c3da9360aafa1",
+      "bytes": 2225868,
+      "retrievedAt": "2026-12-31T04:40:00.422764+00:00",
+      "addedAt": "2026-12-31T04:40:42.553554+00:00",
+      "addedOrder": 3
+    }
+  ]
+}

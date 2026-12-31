@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b35dc57-8d08-83ee-9a9d-3135f927039c",
+  "shareId": "6b35dc57-8d08-83ee-9a9d-3135f927039c",
+  "title": "製作12款髮型圖卡",
+  "category": "Dress4",
+  "basename": "圖卡",
+  "taskId": "t_407783af13234705834c",
+  "sourceJsonSHA256": "1c4ffc5e8623b5bdac91e73030696c5a2aab9f65a5d4bae61f55bf170deae205",
+  "sourceFetchedAt": "2026-12-31T04:41:24.762063+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008ca49211a59217969246e4e0",
+      "messageId": "3e9c0fe6-0668-4cb5-ae5e-1a71ad5bf757",
+      "promptMessageId": "4740f7b4-72bf-46b7-ba9a-a78aa30fc418",
+      "prompt": "&#x20;作一張12髮型的圖卡\n\n1. **柔順微捲中長**（自然大波浪・溫柔甜美）\n2. **半扎公主頭**（蓬鬆上提・顯臉小）\n3. **側夾髮**（單側別飾・清新甜美）\n4. **側低馬尾**（慵懶浪漫・氣質可愛）\n5. **編髮半扎**（精緻編織・甜美優雅）\n6. **C字內彎中長**（俏麗減齡・清新可愛）\n7. **側分大波浪**（蓬鬆S捲・優雅甜美）\n8. **兩側扭轉半扎**（輕巧扭轉・甜美靈動）\n9. **慵懶低盤髮**（氣質溫柔・約會首選）\n10. **半高馬尾**（活潑減齡・可愛甜美）\n11. **側編髮**（田園清新・溫柔可人）\n12. **雲朵捲**（空氣瀏海・溫柔減齡）",
+      "source": "https://chatgpt.com/backend-anon/share/6b35dc57-8d08-83ee-9a9d-3135f927039c/file/file_000000008ca49211a59217969246e4e0",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "promptReferenceFileIds": [
+        "file_0000000092c89212a2b378f03c5eaa35"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/圖卡-04.png",
+      "promptFile": "images/Dress4/圖卡-04.md",
+      "sha256": "2890ec1e32df860d53fe87dc495f6fdf7d670740ad9badfd6fbf89066d3c3681",
+      "bytes": 2509512,
+      "retrievedAt": "2026-12-31T04:41:47.492198+00:00",
+      "addedAt": "2026-12-31T04:42:27.699645+00:00",
+      "addedOrder": 4
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000001a8891f4b2e140c645dc0d31",
+      "messageId": "5dbe0ef1-e1f4-486b-adde-ff4c6fc948d0",
+      "promptMessageId": "820a6d6e-bc94-4dfa-9afb-33422799d9c6",
+      "prompt": "12 應該跟最參考圖類似髮型。\n參考圖有一個小美人痣",
+      "source": "https://chatgpt.com/backend-anon/share/6b35dc57-8d08-83ee-9a9d-3135f927039c/file/file_000000001a8891f4b2e140c645dc0d31",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/圖卡-05.png",
+      "promptFile": "images/Dress4/圖卡-05.md",
+      "sha256": "d22e499db662acd431f7459ce8c89bcef965e7a95a3a2d0c3b5c74f710da448a",
+      "bytes": 2465936,
+      "retrievedAt": "2026-12-31T04:41:46.298826+00:00",
+      "addedAt": "2026-12-31T04:42:27.703567+00:00",
+      "addedOrder": 5
+    }
+  ]
+}
