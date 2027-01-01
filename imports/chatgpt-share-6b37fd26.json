@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b37fd26-ca6c-83ee-9e93-8e0c39b4b35d",
+  "shareId": "6b37fd26-ca6c-83ee-9e93-8e0c39b4b35d",
+  "title": "直式生圖描述",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_6d3a93fa8f3147dda291",
+  "sourceJsonSHA256": "d6ee099d00290d61586ce24f6e6e2f6cb30acd713e3375b5ddcd98930de9860a",
+  "sourceFetchedAt": "2027-01-01T19:27:06.125070+00:00",
+  "selection": "explicit selection: generated image index 2 only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000db889206a7d82066af6b4362",
+      "messageId": "658ed7f2-d7af-4fb1-b4c9-eb7bf5b98ecc",
+      "promptMessageId": "e26aa744-55c0-46d5-b8f4-f91a935413f5",
+      "prompt": "**@生圖 直式**\\\n\\\n**日本20歲年輕模特**\\\n\\\n**人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。**\\\n\\\n**故事場景：**\\\n**一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，**\\\n煙霞水墨山居 × 攀枝抬腿摘果\\\n\\\n**人物面部和服装细节清晰，背景虚化自然。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b37fd26-ca6c-83ee-9e93-8e0c39b4b35d/file/file_00000000db889206a7d82066af6b4362",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000dff09206be4d0437c961eccc",
+      "messageId": "c51a8a40-05e7-4621-b776-4935ea700e19",
+      "promptMessageId": "6c3416ea-1ee1-4e61-bb17-4db9f9289ee3",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風~",
+      "source": "https://chatgpt.com/backend-anon/share/6b37fd26-ca6c-83ee-9e93-8e0c39b4b35d/file/file_00000000dff09206be4d0437c961eccc",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2803315,
+      "sha256": "16dac0501a81e93c93cb8ceb2c3248a5f9c2d61998d7bbcebbea915cd33a9ed3",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T19:27:27.116798+00:00",
+      "status": "imported",
+      "image": "images/Dress4/水彩插畫-14.png",
+      "promptFile": "images/Dress4/水彩插畫-14.md",
+      "addedAt": "2027-01-01T19:28:10.408356+00:00",
+      "addedOrder": 14
+    }
+  ]
+}
