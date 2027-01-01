@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37ec97-dd30-83ee-a159-4864af169ed4",
+  "shareId": "6b37ec97-dd30-83ee-a159-4864af169ed4",
+  "title": "撰寫模特提示詞",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_c668c5270fda448696c4",
+  "sourceJsonSHA256": "65054060951739f621a8fe52e9c7e1554fffe51e7d07bcce26d569778ac73b8d",
+  "sourceFetchedAt": "2027-01-01T18:13:05.313073+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000049c9206bdf31059a9de2055",
+      "messageId": "f47c3e4f-9103-41e8-b599-93adcb938232",
+      "promptMessageId": "d69c43e8-b6c7-4b06-97b0-ed443e2d3e0e",
+      "prompt": "日本20歲年輕模特\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。\n\n人物发型为精致古风高马尾，搭配白色花朵头饰、水晶发簪、流苏耳饰、额间水晶装饰。妆容清透，带有淡粉色眼影、自然腮红和柔和唇色。\n\n场景为大型花園现场，背景有人群和花園但轻微虚化。画面采用近景合照构图，人物面部和服装细节清晰，背景虚化自然。 \n\nknee-up shot，非自拍，手勢任意但不要是 YA。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37ec97-dd30-83ee-a159-4864af169ed4/file/file_00000000049c9206bdf31059a9de2055",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 2509464,
+      "sha256": "bef19d9a435d2455a6a76f9544fab5dc8038a4cdb9edd0ea8eab5735942d1558",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:13:36.442306+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-20.png",
+      "promptFile": "images/Dress4/Doodle-20.md",
+      "addedAt": "2027-01-01T18:14:18.181833+00:00",
+      "addedOrder": 20
+    }
+  ]
+}

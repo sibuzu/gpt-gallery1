@@ -15181,6 +15181,36 @@
       "source": "import:chatgpt-share-6b37e6ed.json",
       "sha256": "6f0eed42b35f5f083d666e1f1f67bbc6aee80983aa8b3fbd2a586d8cc71b1c93"
     },
+    "images/Dress4/Doodle-16.png": {
+      "addedAt": "2027-01-01T18:14:18.165455+00:00",
+      "addedOrder": 16,
+      "source": "import:chatgpt-share-6b37e9c2.json",
+      "sha256": "7418f4aee57c7046557edf38a17535cf12e7db5656ce9956cbd983d54c5fbe09"
+    },
+    "images/Dress4/Doodle-17.png": {
+      "addedAt": "2027-01-01T18:14:18.169725+00:00",
+      "addedOrder": 17,
+      "source": "import:chatgpt-share-6b37ea61.json",
+      "sha256": "0f9733a9c02a11b6e67f46760eb6e75d6d3b20d7b4a1616378c3015299c8882d"
+    },
+    "images/Dress4/Doodle-18.png": {
+      "addedAt": "2027-01-01T18:14:18.173815+00:00",
+      "addedOrder": 18,
+      "source": "import:chatgpt-share-6b37eb1c.json",
+      "sha256": "8b86ac2d2ccb3246a586843d6b6f742e1f6e816b6144c8221fb6fce7f177ccd9"
+    },
+    "images/Dress4/Doodle-19.png": {
+      "addedAt": "2027-01-01T18:14:18.177717+00:00",
+      "addedOrder": 19,
+      "source": "import:chatgpt-share-6b37ebc7.json",
+      "sha256": "9913d460cea0c253f1950c88f38f219c5141a4ffd781d8789a5baceb25dc1158"
+    },
+    "images/Dress4/Doodle-20.png": {
+      "addedAt": "2027-01-01T18:14:18.181833+00:00",
+      "addedOrder": 20,
+      "source": "import:chatgpt-share-6b37ec97.json",
+      "sha256": "bef19d9a435d2455a6a76f9544fab5dc8038a4cdb9edd0ea8eab5735942d1558"
+    },
     "images/Dress4/光軌跡-01.png": {
       "addedAt": "2026-12-29T16:01:53.551439+00:00",
       "addedOrder": 1,
