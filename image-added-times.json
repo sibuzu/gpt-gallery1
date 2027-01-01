@@ -13861,6 +13861,30 @@
       "source": "import:chatgpt-share-6b347860.json",
       "sha256": "aff09cc8402686680e4a4a21a993546ca4e5d4ba6c69f9899bba59c022269ca1"
     },
+    "images/Dress3/深V換裝4-36.webp": {
+      "addedAt": "2027-01-01T03:14:21.959536+00:00",
+      "addedOrder": 36,
+      "source": "import:local-deep-v4-a-20270101.json",
+      "sha256": "0c9ec1fabf545913d258405f865752607ad8db198380a5322fffb9df5a8f670c"
+    },
+    "images/Dress3/深V換裝4-37.png": {
+      "addedAt": "2027-01-01T03:14:21.961726+00:00",
+      "addedOrder": 37,
+      "source": "import:chatgpt-share-6b37184e.json",
+      "sha256": "c4cb4d5fea4bc110a76c103ee73f7865d21df419f1b4227bd176e49cefdc0c56"
+    },
+    "images/Dress3/深V換裝4-38.png": {
+      "addedAt": "2027-01-01T03:14:21.965878+00:00",
+      "addedOrder": 38,
+      "source": "import:chatgpt-share-6b37195b.json",
+      "sha256": "96898adee3a421954928502b79a8bbae63b00559b77b6ad6dda06f19ef506c8d"
+    },
+    "images/Dress3/深V換裝4-39.png": {
+      "addedAt": "2027-01-01T03:14:21.970439+00:00",
+      "addedOrder": 39,
+      "source": "import:chatgpt-share-6b37196e.json",
+      "sha256": "e34ab41f199014afedd16cbfe34111b86c4e087c09b10e636df0a317666a1590"
+    },
     "images/Dress3/深V旗袍-01.png": {
       "addedAt": "2026-12-07T06:13:26.025234+00:00",
       "addedOrder": 1,
@@ -15036,6 +15060,54 @@
       "addedOrder": 43,
       "source": "import:chatgpt-share-6b360e39.json",
       "sha256": "1364f2125613d5fcfc3c10ba416de4b8eb6787f8c27ad243fd6f49b106e60abe"
+    },
+    "images/Dress4/光軌跡-20.png": {
+      "addedAt": "2026-12-31T12:35:30.268368+00:00",
+      "addedOrder": 20,
+      "source": "import:local-light-trails-20-24-20261231.json",
+      "sha256": "33c3227fda316ded1bd533574db4c80328a2d87c837144af75456a14d758ade8"
+    },
+    "images/Dress4/光軌跡-21.png": {
+      "addedAt": "2026-12-31T12:35:30.270399+00:00",
+      "addedOrder": 21,
+      "source": "import:local-light-trails-20-24-20261231.json",
+      "sha256": "22c69d224e8c01a91cfc357de6a11d529c87812f7ddce6e22890b0785e487c84"
+    },
+    "images/Dress4/光軌跡-22.png": {
+      "addedAt": "2026-12-31T12:35:30.272354+00:00",
+      "addedOrder": 22,
+      "source": "import:local-light-trails-20-24-20261231.json",
+      "sha256": "20341d4c0bf4c8f0eb0e75b83f5dac7694d902c4166d36c2ce9398c91408426f"
+    },
+    "images/Dress4/光軌跡-23.png": {
+      "addedAt": "2026-12-31T12:35:30.275194+00:00",
+      "addedOrder": 23,
+      "source": "import:local-light-trails-20-24-20261231.json",
+      "sha256": "cc5fd00e225e1b7b11c928719b040b61a9b41526680aba863f349b3bd2c2ca52"
+    },
+    "images/Dress4/光軌跡-24.png": {
+      "addedAt": "2026-12-31T12:35:30.277131+00:00",
+      "addedOrder": 24,
+      "source": "import:local-light-trails-20-24-20261231.json",
+      "sha256": "aba7637fb6588afb08ba33c18af60e9f7f51fcd84627e00b680251c32faf2e42"
+    },
+    "images/Dress4/光軌跡-25.png": {
+      "addedAt": "2026-12-31T16:23:12.673676+00:00",
+      "addedOrder": 25,
+      "source": "import:chatgpt-share-6b36810e.json",
+      "sha256": "17351bf4279816b9c258574f0eb3771223fa3eb065edc3c4da72c7362c8ea2ee"
+    },
+    "images/Dress4/光軌跡-26.png": {
+      "addedAt": "2026-12-31T16:23:12.677649+00:00",
+      "addedOrder": 26,
+      "source": "import:chatgpt-share-6b36810e.json",
+      "sha256": "dd991bd7a9cfe77959b73c617dd49aaac0b4e3b9e99f3a0b33e7289fa26b97d7"
+    },
+    "images/Dress4/光軌跡-27.png": {
+      "addedAt": "2026-12-31T17:08:04.532761+00:00",
+      "addedOrder": 27,
+      "source": "import:chatgpt-share-6b368b84.json",
+      "sha256": "49faf4493f6ae10d3d3a8053e0a93b3c3902435d3db8a1a987ff0fee520fcc3f"
     },
     "images/Dress4/兩人世界-01.png": {
       "addedAt": "2026-12-30T05:00:36.254483+00:00",

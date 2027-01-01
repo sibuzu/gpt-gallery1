@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b37196e-ee84-83ee-8b66-38b7a864c36b",
+  "shareId": "6b37196e-ee84-83ee-8b66-38b7a864c36b",
+  "title": "日系水墨故障人像人體藝術",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_be10f96ab60b4023911b",
+  "sourceJsonSHA256": "7d65cfee050faff3ce0653949df3115bfda194eb0cf0b3fc31deeb7855e21dec",
+  "sourceFetchedAt": "2027-01-01T03:12:30.037065+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e60c92309d76bac2895b9698",
+      "messageId": "5549e036-5445-40d6-880b-37285a40fb9b",
+      "promptMessageId": "8021fe50-100a-4e71-95c9-308ca1d0e019",
+      "prompt": "真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37196e-ee84-83ee-8b66-38b7a864c36b/file/file_00000000e60c92309d76bac2895b9698",
+      "declaredWidth": 1448,
+      "declaredHeight": 1086,
+      "promptReferenceFileIds": [
+        "file_0000000084ec9212a186aa662ad84218"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-39.png",
+      "sha256": "e34ab41f199014afedd16cbfe34111b86c4e087c09b10e636df0a317666a1590",
+      "bytes": 3385405,
+      "retrievedAt": "2027-01-01T03:13:26.460233+00:00",
+      "addedAt": "2027-01-01T03:14:21.970439+00:00",
+      "addedOrder": 39,
+      "promptFile": "images/Dress3/深V換裝4-39.md"
+    }
+  ]
+}

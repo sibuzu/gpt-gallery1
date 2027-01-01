@@ -1,0 +1,69 @@
+{
+  "category": "Dress4",
+  "basename": "光軌跡",
+  "taskId": "t_38f5707f8acc414a8901",
+  "selection": "locally supplied PNG filenames ending in .50.png or .00.png, in numeric order",
+  "imported": 5,
+  "images": [
+    {
+      "source": "images/Dress4/01.50.png",
+      "image": "images/Dress4/光軌跡-20.png",
+      "status": "imported",
+      "sha256": "33c3227fda316ded1bd533574db4c80328a2d87c837144af75456a14d758ade8",
+      "bytes": 1700532,
+      "mimeType": "image/png",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "addedAt": "2026-12-31T12:35:30.268368+00:00",
+      "addedOrder": 20
+    },
+    {
+      "source": "images/Dress4/05.00.png",
+      "image": "images/Dress4/光軌跡-21.png",
+      "status": "imported",
+      "sha256": "22c69d224e8c01a91cfc357de6a11d529c87812f7ddce6e22890b0785e487c84",
+      "bytes": 1765687,
+      "mimeType": "image/png",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "addedAt": "2026-12-31T12:35:30.270399+00:00",
+      "addedOrder": 21
+    },
+    {
+      "source": "images/Dress4/08.00.png",
+      "image": "images/Dress4/光軌跡-22.png",
+      "status": "imported",
+      "sha256": "20341d4c0bf4c8f0eb0e75b83f5dac7694d902c4166d36c2ce9398c91408426f",
+      "bytes": 1714826,
+      "mimeType": "image/png",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "addedAt": "2026-12-31T12:35:30.272354+00:00",
+      "addedOrder": 22
+    },
+    {
+      "source": "images/Dress4/11.50.png",
+      "image": "images/Dress4/光軌跡-23.png",
+      "status": "imported",
+      "sha256": "cc5fd00e225e1b7b11c928719b040b61a9b41526680aba863f349b3bd2c2ca52",
+      "bytes": 2039521,
+      "mimeType": "image/png",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "addedAt": "2026-12-31T12:35:30.275194+00:00",
+      "addedOrder": 23
+    },
+    {
+      "source": "images/Dress4/13.00.png",
+      "image": "images/Dress4/光軌跡-24.png",
+      "status": "imported",
+      "sha256": "aba7637fb6588afb08ba33c18af60e9f7f51fcd84627e00b680251c32faf2e42",
+      "bytes": 1714405,
+      "mimeType": "image/png",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "addedAt": "2026-12-31T12:35:30.277131+00:00",
+      "addedOrder": 24
+    }
+  ]
+}
