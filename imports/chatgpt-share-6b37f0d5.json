@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37f0d5-82e8-83ee-b939-dfa5608f161a",
+  "shareId": "6b37f0d5-82e8-83ee-b939-dfa5608f161a",
+  "title": "生成天台霓虹人像\n",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_ef55542818bc4bb5a9da",
+  "sourceJsonSHA256": "e25ebf79fda33c4ecb772bb1ceb14ec117e904162fba6d23b95e6280fb2604eb",
+  "sourceFetchedAt": "2027-01-01T18:34:14.331950+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008f7c9206bb99006d44a9b133",
+      "messageId": "434aaf40-3dad-4af0-93f1-a25f9eb607d4",
+      "promptMessageId": "b78a2e38-4fc5-4f4d-a361-e27d0765bc46",
+      "prompt": "**@生圖 直式**\\\n\\\n**日本20歲年輕模特**\\\n\\\n**人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。**\\\n\\\n**故事場景：**\\\n**一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，**\\\n背景在傍晚天台上，背對滿天晚霞\\\n\\\n**人物面部和服装细节清晰，背景虚化自然。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f0d5-82e8-83ee-b939-dfa5608f161a/file/file_000000008f7c9206bb99006d44a9b133",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2094040,
+      "sha256": "a097217d5f28a2f971c89ab762a2a7eaeedb0f9b3faf6d63516e7a7a3f25871d",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:34:31.739407+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-26.png",
+      "promptFile": "images/Dress4/Doodle-26.md",
+      "addedAt": "2027-01-01T18:35:19.022669+00:00",
+      "addedOrder": 26
+    }
+  ]
+}

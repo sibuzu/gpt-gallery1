@@ -1,6 +1,66 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/Doodle-26.png",
+    "hasDescription": true,
+    "title": "Doodle-26",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:35:19.022669+00:00",
+    "addedOrder": 26
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-25.png",
+    "hasDescription": true,
+    "title": "Doodle-25",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:35:19.018931+00:00",
+    "addedOrder": 25
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-24.png",
+    "hasDescription": true,
+    "title": "Doodle-24",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:35:19.014684+00:00",
+    "addedOrder": 24
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-23.png",
+    "hasDescription": true,
+    "title": "Doodle-23",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:35:19.010284+00:00",
+    "addedOrder": 23
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-22.png",
+    "hasDescription": true,
+    "title": "Doodle-22",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:35:19.005636+00:00",
+    "addedOrder": 22
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-21.png",
+    "hasDescription": true,
+    "title": "Doodle-21",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:35:19.000943+00:00",
+    "addedOrder": 21
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/Doodle-20.png",
     "hasDescription": true,
     "title": "Doodle-20",

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37ee73-6618-83ee-b41f-2785e3e283dc",
+  "shareId": "6b37ee73-6618-83ee-b41f-2785e3e283dc",
+  "title": "生圖提示\n",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_ef55542818bc4bb5a9da",
+  "sourceJsonSHA256": "27682bd8092975006436cf35d7c38a732b46bac97fec727d14220917c4de5c46",
+  "sourceFetchedAt": "2027-01-01T18:34:14.525421+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cd709206ab489a1ee77af11f",
+      "messageId": "5d693c4b-c55c-4b22-a081-a54262d2184b",
+      "promptMessageId": "abee3ead-1c23-400d-9497-900f742ac210",
+      "prompt": "@生圖 直式\n\n日本20歲年輕模特\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。\n\n故事場景：\n主角帶著喜悅的表情，很享受在雨中漫步的感覺。撐著一把淡藍色透明的雨傘，邁著小雀躍的步伐，走在飄著細雨的大街上，街景自由設計。\n\n人物面部和服装细节清晰，背景虚化自然。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37ee73-6618-83ee-b41f-2785e3e283dc/file/file_00000000cd709206ab489a1ee77af11f",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2518614,
+      "sha256": "ae85e0635beb445c5e424ff7dc17bd0b4cf5e82693ec32c91e822f13610004bb",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:34:32.449252+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-22.png",
+      "promptFile": "images/Dress4/Doodle-22.md",
+      "addedAt": "2027-01-01T18:35:19.005636+00:00",
+      "addedOrder": 22
+    }
+  ]
+}

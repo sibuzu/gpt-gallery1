@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37ef23-7b9c-83ee-a3ea-5c7f4b30510f",
+  "shareId": "6b37ef23-7b9c-83ee-a3ea-5c7f4b30510f",
+  "title": "聖誕雪夜生圖",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_ef55542818bc4bb5a9da",
+  "sourceJsonSHA256": "0fd8bc374330a3786d589fd086c9270f580609884f0d5b95b431a1de29bafad4",
+  "sourceFetchedAt": "2027-01-01T18:34:14.617066+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000074c092068a99d234f9c633df",
+      "messageId": "820f3176-0eb1-406e-a0cb-1ae80678c658",
+      "promptMessageId": "c22c5d0c-663c-41b2-9d4d-f418b36715b1",
+      "prompt": "@生圖 直式\n\n日本20歲年輕模特\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。\n\n故事場景：\n一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，\n月光皎潔的聖誕雪夜，在巨大的聖誕樹下，手握著禮物等待～\n\n人物面部和服装细节清晰，背景虚化自然。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37ef23-7b9c-83ee-a3ea-5c7f4b30510f/file/file_0000000074c092068a99d234f9c633df",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2405203,
+      "sha256": "60242c6a520ac44dccb512d9e5d8c4f6efcbe9176999672066cbb26eb98a640c",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:34:32.245894+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-23.png",
+      "promptFile": "images/Dress4/Doodle-23.md",
+      "addedAt": "2027-01-01T18:35:19.010284+00:00",
+      "addedOrder": 23
+    }
+  ]
+}
