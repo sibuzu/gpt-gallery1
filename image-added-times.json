@@ -15109,6 +15109,12 @@
       "source": "import:chatgpt-share-6b368b84.json",
       "sha256": "49faf4493f6ae10d3d3a8053e0a93b3c3902435d3db8a1a987ff0fee520fcc3f"
     },
+    "images/Dress4/光軌跡-28.png": {
+      "addedAt": "2027-01-01T03:32:37.619829+00:00",
+      "addedOrder": 28,
+      "source": "import:chatgpt-share-6b371dcd.json",
+      "sha256": "d435e911cc01a297908d988a3a015a8865084fc619373f4fbbba86eaf0fd941f"
+    },
     "images/Dress4/兩人世界-01.png": {
       "addedAt": "2026-12-30T05:00:36.254483+00:00",
       "addedOrder": 34,

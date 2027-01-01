@@ -1,5 +1,15 @@
 window.__GALLERY_IMAGES__ = [
   {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-28.png",
+    "hasDescription": true,
+    "title": "光軌跡-28",
+    "width": 1448,
+    "height": 1086,
+    "addedAt": "2027-01-01T03:32:37.619829+00:00",
+    "addedOrder": 28
+  },
+  {
     "category": "Dress3",
     "src": "images/Dress3/深V換裝4-39.png",
     "hasDescription": true,
