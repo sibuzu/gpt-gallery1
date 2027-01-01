@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b376855-c940-83ee-8bac-0854b97df213",
+  "shareId": "6b376855-c940-83ee-8bac-0854b97df213",
+  "title": "生成服飾圖片拒絕",
+  "category": "Dress3",
+  "basename": "深V三角褲",
+  "taskId": "t_29ff070233604c8da456",
+  "sourceJsonSHA256": "50992f42193e0012a118d762b96d00921ba55b5ef7fda95e20cab028017e97e3",
+  "sourceFetchedAt": "2027-01-01T08:49:02.646184+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000009c491fa8aea31ee57431e42",
+      "messageId": "7a59bfce-61f1-4490-ac63-98c437c7ec5a",
+      "promptMessageId": "09f76920-df76-4cab-8d75-a1caf573f195",
+      "prompt": "@生圖 東方女生，簡單雪紡繡花深V兩截迷你三角短裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b376855-c940-83ee-8bac-0854b97df213/file/file_0000000009c491fa8aea31ee57431e42",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V三角褲-62.png",
+      "sha256": "0fed1eb3104897d6a15fefa5860ab41c0cfffc41fa9c3dfae2bdc67607703e55",
+      "bytes": 1977347,
+      "retrievedAt": "2027-01-01T08:49:03.958873+00:00",
+      "addedAt": "2027-01-01T08:49:46.289244+00:00",
+      "addedOrder": 62,
+      "promptFile": "images/Dress3/深V三角褲-62.md"
+    }
+  ]
+}
