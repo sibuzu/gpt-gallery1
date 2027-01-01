@@ -15259,6 +15259,12 @@
       "source": "import:chatgpt-share-6b37f3b8.json",
       "sha256": "ecab70e647ac29e6e643d3ae38e9e7e27d84fc4ffbc35bf50eccee41060e1e9f"
     },
+    "images/Dress4/Doodle-29.png": {
+      "addedAt": "2027-01-01T19:18:41.844319+00:00",
+      "addedOrder": 1,
+      "source": "import:chatgpt-share-6b37fb98.json",
+      "sha256": "fdb68977f2cee168557120a36f5ae0c0421defdb1469bec05e10f37aea5c0f44"
+    },
     "images/Dress4/光軌跡-01.png": {
       "addedAt": "2026-12-29T16:01:53.551439+00:00",
       "addedOrder": 1,
@@ -16110,6 +16116,12 @@
       "addedOrder": 12,
       "source": "import:chatgpt-share-6b37f94d.json",
       "sha256": "7cb9c1cfbd0b9ad75c62c4ca0e5eb429587acda6afc5e054681d87747df3f664"
+    },
+    "images/Dress4/水彩插畫-13.png": {
+      "addedAt": "2027-01-01T19:18:41.848800+00:00",
+      "addedOrder": 2,
+      "source": "import:chatgpt-share-6b37fb98.json",
+      "sha256": "6eb6e6196a555d3d6bcd440ffeb32fc530032018c4632ff0c0b8d41ba9ecc9da"
     },
     "images/Dress4/雪紡-01.png": {
       "addedAt": "2027-01-01T11:46:45.500049+00:00",

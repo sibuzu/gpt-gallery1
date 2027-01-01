@@ -1,0 +1,68 @@
+{
+  "source": "https://chatgpt.com/share/6b37fb98-9ba4-83ee-9c32-7d8662db4c00",
+  "shareId": "6b37fb98-9ba4-83ee-9c32-7d8662db4c00",
+  "title": "生圖提示詞\n",
+  "category": "Dress4",
+  "basenames": [
+    "Doodle",
+    "水彩插畫"
+  ],
+  "taskId": "t_056c3c536f1f439caaa8",
+  "sourceJsonSHA256": "76a024355d6864eaa9f4fda002e6e85292b8f94eff1c8f672ee5fa3ed0c4c2ed",
+  "sourceFetchedAt": "2027-01-01T19:17:29.164978+00:00",
+  "selection": "explicit selection: generated image 1 to Doodle; generated image 2 to 水彩插畫",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1,
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000014709206859550df0ab96e39",
+      "messageId": "8db59928-4f13-495b-9f4f-9f83e2fdbcc8",
+      "promptMessageId": "ad31d040-7939-4245-85c6-6c8599cf6427",
+      "prompt": "@生圖 兩位氣質溫婉的東方女性在陽光灑落的純白走廊牆邊，一人單手輕撐在對方耳側的牆面上，微微傾身地親吻著對方；靠在牆上的女孩微微仰首、雙手輕抓著對方的手臂。\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。\n\n午後溫暖的自然光透過窗紗灑落，人物面部和服装细节清晰，背景虚化自然",
+      "source": "https://chatgpt.com/backend-anon/share/6b37fb98-9ba4-83ee-9c32-7d8662db4c00/file/file_0000000014709206859550df0ab96e39",
+      "declaredWidth": 1064,
+      "declaredHeight": 1478,
+      "bytes": 2505935,
+      "sha256": "fdb68977f2cee168557120a36f5ae0c0421defdb1469bec05e10f37aea5c0f44",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T19:17:50.015689+00:00",
+      "status": "imported",
+      "basename": "Doodle",
+      "image": "images/Dress4/Doodle-29.png",
+      "promptFile": "images/Dress4/Doodle-29.md",
+      "addedAt": "2027-01-01T19:18:41.844319+00:00",
+      "addedOrder": 1
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000c89092069de5e2134e36509e",
+      "messageId": "a85b13e3-d67b-4e53-9620-7ab008a24e55",
+      "promptMessageId": "847ee3e3-5e47-49dc-985f-51e0f0f77a39",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37fb98-9ba4-83ee-9c32-7d8662db4c00/file/file_00000000c89092069de5e2134e36509e",
+      "declaredWidth": 1064,
+      "declaredHeight": 1478,
+      "bytes": 2822778,
+      "sha256": "6eb6e6196a555d3d6bcd440ffeb32fc530032018c4632ff0c0b8d41ba9ecc9da",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T19:17:49.952634+00:00",
+      "status": "imported",
+      "basename": "水彩插畫",
+      "image": "images/Dress4/水彩插畫-13.png",
+      "promptFile": "images/Dress4/水彩插畫-13.md",
+      "addedAt": "2027-01-01T19:18:41.848800+00:00",
+      "addedOrder": 2
+    }
+  ]
+}

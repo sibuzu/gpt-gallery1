@@ -1,6 +1,26 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/水彩插畫-13.png",
+    "hasDescription": true,
+    "title": "水彩插畫-13",
+    "width": 1064,
+    "height": 1478,
+    "addedAt": "2027-01-01T19:18:41.848800+00:00",
+    "addedOrder": 2
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-29.png",
+    "hasDescription": true,
+    "title": "Doodle-29",
+    "width": 1064,
+    "height": 1478,
+    "addedAt": "2027-01-01T19:18:41.844319+00:00",
+    "addedOrder": 1
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/水彩插畫-12.png",
     "hasDescription": true,
     "title": "水彩插畫-12",
