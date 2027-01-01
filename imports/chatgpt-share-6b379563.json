@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b379563-3aec-83ec-a1f3-11d7d865f0a8",
+  "shareId": "6b379563-3aec-83ec-a1f3-11d7d865f0a8",
+  "title": "雨中街拍生圖",
+  "category": "Dress4",
+  "basename": "雪紡",
+  "taskId": "t_1b90327d33924d68865e",
+  "sourceJsonSHA256": "26377649134123c855e59ec545fa2ab15392a4747398b4f6d401b989fb12e641",
+  "sourceFetchedAt": "2027-01-01T12:00:55.080658+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000faf092118d22ae149c79585c",
+      "messageId": "5c359fcd-c5d2-4bf3-ae2c-55867c6bf153",
+      "promptMessageId": "2ec31b13-a473-46f9-b694-e7d066a87d13",
+      "prompt": "@生圖 直式\n\n20歲左右的日系女性穿著一套米白色、奶油色系的夏季簡單雪紡繡花深V兩截迷你三角短褲，整體風格柔美、輕盈、帶有度假感與夜市街拍氛圍。\n故事場景：\n主角帶著喜悅的表情，很享受在雨中漫步的感覺。撐著一把淡藍色透明的雨傘，邁著小雀躍的步伐，走在飄著細雨的大街上，街景自由設計。\n8K以上超高畫質表現，史詩電影等級攝影，年輕貌美的日系女性，真人寫實的風格，真實的五官與肌膚，身形曼妙婀娜，曲線玲瓏，標準沙漏身材，真人自然比例。",
+      "source": "https://chatgpt.com/backend-anon/share/6b379563-3aec-83ec-a1f3-11d7d865f0a8/file/file_00000000faf092118d22ae149c79585c",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/雪紡-06.png",
+      "promptFile": "images/Dress4/雪紡-06.md",
+      "sha256": "360e50b34f6737f9c825db509094c4e64a838d9c594587a4e94f694138b034ef",
+      "bytes": 2999479,
+      "retrievedAt": "2027-01-01T12:01:19.528529+00:00",
+      "addedAt": "2027-01-01T12:01:56.643918+00:00",
+      "addedOrder": 6
+    }
+  ]
+}

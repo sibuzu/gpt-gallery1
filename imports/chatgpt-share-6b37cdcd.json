@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37cdcd-97b0-83ee-beab-d84dd5256739",
+  "shareId": "6b37cdcd-97b0-83ee-beab-d84dd5256739",
+  "title": "生成綿羊洛麗塔寫真\n",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_59dda7510a644007bc63",
+  "sourceJsonSHA256": "c9e5d9d387422dceb1c21edf5441b0038016d6c2f90e5c4346a842bdcd28109f",
+  "sourceFetchedAt": "2027-01-01T16:02:58.394649+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000042ec91fa9c78586e6d269fc9",
+      "messageId": "1574a366-976d-4261-a1d2-5bb1ae436f7e",
+      "promptMessageId": "bbb21a0b-8d67-477d-bc5c-8b6581aa2171",
+      "prompt": "一位甜美可愛的成年東亞女性，日系真人寫實風格，精緻小巧的五官，白皙透亮的肌膚，粉嫩自然妝容，水潤大眼睛，淡粉色嘴唇，微微甜笑，深黑色及肩短髮，空氣感碎瀏海。\n \n綿羊主題洛麗塔Cosplay服裝，頭戴奶油色螺旋羊角與粉白色毛絨垂耳，薄荷綠蝴蝶結髮飾，金色星星耳環，深棕色金扣頸圈。\n \n雪紡繡花深V兩截迷你三角短褲，迷你綿羊玩偶裝飾，金色星星吊飾，粉綠雙色蝴蝶結，白色毛絨羊尾巴。單腿黑色網襪，棕色皮革腿環，粉色蝴蝶結，深棕色厚底綁帶長靴，奶油白毛絨靴口，薄荷綠厚底鞋底，金色星星裝飾。\n \n身體微微向前傾，一手輕捏羊耳朵，另一手自然放在裙側，單腳站立，另一條腿向後俏皮彎曲，歪頭微笑，直視鏡頭，活潑甜美的姿態。\n \n背景為夢幻英式鄉村花園，盛開的粉紅玫瑰、白色小雛菊、翠綠草地、白色木柵欄、歐式白色小屋、石板小徑，溫暖柔和的自然陽光，唯美光影，淺景深，柔焦背景，奶油色調，馬卡龍配色，童話氛圍。\n \n全身人像攝影，真人寫實，日系甜美寫真，精緻服裝材質，細膩毛絨質感，真實皮膚紋理，高級攝影質感，85mm人像鏡頭，柔和自然光，超高解析度，8K，極致細節，垂直構圖。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37cdcd-97b0-83ee-beab-d84dd5256739/file/file_0000000042ec91fa9c78586e6d269fc9",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "sha256": "02f3ed250eb002fdbf4d77abc7f81fa3e7e842877129d7d5b0481e41c6f1fbcd",
+      "bytes": 2917637,
+      "retrievedAt": "2027-01-01T16:04:12.765107+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-44.png",
+      "addedAt": "2027-01-01T16:04:13.049579+00:00",
+      "addedOrder": 44,
+      "promptFile": "images/Dress3/深V換裝4-44.md"
+    }
+  ]
+}

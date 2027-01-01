@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b3792d4-bcdc-83e8-987b-194ebdea60d2",
+  "shareId": "6b3792d4-bcdc-83e8-987b-194ebdea60d2",
+  "title": "雪紡服飾設計描寫",
+  "category": "Dress4",
+  "basename": "雪紡",
+  "taskId": "t_1690347ff6ba41a79c17",
+  "sourceJsonSHA256": "be0c2f7c98aed2b9ad151f3d4137f3b923eb96c52f62fc0b96794105e5263c4e",
+  "sourceFetchedAt": "2027-01-01T11:50:09.563817+00:00",
+  "selection": "second generated image only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d14892119981c7edfbda2c3d",
+      "messageId": "27670dab-3e8e-435f-90fa-ac855698313c",
+      "promptMessageId": "be820ac2-84fc-4c22-8020-3d41a7b9b04b",
+      "prompt": "主題 雪紡，以下衣服設計都是用 雪紡材質\n\n「聖誕雪夜・和風雪姬」\n聖誕節快到了~\n生成一張最漂亮的聖誕老公公吧!!\n一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，\n身穿融合了聖誕套裝與短裙和服兩種元素的服飾，\n月光皎潔的聖誕雪夜，在巨大的聖誕樹下，手握著禮物等待～\"\n續：\n\"聖誕假期結束，換上淡紫色柔軟布質的睡衣，好好地睡一覺～",
+      "source": "https://chatgpt.com/backend-anon/share/6b3792d4-bcdc-83e8-987b-194ebdea60d2/file/file_00000000d14892119981c7edfbda2c3d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000ff1891fa9a049ddc9b8d884b",
+      "messageId": "b315a60f-6620-424c-aa70-4a9a9769cf6b",
+      "promptMessageId": "be820ac2-84fc-4c22-8020-3d41a7b9b04b",
+      "prompt": "主題 雪紡，以下衣服設計都是用 雪紡材質\n\n「聖誕雪夜・和風雪姬」\n聖誕節快到了~\n生成一張最漂亮的聖誕老公公吧!!\n一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，\n身穿融合了聖誕套裝與短裙和服兩種元素的服飾，\n月光皎潔的聖誕雪夜，在巨大的聖誕樹下，手握著禮物等待～\"\n續：\n\"聖誕假期結束，換上淡紫色柔軟布質的睡衣，好好地睡一覺～",
+      "source": "https://chatgpt.com/backend-anon/share/6b3792d4-bcdc-83e8-987b-194ebdea60d2/file/file_00000000ff1891fa9a049ddc9b8d884b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/雪紡-05.png",
+      "promptFile": "images/Dress4/雪紡-05.md",
+      "sha256": "c8271d7dbb014ad2696b16bb2d0ad49e0fe3bfb48aa003094ebe9f2209a3396d",
+      "bytes": 2938477,
+      "retrievedAt": "2027-01-01T11:50:31.921011+00:00",
+      "addedAt": "2027-01-01T11:51:07.947704+00:00",
+      "addedOrder": 5
+    }
+  ]
+}

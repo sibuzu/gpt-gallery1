@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b37cdf3-e320-83e8-a351-0b9d34118ad3",
+  "shareId": "6b37cdf3-e320-83e8-a351-0b9d34118ad3",
+  "title": "AI重畫\n",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_59dda7510a644007bc63",
+  "sourceJsonSHA256": "fa201029847045bc72d29e1f7c656d68c99d8dc69c2835b37b663b083f371e29",
+  "sourceFetchedAt": "2027-01-01T16:02:58.799216+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e83891faacb1a28ac244b93e",
+      "messageId": "32776feb-1132-4ee3-a70a-a1bf85f69dc1",
+      "promptMessageId": "bbb214a3-dc43-41b2-a00c-a1bbc10aec53",
+      "prompt": "用ai 重畫，不要文字符號和menu ，補到膝蓋以上。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37cdf3-e320-83e8-a351-0b9d34118ad3/file/file_00000000e83891faacb1a28ac244b93e",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_000000007b4091fab01976089702d33d"
+      ],
+      "mimeType": "image/png",
+      "sha256": "b81eb9374b412dd31eba778c283a8b9f078c0c0bc139286b0c6db9890bb8220c",
+      "bytes": 1846481,
+      "retrievedAt": "2027-01-01T16:04:12.088000+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-45.png",
+      "addedAt": "2027-01-01T16:04:13.052826+00:00",
+      "addedOrder": 45,
+      "promptFile": "images/Dress3/深V換裝4-45.md"
+    }
+  ]
+}
