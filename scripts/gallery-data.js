@@ -1,6 +1,26 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/Doodle-28.png",
+    "hasDescription": true,
+    "title": "Doodle-28",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:46:30.811995+00:00",
+    "addedOrder": 28
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-27.png",
+    "hasDescription": true,
+    "title": "Doodle-27",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-01T18:46:30.807684+00:00",
+    "addedOrder": 27
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/Doodle-26.png",
     "hasDescription": true,
     "title": "Doodle-26",

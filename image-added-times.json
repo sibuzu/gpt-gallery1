@@ -15247,6 +15247,18 @@
       "source": "import:chatgpt-share-6b37f0d5.json",
       "sha256": "a097217d5f28a2f971c89ab762a2a7eaeedb0f9b3faf6d63516e7a7a3f25871d"
     },
+    "images/Dress4/Doodle-27.png": {
+      "addedAt": "2027-01-01T18:46:30.807684+00:00",
+      "addedOrder": 27,
+      "source": "import:chatgpt-share-6b37f343.json",
+      "sha256": "44ddf09aec51b9a359a0ec7c29add2bac939c1a75d31bc18ca65168a20057abf"
+    },
+    "images/Dress4/Doodle-28.png": {
+      "addedAt": "2027-01-01T18:46:30.811995+00:00",
+      "addedOrder": 28,
+      "source": "import:chatgpt-share-6b37f3b8.json",
+      "sha256": "ecab70e647ac29e6e643d3ae38e9e7e27d84fc4ffbc35bf50eccee41060e1e9f"
+    },
     "images/Dress4/光軌跡-01.png": {
       "addedAt": "2026-12-29T16:01:53.551439+00:00",
       "addedOrder": 1,
