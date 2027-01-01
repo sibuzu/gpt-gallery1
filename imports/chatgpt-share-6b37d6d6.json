@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b37d6d6-a084-83ee-9166-7ce60b5dc76e",
+  "shareId": "6b37d6d6-a084-83ee-9166-7ce60b5dc76e",
+  "title": "移除黑邊與手機列",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_c948eb17294d4c8c94a9",
+  "sourceJsonSHA256": "97e77f36cd9f8cd34ada984fe58825d4d053024648fdf3017f9c2eb17397eded",
+  "sourceFetchedAt": "2027-01-01T16:41:36.105841+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000007c4921187691f7a3a08f3dd",
+      "messageId": "77f52f63-7a6e-4af3-92b9-fee43736baf1",
+      "promptMessageId": "bbb219a2-ddf0-452a-9935-0ea7910a2210",
+      "prompt": "雪紡繡花深V兩截迷你短裙，remove black margin and mobile bar",
+      "source": "https://chatgpt.com/backend-anon/share/6b37d6d6-a084-83ee-9166-7ce60b5dc76e/file/file_0000000007c4921187691f7a3a08f3dd",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_000000005dc491fa894eb8a118ec3cac"
+      ],
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-48.png",
+      "promptFile": "images/Dress3/深V換裝4-48.md",
+      "mimeType": "image/png",
+      "sha256": "1a57d3a52016cb4841ed16d632c8cbb88b36edf6d43193838bb0774773d29749",
+      "bytes": 2641624,
+      "retrievedAt": "2027-01-01T16:42:54.586860+00:00",
+      "addedAt": "2027-01-01T16:43:45.604502+00:00",
+      "addedOrder": 48
+    }
+  ]
+}
