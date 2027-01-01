@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b37f89a-cbc8-83ee-9989-4f6a353226bf",
+  "shareId": "6b37f89a-cbc8-83ee-9989-4f6a353226bf",
+  "title": "撰寫模特提示詞",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_5685a39b4f204f7c8b33",
+  "sourceJsonSHA256": "9afcd322221f7378e815c32da90376877a8ae67ce23d657e014b4423bca4fa00",
+  "sourceFetchedAt": "2027-01-01T19:07:29.022838+00:00",
+  "selection": "explicit selection: generated image index 2 only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000049c9206bdf31059a9de2055",
+      "messageId": "f47c3e4f-9103-41e8-b599-93adcb938232",
+      "promptMessageId": "d69c43e8-b6c7-4b06-97b0-ed443e2d3e0e",
+      "prompt": "日本20歲年輕模特\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。\n\n人物发型为精致古风高马尾，搭配白色花朵头饰、水晶发簪、流苏耳饰、额间水晶装饰。妆容清透，带有淡粉色眼影、自然腮红和柔和唇色。\n\n场景为大型花園现场，背景有人群和花園但轻微虚化。画面采用近景合照构图，人物面部和服装细节清晰，背景虚化自然。 \n\nknee-up shot，非自拍，手勢任意但不要是 YA。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f89a-cbc8-83ee-9989-4f6a353226bf/file/file_00000000049c9206bdf31059a9de2055",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000006f5892069e43322f8b8315e4",
+      "messageId": "1e08d318-5b35-4d50-99ac-af9033b19383",
+      "promptMessageId": "47035b1d-5b95-49c1-9259-1535c162b5d2",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f89a-cbc8-83ee-9989-4f6a353226bf/file/file_000000006f5892069e43322f8b8315e4",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "bytes": 2712996,
+      "sha256": "f7c09d5f77b46fe31c26fd7e6b702aab18ba3c11bcdf379e07eea6e49495ad47",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T19:07:47.069700+00:00",
+      "status": "imported",
+      "image": "images/Dress4/水彩插畫-11.png",
+      "promptFile": "images/Dress4/水彩插畫-11.md",
+      "addedAt": "2027-01-01T19:08:31.692553+00:00",
+      "addedOrder": 11
+    }
+  ]
+}
