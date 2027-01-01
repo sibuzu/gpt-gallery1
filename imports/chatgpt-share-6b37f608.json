@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b37f608-a118-83ee-a76b-78fc6ca6d205",
+  "shareId": "6b37f608-a118-83ee-a76b-78fc6ca6d205",
+  "title": "聖誕雪夜生圖",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_31bc3a2d1e534ea492c8",
+  "sourceJsonSHA256": "996b908aac5c3ad0f79d77f59135b72326c6da683988f456e742d7db9ca77ada",
+  "sourceFetchedAt": "2027-01-01T18:53:20.086648+00:00",
+  "selection": "explicit selection: generated image index 2 only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000074c092068a99d234f9c633df",
+      "messageId": "820f3176-0eb1-406e-a0cb-1ae80678c658",
+      "promptMessageId": "c22c5d0c-663c-41b2-9d4d-f418b36715b1",
+      "prompt": "@生圖 直式\n\n日本20歲年輕模特\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。\n\n故事場景：\n一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，\n月光皎潔的聖誕雪夜，在巨大的聖誕樹下，手握著禮物等待～\n\n人物面部和服装细节清晰，背景虚化自然。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f608-a118-83ee-a76b-78fc6ca6d205/file/file_0000000074c092068a99d234f9c633df",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000e8b09206b1ac43d0e361277b",
+      "messageId": "5c15729a-f127-47e5-9765-1c2433423c3e",
+      "promptMessageId": "31b1a7b8-e0f5-46ec-abcf-9f770ede9be7",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f608-a118-83ee-a76b-78fc6ca6d205/file/file_00000000e8b09206b1ac43d0e361277b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2892703,
+      "sha256": "35be966b52148f1fe1ec477edc19a14161baec1c752d4b9de857825a60df4f39",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:53:35.613898+00:00",
+      "status": "imported",
+      "image": "images/Dress4/水彩插畫-07.png",
+      "promptFile": "images/Dress4/水彩插畫-07.md",
+      "addedAt": "2027-01-01T18:54:18.909510+00:00",
+      "addedOrder": 7
+    }
+  ]
+}

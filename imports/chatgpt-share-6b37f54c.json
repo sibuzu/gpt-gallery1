@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b37f54c-2dd4-83ee-9fa8-fec272a61fdd",
+  "shareId": "6b37f54c-2dd4-83ee-9fa8-fec272a61fdd",
+  "title": "生成天台霓虹人像\n",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_5d550a5938aa4763a80c",
+  "sourceJsonSHA256": "bf4ef4dce5864761826469623b1bc3451d20786f4a1d560473ec4015d2ca6eff",
+  "sourceFetchedAt": "2027-01-01T18:50:30.108331+00:00",
+  "selection": "explicit selection: generated image index 2 only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008f7c9206bb99006d44a9b133",
+      "messageId": "434aaf40-3dad-4af0-93f1-a25f9eb607d4",
+      "promptMessageId": "b78a2e38-4fc5-4f4d-a361-e27d0765bc46",
+      "prompt": "**@生圖 直式**\\\n\\\n**日本20歲年輕模特**\\\n\\\n**人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。**\\\n\\\n**故事場景：**\\\n**一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，**\\\n背景在傍晚天台上，背對滿天晚霞\\\n\\\n**人物面部和服装细节清晰，背景虚化自然。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f54c-2dd4-83ee-9fa8-fec272a61fdd/file/file_000000008f7c9206bb99006d44a9b133",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000047b09206a0590b45cc605bfa",
+      "messageId": "a61f5baf-b4bc-4f3e-9b09-6665db163639",
+      "promptMessageId": "4f0c336c-63e5-4872-ab8b-e498198809c1",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f54c-2dd4-83ee-9fa8-fec272a61fdd/file/file_0000000047b09206a0590b45cc605bfa",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2722894,
+      "sha256": "433a1a7df7870f816fbb8480b842d65dd3d3ae8ea4f75ef535f7bb98dcdeda26",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:50:44.813418+00:00",
+      "status": "imported",
+      "image": "images/Dress4/水彩插畫-06.png",
+      "promptFile": "images/Dress4/水彩插畫-06.md",
+      "addedAt": "2027-01-01T18:51:27.270291+00:00",
+      "addedOrder": 6
+    }
+  ]
+}

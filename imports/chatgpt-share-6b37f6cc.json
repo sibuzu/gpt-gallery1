@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b37f6cc-8270-83ee-86ee-52fc6d0177ea",
+  "shareId": "6b37f6cc-8270-83ee-86ee-52fc6d0177ea",
+  "title": "生成跨年街景人體藝術\n",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_7d690cf831954d2280ad",
+  "sourceJsonSHA256": "b251ab9fca765c5d2f9f180088635a27d563f4a383dc9ab725ac1ce6053ff218",
+  "sourceFetchedAt": "2027-01-01T18:56:34.754730+00:00",
+  "selection": "explicit selection: generated image index 2 only",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000085709206b03caeb27ee628e3",
+      "messageId": "6a979df7-a70b-479d-b33c-97cdada2288e",
+      "promptMessageId": "cdca3a60-37ab-4540-89d7-48a84691d9a0",
+      "prompt": "**@生圖 直式**\\\n\\\n**日本20歲年輕模特**\\\n\\\n**人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。**\\\n\\\n**故事場景：**\\\n**一名東亞女性，完美身形比例，奶茶色的長髮、精緻的妝容，**\\\n**背景是繁華的街上與101大樓，進行著倒數跨年活動**\\\n\\\n**人物面部和服装细节清晰，背景虚化自然。**",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f6cc-8270-83ee-86ee-52fc6d0177ea/file/file_0000000085709206b03caeb27ee628e3",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000f4c09206a1b92b5891052b3a",
+      "messageId": "289850e4-0023-4a13-a3b9-b55133da6fcd",
+      "promptMessageId": "4f3ba38c-b784-4b66-b765-3f61865a280b",
+      "prompt": "流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風~",
+      "source": "https://chatgpt.com/backend-anon/share/6b37f6cc-8270-83ee-86ee-52fc6d0177ea/file/file_00000000f4c09206a1b92b5891052b3a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2891181,
+      "sha256": "f94488412402a10d546bd59576a17172a51e1e1c87637cc02dcb7936871f1efb",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T18:56:50.034691+00:00",
+      "status": "imported",
+      "image": "images/Dress4/水彩插畫-08.png",
+      "promptFile": "images/Dress4/水彩插畫-08.md",
+      "addedAt": "2027-01-01T18:57:32.992239+00:00",
+      "addedOrder": 8
+    }
+  ]
+}

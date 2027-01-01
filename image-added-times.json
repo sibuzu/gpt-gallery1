@@ -16069,6 +16069,24 @@
       "source": "import:chatgpt-share-6b354f38.json",
       "sha256": "4b96485c6562755171d4aaf484267da9d934847f8bb49dd30b7da0d227a80319"
     },
+    "images/Dress4/水彩插畫-06.png": {
+      "addedAt": "2027-01-01T18:51:27.270291+00:00",
+      "addedOrder": 6,
+      "source": "import:chatgpt-share-6b37f54c.json",
+      "sha256": "433a1a7df7870f816fbb8480b842d65dd3d3ae8ea4f75ef535f7bb98dcdeda26"
+    },
+    "images/Dress4/水彩插畫-07.png": {
+      "addedAt": "2027-01-01T18:54:18.909510+00:00",
+      "addedOrder": 7,
+      "source": "import:chatgpt-share-6b37f608.json",
+      "sha256": "35be966b52148f1fe1ec477edc19a14161baec1c752d4b9de857825a60df4f39"
+    },
+    "images/Dress4/水彩插畫-08.png": {
+      "addedAt": "2027-01-01T18:57:32.992239+00:00",
+      "addedOrder": 8,
+      "source": "import:chatgpt-share-6b37f6cc.json",
+      "sha256": "f94488412402a10d546bd59576a17172a51e1e1c87637cc02dcb7936871f1efb"
+    },
     "images/Dress4/雪紡-01.png": {
       "addedAt": "2027-01-01T11:46:45.500049+00:00",
       "addedOrder": 1,
