@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b375e2e-9354-83ee-bd09-5bef92217c0e",
+  "shareId": "6b375e2e-9354-83ee-bd09-5bef92217c0e",
+  "title": "移除手機黑邊與橫條",
+  "category": "Dress3",
+  "basename": "深V三角褲",
+  "taskId": "t_9ead1d367c264600829e",
+  "sourceJsonSHA256": "e90a115e8b754599e60b670c5d6b69c01b6d8282aae90bf8c79edf7db3a23c84",
+  "sourceFetchedAt": "2027-01-01T08:06:04.993816+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b2a49212829f0ed98fcb8279",
+      "messageId": "4cf47134-4cfe-46b7-8508-dc58a0c87cd2",
+      "promptMessageId": "bbb21cf8-1b20-4a0a-b8b4-cb7a3f6064b4",
+      "prompt": "簡單雪紡繡花深V兩截迷你三角短褲，remove mobile black margin and bar。",
+      "source": "https://chatgpt.com/backend-anon/share/6b375e2e-9354-83ee-bd09-5bef92217c0e/file/file_00000000b2a49212829f0ed98fcb8279",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "promptReferenceFileIds": [
+        "file_00000000420c921185caad0f537d160a"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V三角褲-52.png",
+      "sha256": "3da19bf335635cb9584b9180c76ae37ab09eb70236e37fe40d6ab162f8e2f119",
+      "bytes": 1999495,
+      "retrievedAt": "2027-01-01T08:06:36.369247+00:00",
+      "addedAt": "2027-01-01T08:07:20.314639+00:00",
+      "addedOrder": 52,
+      "promptFile": "images/Dress3/深V三角褲-52.md"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "source": "https://chatgpt.com/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae",
+  "shareId": "6b376070-f99c-83e8-a9ef-6c51d8eb67ae",
+  "title": "雪紡繡花短褲♀♀♀♀",
+  "category": "Dress3",
+  "basename": "深V三角褲",
+  "taskId": "t_96f7f46c4eab4df59f08",
+  "sourceJsonSHA256": "d4aba19a9eeffabe3c494ed08ac88c60306e74f97b2f9fe3597c53e7a38632b5",
+  "sourceFetchedAt": "2027-01-01T08:14:59.293423+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 6,
+  "sourceImageCount": 6,
+  "checkedIndices": [
+    6,
+    5,
+    4
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 2,
+  "duplicateSkipped": 1,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 3,
+  "boundary": {
+    "index": 4,
+    "sha256": "c2026887a9e299b20abc6c99fac0e0f3f19a392d6443e1a27b3c724b8d185afa",
+    "duplicateOf": "images/Dress3/深V三角褲-54.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000003c8091fa913460b1fd057b3b",
+      "messageId": "72d49c30-32e5-4a30-bf72-d0e139c252f2",
+      "promptMessageId": "bbb21584-512e-4a16-8360-ee809931e95c",
+      "prompt": "時裝",
+      "source": "https://chatgpt.com/backend-anon/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae/file/file_000000003c8091fa913460b1fd057b3b",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000d17892119bbd3d6c4d90f503",
+      "messageId": "1ed18be4-a1a5-428d-b2f9-dcfbaa1298e1",
+      "promptMessageId": "bbb21c69-e54a-428f-8144-aab8eb7b4cda",
+      "prompt": "是",
+      "source": "https://chatgpt.com/backend-anon/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae/file/file_00000000d17892119bbd3d6c4d90f503",
+      "declaredWidth": 846,
+      "declaredHeight": 1859,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 3,
+      "fileId": "file_0000000007a89211b7330fe59a4318a6",
+      "messageId": "fbcf4e4b-40df-4223-8a66-46efad5379de",
+      "promptMessageId": "bbb21c69-e54a-428f-8144-aab8eb7b4cda",
+      "prompt": "是",
+      "source": "https://chatgpt.com/backend-anon/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae/file/file_0000000007a89211b7330fe59a4318a6",
+      "declaredWidth": 1146,
+      "declaredHeight": 1372,
+      "status": "assumed_existing_before_boundary"
+    },
+    {
+      "index": 4,
+      "fileId": "file_000000002b8091fa81b7f6447b9f473f",
+      "messageId": "a735c17a-e245-447c-b682-f3129ba1ef23",
+      "promptMessageId": "7f96fa33-f203-456f-9451-e8f920017c16",
+      "prompt": "remove black margin and mobile bar",
+      "source": "https://chatgpt.com/backend-anon/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae/file/file_000000002b8091fa81b7f6447b9f473f",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "status": "duplicate_skipped",
+      "duplicateOf": "images/Dress3/深V三角褲-54.png",
+      "sha256": "c2026887a9e299b20abc6c99fac0e0f3f19a392d6443e1a27b3c724b8d185afa",
+      "bytes": 2291879,
+      "retrievedAt": "2027-01-01T08:15:24.835491+00:00"
+    },
+    {
+      "index": 5,
+      "fileId": "file_00000000893492118ade3204e8569701",
+      "messageId": "c4774444-54c4-4a91-9838-9fc01dff0a33",
+      "promptMessageId": "c0cd6a8d-6b82-4b73-8b2e-51b9c0f0e39c",
+      "prompt": "簡單雪紡繡花深V兩截迷你三角短褲，remove mobile black margin and bar。",
+      "source": "https://chatgpt.com/backend-anon/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae/file/file_00000000893492118ade3204e8569701",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_00000000ce18921187c6a44f31be5d1b"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V三角褲-55.png",
+      "sha256": "e34f6d7908033793307a20aa9cf73b8086097d0285b9ddc394a6b2c650f6e2b0",
+      "bytes": 2456601,
+      "retrievedAt": "2027-01-01T08:15:23.876658+00:00",
+      "addedAt": "2027-01-01T08:16:13.761121+00:00",
+      "addedOrder": 55,
+      "promptFile": "images/Dress3/深V三角褲-55.md"
+    },
+    {
+      "index": 6,
+      "fileId": "file_00000000889892118125141fd09569de",
+      "messageId": "493e949d-03e8-4c5e-8cc3-eb99afc5bc0b",
+      "promptMessageId": "6ada9c72-de50-4c89-9cde-96a5475c0058",
+      "prompt": "簡單雪紡繡花深V兩截迷你三角短褲",
+      "source": "https://chatgpt.com/backend-anon/share/6b376070-f99c-83e8-a9ef-6c51d8eb67ae/file/file_00000000889892118125141fd09569de",
+      "declaredWidth": 1086,
+      "declaredHeight": 1448,
+      "promptReferenceFileIds": [
+        "file_0000000056b491fabec9a4a0496a0982"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V三角褲-56.png",
+      "sha256": "257eeb2ec59cfaaeeb2f2212b59961d500107e990a735d70cd0068135b471df1",
+      "bytes": 2129943,
+      "retrievedAt": "2027-01-01T08:15:22.690872+00:00",
+      "addedAt": "2027-01-01T08:16:13.764067+00:00",
+      "addedOrder": 56,
+      "promptFile": "images/Dress3/深V三角褲-56.md"
+    }
+  ]
+}
