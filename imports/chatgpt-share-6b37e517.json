@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37e517-3e50-83ee-913b-35d76bdfc399",
+  "shareId": "6b37e517-3e50-83ee-913b-35d76bdfc399",
+  "title": "描寫霓虹塗鴉模特",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_e8a54fc2ed114c88a2f9",
+  "sourceJsonSHA256": "fe2f51c7159f1f343cd93bbeedf29b4744289583a425a0547e1391ecf863dd18",
+  "sourceFetchedAt": "2027-01-01T17:43:07.271121+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000009b289206aefc884ac4e9d770",
+      "messageId": "9c5ad2e0-dd95-41a1-9f1b-1cc741cb0dee",
+      "promptMessageId": "bbb21592-979e-49db-a476-328bf52eabc2",
+      "prompt": "日本20歲年輕模特\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，让人物看起来像穿着由霓虹线条构成的 cosplay outfit，避免呈现为真实布料服装。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37e517-3e50-83ee-913b-35d76bdfc399/file/file_000000009b289206aefc884ac4e9d770",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "mimeType": "image/png",
+      "sha256": "89d0345dfe95dec057d834f6c585d38ba98bbfc4982cac118b8e06b8d7306b36",
+      "bytes": 2391543,
+      "retrievedAt": "2027-01-01T17:43:31.496045+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-02.png",
+      "promptFile": "images/Dress4/Doodle-02.md",
+      "addedAt": "2027-01-01T17:44:17.842172+00:00",
+      "addedOrder": 2
+    }
+  ]
+}

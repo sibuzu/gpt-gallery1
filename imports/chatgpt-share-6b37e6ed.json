@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37e6ed-4e2c-83ee-a680-301b92e357d3",
+  "shareId": "6b37e6ed-4e2c-83ee-a680-301b92e357d3",
+  "title": "日本模特踢腿服装描述",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_22ff2a0de5894cb29179",
+  "sourceJsonSHA256": "ddd1f5bed6eeef527c55b411ea9935ed4674b651a42654ed05d7c503f4ad0184",
+  "sourceFetchedAt": "2027-01-01T17:50:57.641658+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000036fc9211b8559734a6b808e4",
+      "messageId": "0c9ac836-2e41-4d1c-a4ed-775b49af4578",
+      "promptMessageId": "5d14fb09-7063-4b24-aea3-4c777f58166d",
+      "prompt": "日本20歲年輕模特 踢腿\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37e6ed-4e2c-83ee-a680-301b92e357d3/file/file_0000000036fc9211b8559734a6b808e4",
+      "declaredWidth": 1199,
+      "declaredHeight": 1312,
+      "bytes": 2076930,
+      "sha256": "6f0eed42b35f5f083d666e1f1f67bbc6aee80983aa8b3fbd2a586d8cc71b1c93",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-01T17:51:20.374816+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-15.png",
+      "promptFile": "images/Dress4/Doodle-15.md",
+      "addedAt": "2027-01-01T17:51:59.422151+00:00",
+      "addedOrder": 15
+    }
+  ]
+}

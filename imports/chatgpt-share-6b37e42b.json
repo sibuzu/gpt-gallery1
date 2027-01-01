@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37e42b-c7bc-83ee-a140-dd3c513bfa3e",
+  "shareId": "6b37e42b-c7bc-83ee-a140-dd3c513bfa3e",
+  "title": "生成写实自拍合照\n",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_02ab87e24ae246deb50a",
+  "sourceJsonSHA256": "21b1674f99b9d33d3a361ac8fe4646f1839776dc60780af92fe31b1be61e99c3",
+  "sourceFetchedAt": "2027-01-01T17:38:39.487033+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000044b89211bcf41cc4381c4894",
+      "messageId": "bf1d6947-6f53-4b1b-810b-cddfa5d0961b",
+      "promptMessageId": "bbb21b9e-9f25-4992-abf3-1755563ffe92",
+      "prompt": "生成一张写实感合照，9:16构图，真实手机摄影质感。\n\n画面中是一位20岁成年东方女性模特，站在室内展会现场，靠近镜头自然拍照。人物妆造精致，五官清秀，皮肤清透，眼神自然看向镜头，整体气质甜美。\n\n人物姿态自然端正，身体略微前倾，肩颈柔和舒展，腰部自然收束，整体体态呈现成熟柔美的女性S型曲线。人物体态为成熟丰腴型，肩部圆润柔和，胸部饱满自然，腰线清晰但不过度纤细，臀腿曲线圆润匀称，大腿与手臂带有柔软健康的肉感，整体呈现温柔、甜美、丰腴、优雅的女性美。\n\n人物服装为“霓虹手绘线条构成的艺术涂鸦”，笔触故意粗糙随意，带明显蜡笔与 marker 手绘质感。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，让人物看起来像穿着由霓虹线条构成的 cosplay outfit，避免呈现为真实布料服装。整体偏日本互联网自拍文化中的 playful sticker aesthetic，避免直白裸露风格。\n\n人物发型为精致古风高马尾，搭配白色花朵头饰、水晶发簪、流苏耳饰、额间水晶装饰。妆容清透，带有淡粉色眼影、自然腮红和柔和唇色。\n\n场景为大型室内展会现场，背景有人群和展台但轻微虚化，顶部有真实展馆灯光。画面采用近景合照构图，人物面部和服装细节清晰，背景虚化自然，有真实手机自拍感。\n\n整体风格：写实、清透、明亮、梦幻。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37e42b-c7bc-83ee-a140-dd3c513bfa3e/file/file_0000000044b89211bcf41cc4381c4894",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-01.png",
+      "promptFile": "images/Dress4/Doodle-01.md",
+      "sha256": "b3d0f03e485cb8f4d55d115ed59c544ddfc047cb4714024dad660eeee316abbc",
+      "bytes": 2336984,
+      "retrievedAt": "2027-01-01T17:39:05.588858+00:00",
+      "addedAt": "2027-01-01T17:39:43.615856+00:00",
+      "addedOrder": 1
+    }
+  ]
+}

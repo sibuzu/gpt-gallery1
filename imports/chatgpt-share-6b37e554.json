@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b37e554-b9b4-83ee-a69c-6da195e649bc",
+  "shareId": "6b37e554-b9b4-83ee-a69c-6da195e649bc",
+  "title": "圖片生成拒絕\n",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_e8a54fc2ed114c88a2f9",
+  "sourceJsonSHA256": "d32594935a720d78803388774c69632016035ed9abe89b024966307d86240f0f",
+  "sourceFetchedAt": "2027-01-01T17:43:07.616441+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000098bc9206aec33cb5ecd20069",
+      "messageId": "7cbfcd89-593e-484b-8b75-2d5ebc55261e",
+      "promptMessageId": "bbb21005-6bca-4f8b-901f-f535bcfdf080",
+      "prompt": "日本20歲年輕模特 側躺\n人物服装为“霓虹手绘线条构成的艺术涂鸦”。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓",
+      "source": "https://chatgpt.com/backend-anon/share/6b37e554-b9b4-83ee-a69c-6da195e649bc/file/file_0000000098bc9206aec33cb5ecd20069",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "mimeType": "image/png",
+      "sha256": "5d7b61dbf19490af5c88b82b857ac9635238fd43ff69d7bc21e6596ee7d571b3",
+      "bytes": 2053342,
+      "retrievedAt": "2027-01-01T17:43:32.211390+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-08.png",
+      "promptFile": "images/Dress4/Doodle-08.md",
+      "addedAt": "2027-01-01T17:44:17.863403+00:00",
+      "addedOrder": 8
+    }
+  ]
+}
