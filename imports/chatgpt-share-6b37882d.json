@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b37882d-20ec-83ec-ab0f-d93cfd210fd6",
+  "shareId": "6b37882d-20ec-83ec-ab0f-d93cfd210fd6",
+  "title": "人像風格設計\n",
+  "category": "Dress4",
+  "basename": "光軌跡",
+  "taskId": "t_8283be57096f4e818caf",
+  "sourceJsonSHA256": "b8dfafcfb48944fe1718a8f1e3b4e99b630f8a31625620fcfa60647e83f2787b",
+  "sourceFetchedAt": "2027-01-01T11:05:39.101503+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000710c91fab733a7b165282dad",
+      "messageId": "e94afb1d-9501-42c8-b8f5-c49d2cde277f",
+      "promptMessageId": "68c0ce3f-6036-4934-8659-bf5ddd89aae9",
+      "prompt": "最左邊另一桌的三人去除。 共有7人\n\n真實日系時尚人像攝影風格，高解析度質感，當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：人物肖像，每人之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白，整體氛圍前衛、神祕且具超現實數位解構張力。\n\n下方 加上 「新年 好永遠 快樂」賀詞，由唯一一條完整連續的金色光軌構成，所有字母、數字與收筆光尾皆屬於同一條不可分割的連續光軌。",
+      "source": "https://chatgpt.com/backend-anon/share/6b37882d-20ec-83ec-ab0f-d93cfd210fd6/file/file_00000000710c91fab733a7b165282dad",
+      "declaredWidth": 1448,
+      "declaredHeight": 1086,
+      "promptReferenceFileIds": [
+        "file_00000000771491fa9d796ebbe0c2f904"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress4/光軌跡-29.png",
+      "promptFile": "images/Dress4/光軌跡-29.md",
+      "sha256": "b398be453b24bb0f4e837485670e727fe0545550763b26aef43622cc9ddabf13",
+      "bytes": 3443471,
+      "retrievedAt": "2027-01-01T11:06:03.287446+00:00",
+      "addedAt": "2027-01-01T11:06:40.192907+00:00",
+      "addedOrder": 29
+    }
+  ]
+}

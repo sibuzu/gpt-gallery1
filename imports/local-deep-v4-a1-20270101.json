@@ -1,0 +1,21 @@
+{
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_5871db9f5ce04cf1ba3b",
+  "imported": 1,
+  "images": [
+    {
+      "source": "C:\\Users\\jack\\Downloads\\a1.webp",
+      "declaredWidth": 2048,
+      "declaredHeight": 1365,
+      "mimeType": "image/webp",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-40.webp",
+      "sha256": "627714cf797bf4481c1473fd84ce01a673e839442b336adaedbd7f790c025f1b",
+      "bytes": 172860,
+      "retrievedAt": "2027-01-01T11:28:21.006805+00:00",
+      "addedAt": "2027-01-01T11:33:22.284255+00:00",
+      "addedOrder": 40
+    }
+  ]
+}

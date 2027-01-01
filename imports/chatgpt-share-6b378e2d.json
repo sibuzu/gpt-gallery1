@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b378e2d-2650-83e8-b486-9c68b2543a92",
+  "shareId": "6b378e2d-2650-83e8-b486-9c68b2543a92",
+  "title": "雪紡短褲介紹",
+  "category": "Dress3",
+  "basename": "深V換裝4",
+  "taskId": "t_5871db9f5ce04cf1ba3b",
+  "sourceJsonSHA256": "3d5dc8a3e60ffdbff7ecb2685ac12799ee637d2d02bfa8adee7b5b60e4f47bdc",
+  "sourceFetchedAt": "2027-01-01T11:32:03.413270+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including uncommitted and earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000048189211bb863584732561b2",
+      "messageId": "80c471a4-eff6-4ef1-99ac-86cf3c5bf610",
+      "promptMessageId": "a96fcdd0-eb43-4c83-8336-1e5719edb9d4",
+      "prompt": "簡單雪紡繡花深V兩截迷你三角短褲",
+      "source": "https://chatgpt.com/backend-anon/share/6b378e2d-2650-83e8-b486-9c68b2543a92/file/file_0000000048189211bb863584732561b2",
+      "declaredWidth": 1536,
+      "declaredHeight": 1024,
+      "promptReferenceFileIds": [
+        "file_00000000d738921184a3c64625536404"
+      ],
+      "mimeType": "image/png",
+      "status": "imported",
+      "image": "images/Dress3/深V換裝4-42.png",
+      "sha256": "f10471413e5611ace5743592d7adfdab283d5031db43d68de34877f70a77d17e",
+      "bytes": 1946808,
+      "retrievedAt": "2027-01-01T11:32:33.566305+00:00",
+      "addedAt": "2027-01-01T11:33:22.289670+00:00",
+      "addedOrder": 42,
+      "promptFile": "images/Dress3/深V換裝4-42.md"
+    }
+  ]
+}

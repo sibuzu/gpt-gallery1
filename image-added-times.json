@@ -13951,6 +13951,24 @@
       "source": "import:chatgpt-share-6b37196e.json",
       "sha256": "e34ab41f199014afedd16cbfe34111b86c4e087c09b10e636df0a317666a1590"
     },
+    "images/Dress3/深V換裝4-40.webp": {
+      "addedAt": "2027-01-01T11:33:22.284255+00:00",
+      "addedOrder": 40,
+      "source": "import:local-deep-v4-a1-20270101.json",
+      "sha256": "627714cf797bf4481c1473fd84ce01a673e839442b336adaedbd7f790c025f1b"
+    },
+    "images/Dress3/深V換裝4-41.png": {
+      "addedAt": "2027-01-01T11:33:22.286113+00:00",
+      "addedOrder": 41,
+      "source": "import:chatgpt-share-6b378e18.json",
+      "sha256": "330075193b331c46920b753e0850667223cdf47261f4f017d056f1825bf4d510"
+    },
+    "images/Dress3/深V換裝4-42.png": {
+      "addedAt": "2027-01-01T11:33:22.289670+00:00",
+      "addedOrder": 42,
+      "source": "import:chatgpt-share-6b378e2d.json",
+      "sha256": "f10471413e5611ace5743592d7adfdab283d5031db43d68de34877f70a77d17e"
+    },
     "images/Dress3/深V旗袍-01.png": {
       "addedAt": "2026-12-07T06:13:26.025234+00:00",
       "addedOrder": 1,
@@ -15180,6 +15198,12 @@
       "addedOrder": 28,
       "source": "import:chatgpt-share-6b371dcd.json",
       "sha256": "d435e911cc01a297908d988a3a015a8865084fc619373f4fbbba86eaf0fd941f"
+    },
+    "images/Dress4/光軌跡-29.png": {
+      "addedAt": "2027-01-01T11:06:40.192907+00:00",
+      "addedOrder": 29,
+      "source": "import:chatgpt-share-6b37882d.json",
+      "sha256": "b398be453b24bb0f4e837485670e727fe0545550763b26aef43622cc9ddabf13"
     },
     "images/Dress4/兩人世界-01.png": {
       "addedAt": "2026-12-30T05:00:36.254483+00:00",

@@ -1,6 +1,46 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-42.png",
+    "hasDescription": true,
+    "title": "深V換裝4-42",
+    "width": 1536,
+    "height": 1024,
+    "addedAt": "2027-01-01T11:33:22.289670+00:00",
+    "addedOrder": 42
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-41.png",
+    "hasDescription": true,
+    "title": "深V換裝4-41",
+    "width": 1536,
+    "height": 1024,
+    "addedAt": "2027-01-01T11:33:22.286113+00:00",
+    "addedOrder": 41
+  },
+  {
+    "category": "Dress3",
+    "src": "images/Dress3/深V換裝4-40.webp",
+    "hasDescription": false,
+    "title": "深V換裝4-40",
+    "width": 2048,
+    "height": 1365,
+    "addedAt": "2027-01-01T11:33:22.284255+00:00",
+    "addedOrder": 40
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/光軌跡-29.png",
+    "hasDescription": true,
+    "title": "光軌跡-29",
+    "width": 1448,
+    "height": 1086,
+    "addedAt": "2027-01-01T11:06:40.192907+00:00",
+    "addedOrder": 29
+  },
+  {
+    "category": "Dress3",
     "src": "images/Dress3/深V三角褲-62.png",
     "hasDescription": true,
     "title": "深V三角褲-62",
