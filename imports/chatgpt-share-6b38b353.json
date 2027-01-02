@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38b353-ff18-83ee-b888-e3fd5076252e",
+  "shareId": "6b38b353-ff18-83ee-b888-e3fd5076252e",
+  "title": "秋季東京街拍描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_242e7c806f78422caed7",
+  "sourceJsonSHA256": "947032d6e4daf3bc248a6a34821fc3b4d17fe02ec1904d8b6d8a5e7d2dcefe4e",
+  "sourceFetchedAt": "2027-01-02T08:22:17.291344+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000078189211be3110e0f58a368f",
+      "messageId": "690110e7-fe14-4555-a1c3-91e021b093cc",
+      "promptMessageId": "777324c9-2e3b-4e06-af1c-7db694bbeee8",
+      "prompt": "秋季東京街頭直幅街拍，柔和逆光、淺景深與薄霧感。年輕東亞女性長髮飄逸、神情微驚，身穿簡單雪紡繡花深V兩截迷你三角短褲，前傾伸手抓取前景失焦飄飛的紅黑格紋流蘇圍巾。背景為金黃銀杏落葉、模糊行人與東京鐵塔。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38b353-ff18-83ee-b888-e3fd5076252e/file/file_0000000078189211be3110e0f58a368f",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "cacc7e1b9e3a6d01994645ebdba51a2093eaad378030db02e7c5737ac4b0c7d2",
+      "bytes": 2166752,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:22:21.081887+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-41.png",
+      "addedAt": "2027-01-02T08:22:21.103314+00:00",
+      "addedOrder": 41,
+      "promptFile": "images/Dress4/深V服裝2-41.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38b387-3ac0-83e8-aa0a-c442c51e6adc",
+  "shareId": "6b38b387-3ac0-83e8-aa0a-c442c51e6adc",
+  "title": "彩虹噴泉人像描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_242e7c806f78422caed7",
+  "sourceJsonSHA256": "2a5a381971de5f64d5ba2e41de6ea14e12b74b2da379ca21717c76b969b59fb3",
+  "sourceFetchedAt": "2027-01-02T08:22:17.501378+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000000ae4921193551f020f94b917",
+      "messageId": "570070be-d0df-4dee-afb9-ee4469e1671b",
+      "promptMessageId": "15c0d117-7347-4203-9aaf-a52479fde68d",
+      "prompt": "直式寫實人像，20歲甜美東方女性，胸部圓潤，身穿微濕的白底彩虹漸層雪紡深V兩截迷你三角短褲，濕髮飄散。她低頭微笑、雙臂張開，赤腳在彩虹噴泉水池中旋轉起舞並濺起水花，背景為高聳彩虹水柱與陽光綠樹，水面映照彩色倒影，逆光夢幻，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38b387-3ac0-83e8-aa0a-c442c51e6adc/file/file_000000000ae4921193551f020f94b917",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "c50a1d1056442f39a93c0f9a21605c2017aaa1dddc936214cf21a4928b6ff5b8",
+      "bytes": 2931737,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:22:24.701787+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-45.png",
+      "addedAt": "2027-01-02T08:22:24.715322+00:00",
+      "addedOrder": 45,
+      "promptFile": "images/Dress4/深V服裝2-45.md"
+    }
+  ]
+}

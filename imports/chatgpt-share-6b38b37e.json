@@ -1,0 +1,63 @@
+{
+  "source": "https://chatgpt.com/share/6b38b37e-e5ac-83ee-9929-09b62d79ee99",
+  "shareId": "6b38b37e-e5ac-83ee-9929-09b62d79ee99",
+  "title": "奇幻人物圖像描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_242e7c806f78422caed7",
+  "sourceJsonSHA256": "dc8e795220abf67c23b5aca70933f996fe2f427939b413925e3456a09432e425",
+  "sourceFetchedAt": "2027-01-02T08:22:17.531383+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001ae49230ba7c0bfd4c5f1ace",
+      "messageId": "6a37e21f-7076-4588-ac5d-90e1edb0346a",
+      "promptMessageId": "61645a7b-1325-44ba-b42f-09d124d66d07",
+      "prompt": "直式 9:16，半寫實奇幻風。20歲東方甜美女性，蓬鬆翠綠短捲髮，胸部圓潤，身穿墨綠金邊雪紡深V兩截上衣與迷你三角短褲，薄紗衣袂隨風輕揚。她倚靠在傾斜的華麗金雕翡翠寶石相框內，雙手扶框，眼神微揚。背景為廢墟古城、漂浮碎石與盤旋的翠綠能量光帶，電影感光影，畫面精緻清晰。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38b37e-e5ac-83ee-9929-09b62d79ee99/file/file_000000001ae49230ba7c0bfd4c5f1ace",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "7fec781062ea1ceb054e67726ec9fb0c2a32814b712898e93aa903b8747ba47f",
+      "bytes": 3028789,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:22:23.751764+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-43.png",
+      "addedAt": "2027-01-02T08:22:23.764043+00:00",
+      "addedOrder": 43,
+      "promptFile": "images/Dress4/深V服裝2-43.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000006fd49211957447746736ba84",
+      "messageId": "7687537f-3c65-4b13-bccd-56b2a16be191",
+      "promptMessageId": "61645a7b-1325-44ba-b42f-09d124d66d07",
+      "prompt": "直式 9:16，半寫實奇幻風。20歲東方甜美女性，蓬鬆翠綠短捲髮，胸部圓潤，身穿墨綠金邊雪紡深V兩截上衣與迷你三角短褲，薄紗衣袂隨風輕揚。她倚靠在傾斜的華麗金雕翡翠寶石相框內，雙手扶框，眼神微揚。背景為廢墟古城、漂浮碎石與盤旋的翠綠能量光帶，電影感光影，畫面精緻清晰。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38b37e-e5ac-83ee-9929-09b62d79ee99/file/file_000000006fd49211957447746736ba84",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "ae2db56988e1197306eb9264b037194c0feef35b5e40df62644f107978764457",
+      "bytes": 2687610,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:22:22.711807+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-44.png",
+      "addedAt": "2027-01-02T08:22:23.764055+00:00",
+      "addedOrder": 44,
+      "promptFile": "images/Dress4/深V服裝2-44.md"
+    }
+  ]
+}
