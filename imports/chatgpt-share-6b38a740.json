@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a740-4a04-83ec-b502-ed7163803769",
+  "shareId": "6b38a740-4a04-83ec-b502-ed7163803769",
+  "title": "健身人像生成限制",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_36c83d55559f49ada57d",
+  "sourceJsonSHA256": "16c5ccc0f813526f0ded486afaf752a96674a2203f4302a5098273ab51f843c7",
+  "sourceFetchedAt": "2027-01-02T07:34:07.234639+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f5f49211865599e8b0189d61",
+      "messageId": "2b5c1e07-9beb-4d6b-a594-5f3d8a09270b",
+      "promptMessageId": "bbb21641-e9f5-4d3d-933e-d5ba1897c07c",
+      "prompt": "直式人像攝影，20歲東方女性，長捲棕髮配瀏海與十字耳環，胸部圓潤，輕笑直視鏡頭。她倚靠黑色多孔深蹲架，雙手在左手腕纏繞白色運動繃帶。人物服裝是霓虹手绘线条构成的艺术涂鸦。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，人物面部和服装细节清晰，人物面部和服装细节清晰，让人物看起来像穿着由霓虹线条构成的 cosplay outfit，避免呈现为真实布料服装。背景虚化自然。日光健身房場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a740-4a04-83ec-b502-ed7163803769/file/file_00000000f5f49211865599e8b0189d61",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "52f77861ff2cec5ed3cb52c6a8d3e7911667ce78ff406d09af296bcf85899511",
+      "bytes": 2390078,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:34:13.055372+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-32.png",
+      "addedAt": "2027-01-02T07:34:13.077300+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress4/Doodle-32.md"
+    }
+  ]
+}

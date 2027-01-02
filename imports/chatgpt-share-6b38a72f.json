@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a72f-a2a4-83ec-a490-d5faae779a84",
+  "shareId": "6b38a72f-a2a4-83ec-a490-d5faae779a84",
+  "title": "生成咖啡廳人物圖\n",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_36c83d55559f49ada57d",
+  "sourceJsonSHA256": "8188eb6f9a1bb90e69fd1b36b9010ade93c1e5c765fab1fa8ecd549a71bb6930",
+  "sourceFetchedAt": "2027-01-02T07:34:07.234639+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000024cc92118a3ac6fc6cb1996b",
+      "messageId": "5e4db889-8632-4513-ab30-b12f124d8b77",
+      "promptMessageId": "bbb21788-44a2-481f-a818-fa505e3333f4",
+      "prompt": "直式構圖，20歲東方女性，粉紅漸層髮尾長金髮，粉紅色眼眸，臉頰微紅、微笑直視鏡頭，胸部圓潤。她微微前傾於木質吧檯，雙手遞出愛心拉花拿鐵。頭戴白色蕾絲髮飾，人物服裝是霓虹手绘线条构成的艺术涂鸦，勾勒女僕裝輪廓。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，人物面部和服装细节清晰，背景虚化自然。背景為溫暖陽光灑落的咖啡廳室內。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a72f-a2a4-83ec-a490-d5faae779a84/file/file_0000000024cc92118a3ac6fc6cb1996b",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "dfcc00767b9205aa65bd64a91f06aa5bb2d12baecf1e4a115b7f5c603d27a10c",
+      "bytes": 2372993,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:34:11.255880+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-30.png",
+      "addedAt": "2027-01-02T07:34:11.274331+00:00",
+      "addedOrder": 30,
+      "promptFile": "images/Dress4/Doodle-30.md"
+    }
+  ]
+}

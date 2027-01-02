@@ -15355,6 +15355,24 @@
       "source": "import:chatgpt-share-6b37fb98.json",
       "sha256": "fdb68977f2cee168557120a36f5ae0c0421defdb1469bec05e10f37aea5c0f44"
     },
+    "images/Dress4/Doodle-30.png": {
+      "addedAt": "2027-01-02T07:34:11.274331+00:00",
+      "addedOrder": 30,
+      "source": "import:chatgpt-share-6b38a72f.json",
+      "sha256": "dfcc00767b9205aa65bd64a91f06aa5bb2d12baecf1e4a115b7f5c603d27a10c"
+    },
+    "images/Dress4/Doodle-31.png": {
+      "addedAt": "2027-01-02T07:34:12.198431+00:00",
+      "addedOrder": 31,
+      "source": "import:chatgpt-share-6b38a737.json",
+      "sha256": "6743001ee8cbe6d97ecbe6b238430bbfd058796ae8744ef251207edd8770c6c3"
+    },
+    "images/Dress4/Doodle-32.png": {
+      "addedAt": "2027-01-02T07:34:13.077300+00:00",
+      "addedOrder": 32,
+      "source": "import:chatgpt-share-6b38a740.json",
+      "sha256": "52f77861ff2cec5ed3cb52c6a8d3e7911667ce78ff406d09af296bcf85899511"
+    },
     "images/Dress4/光軌跡-01.png": {
       "addedAt": "2026-12-29T16:01:53.551439+00:00",
       "addedOrder": 1,

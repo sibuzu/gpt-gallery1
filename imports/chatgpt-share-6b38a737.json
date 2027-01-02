@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a737-a99c-83ec-80f8-3f6fdb93a8ae",
+  "shareId": "6b38a737-a99c-83ec-80f8-3f6fdb93a8ae",
+  "title": "創作霓虹武士形象",
+  "category": "Dress4",
+  "basename": "Doodle",
+  "taskId": "t_36c83d55559f49ada57d",
+  "sourceJsonSHA256": "01f06741e73087b297ffde17a5a5919b8eff71b86a4cc6d6020abf9e0c38a0c1",
+  "sourceFetchedAt": "2027-01-02T07:34:07.264634+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000398491fa91d0b9eb7e5cecbe",
+      "messageId": "2bbfb732-e88d-44bd-b787-32fe7c0c2462",
+      "promptMessageId": "bbb21a38-a12c-4553-96f6-048f04567430",
+      "prompt": "直式構圖，20歲東方女性，胸部圓潤，長棕髮向右飄揚，戴金色花飾貓耳頭飾、金屬護腕與金色綁帶涼鞋，眼神銳利直視鏡頭，採低姿弓步雙手握武士刀斜揮身前。人物服裝是霓虹手绘线条构成的艺术涂鸦，呈現飄逸裙擺與腰飾輪廓；画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，人物面部和服装细节清晰，背景虚化自然。背景為宏偉玻璃拱頂溫室大廳與反光地板，左側石柱上坐著繫領結的長毛貓，自然逆光通透",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a737-a99c-83ec-80f8-3f6fdb93a8ae/file/file_00000000398491fa91d0b9eb7e5cecbe",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "6743001ee8cbe6d97ecbe6b238430bbfd058796ae8744ef251207edd8770c6c3",
+      "bytes": 2831135,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:34:12.175614+00:00",
+      "status": "imported",
+      "image": "images/Dress4/Doodle-31.png",
+      "addedAt": "2027-01-02T07:34:12.198431+00:00",
+      "addedOrder": 31,
+      "promptFile": "images/Dress4/Doodle-31.md"
+    }
+  ]
+}

@@ -1,6 +1,36 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/Doodle-32.png",
+    "hasDescription": true,
+    "title": "Doodle-32",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-02T07:34:13.077300+00:00",
+    "addedOrder": 32
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-31.png",
+    "hasDescription": true,
+    "title": "Doodle-31",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-02T07:34:12.198431+00:00",
+    "addedOrder": 31
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/Doodle-30.png",
+    "hasDescription": true,
+    "title": "Doodle-30",
+    "width": 1024,
+    "height": 1536,
+    "addedAt": "2027-01-02T07:34:11.274331+00:00",
+    "addedOrder": 30
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/深V服裝2-33.png",
     "hasDescription": true,
     "title": "深V服裝2-33",
