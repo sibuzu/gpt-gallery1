@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b3903d7-fc60-83ec-ae02-7092b2fec0da",
+  "shareId": "6b3903d7-fc60-83ec-ae02-7092b2fec0da",
+  "title": "復古棚拍提示描述",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_f013846bd45f43b5b128",
+  "sourceJsonSHA256": "5671bdff2552395c65ba14314584476ad7dd0023a54cbc28d9224a0a264762e0",
+  "sourceFetchedAt": "2027-01-02T14:05:05.686904+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000002b3c9211b889de2d259c3c1e",
+      "messageId": "1f6b842d-1eb7-437f-b576-adf580d36fe5",
+      "promptMessageId": "535690f3-031b-4e54-ad16-0cbab9a192a6",
+      "prompt": "橫式廣角全身攝影，無上下黑邊，9位20歲東方甜美女性在復古繽紛攝影棚內合影。全員擁有細膩五官、甜美笑容、圓潤胸型與修長雙腿，保留超寫實真人肌膚質感、細微毛孔與自然光澤；均穿著輕透雪紡深V兩截式上衣與迷你三角短褲，各具復古色彩印花，搭配高跟鞋。人物由左至右分層站位與跪姿：最左後排站立，長髮紮起配粉白髮帶，綠上衣配黃短褲，微側身望鏡頭，右手向左平伸托掌；左前站立，深棕捲髮配深藍圓點髮帶，藍格紋上衣配亮粉短褲與金色高跟鞋，雙腿開立頂臀向右，右手屈肘向左舉起托掌、左手叉腰；中左後排站立，包頭配深藍圓點髮帶，黃上衣配紅短褲，右手向左屈肘托掌；正中後排站立，長捲髮配白髮帶，珊瑚粉上衣配深藍短褲與深色高跟鞋，併腿直立，雙手置於腰後；中右後排站立，金棕髮紮起配紅蝴蝶結髮帶，丹寧藍上衣配深藍短褲，身體微傾，左手舉至臉旁托掌；右前站立，中長棕髮配深色髮帶，紅白圓點上衣配紫短褲與紅高跟鞋，翹臀向前俯身，右手撐大腿、左手向右上方屈肘托掌；最右後排站立，棕髮瀏海紮起，黑白條紋上衣配深藍短褲與深藍高跟鞋，跨步微向左傾，左手於頭旁屈肘托掌；左前跪地，棕色馬尾配瀏海，紅黑白格紋上衣配深藍短褲與紅高跟鞋，雙膝朝左跪地並扭腰看鏡頭，右手向左平伸托掌、左手叉腰；右前跪地，深棕長髮配白蝴蝶結髮帶，深藍白點上衣配紅短褲與紅高跟鞋，雙膝朝右跪地、上身轉正，右手叉腰、左手向右屈肘向上托掌。背景為黃紫綠幾何吊頂配白燈格與拋光木地板；左側木牆與彩架、彩格吧台配黃色高腳椅；後牆左紅右藍灰橘圓點；右側紅牆嵌藍光鞋櫃陳列高跟鞋。明亮均勻棚拍光線，全景清晰對焦。",
+      "source": "https://chatgpt.com/backend-anon/share/6b3903d7-fc60-83ec-ae02-7092b2fec0da/file/file_000000002b3c9211b889de2d259c3c1e",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000060109211b940b91db7b13038"
+      ],
+      "sha256": "8e153293599f04d95100bd7f9c4934aac5f16ee308de49db551ccfd16883673c",
+      "bytes": 2572892,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T14:05:09.982584+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-43.png",
+      "addedAt": "2027-01-02T14:05:09.993018+00:00",
+      "addedOrder": 43,
+      "promptFile": "images/Dress4/女團-43.md"
+    }
+  ]
+}

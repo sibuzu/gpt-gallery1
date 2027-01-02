@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b39074d-0d40-83e8-8f9f-a24b27405c4a",
+  "shareId": "6b39074d-0d40-83e8-8f9f-a24b27405c4a",
+  "title": "團體照提示詞\n",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_6f780056fa9f48f5b769",
+  "sourceJsonSHA256": "38a22183a6c1bfe4bcb2a71365fc42b2cea5be8c78d513d3a10fa090c4d08b27",
+  "sourceFetchedAt": "2027-01-02T14:19:48.806023+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000085bc91faa894ae6ad2fc58d8",
+      "messageId": "c19b3682-a88a-4981-8770-b814a6158cb6",
+      "promptMessageId": "984db6e3-7f99-460d-a5d5-b777971f2b8c",
+      "prompt": "橫式超寫實攝影棚團體照，純白背景與柔光，九位20歲東方甜美女性，保留真人肌膚質感、細微毛孔、細膩五官與圓潤胸型，皆穿上下撞色的雪紡深V兩截短版上衣與雪紡迷你三角短褲，微笑看鏡頭，前排中央置三個白立方體凳。後排左一：黑長直髮齊瀏海，側站微轉正面，白衣配紅褲、白及膝襪與紅高跟鞋；前排左一：棕長髮斜瀏海，坐左白凳、雙腿斜向左併攏、雙手交疊於腿，白衣配深灰格紋褲、黑白條紋及膝襪與黑粗跟鞋；後排左二：棕捲髮斜瀏海，微歪頭站立露上半身，淺粉衣配深藕灰褲；後排中央：深棕長直髮齊瀏海，最高處筆直站立燦笑，米白衣配深海軍藍褲；前排中央：棕短鮑伯頭齊瀏海，坐中白凳、雙腿斜向左、雙手輕放腿側，淺藍衣配白褲、湖水綠及膝襪與白粗跟鞋；後排偏右：深棕側分直髮，左手插腰站立，白底紅心衣配正紅褲與紅高跟鞋；前排偏右：黑棕長直髮斜分，坐右白凳、雙腿斜向左併攏、雙手交疊於腿，亮藍衣配白褲、淺粉藍及膝襪與白粗跟鞋；後排最右：淺棕金波浪長髮後梳露額，微笑站立，灰紅條紋衣配淺灰褲；最右前景：棕微捲長髮側分，雙手交疊身前、單腿後勾交叉站立，橄欖綠衣配灰白格紋褲、橄欖綠及膝襪與米白粗跟鞋。",
+      "source": "https://chatgpt.com/backend-anon/share/6b39074d-0d40-83e8-8f9f-a24b27405c4a/file/file_0000000085bc91faa894ae6ad2fc58d8",
+      "declaredWidth": 1341,
+      "declaredHeight": 1173,
+      "promptReferenceFileIds": [
+        "file_0000000021ac921188ab80ed525c5236"
+      ],
+      "sha256": "396fbe82855373f71c34fa4b8ea0b3e3ad92adc3f9efd0a443a5c421fb9b0215",
+      "bytes": 2087664,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T14:19:54.586502+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-46.png",
+      "addedAt": "2027-01-02T14:19:54.605030+00:00",
+      "addedOrder": 46,
+      "promptFile": "images/Dress4/女團-46.md"
+    }
+  ]
+}

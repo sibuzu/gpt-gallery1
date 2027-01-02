@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b3909f8-1e7c-83e8-abfe-e28f5cbeff62",
+  "shareId": "6b3909f8-1e7c-83e8-abfe-e28f5cbeff62",
+  "title": "超寫實花園攝影描述",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_dcf08bb2568244cdabde",
+  "sourceJsonSHA256": "b950f137b84fb83ab15571b4a04813e953f20f8f6e8b854ca7bbe271c9ee7080",
+  "sourceFetchedAt": "2027-01-02T14:31:06.623460+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000065e49211898ea16b8cf88f49",
+      "messageId": "5876d308-91c1-4d68-b7bb-65602f2670d2",
+      "promptMessageId": "31fed0db-468d-45d2-a888-d12ca39baf30",
+      "prompt": "直式超寫實攝影，陽光灑落的戶外花園中，九位20歲甜美且胸部圓潤的東方女性錯落群聚，皆身穿雪紡深V兩截式短上衣與迷你三角短褲，整體呈寬幅金字塔構圖。後排中央，淺灰金長捲髮女子穿黑色款，站立微仰下巴、半斂眼眸望向鏡頭；其左後，藍灰短捲髮女子穿白色款配珍珠頸鍊，閉眼向右上方仰頭迎光；右後，淺金低盤髮薄瀏海女子穿淡彩碎花款，側臉朝左閉眼微仰；最右側，酒紅褐長髮高束粉白髮飾女子穿白底黑邊款，正面微低頭閉眼、雙臂自然下垂。中排左側，橘紅中長捲髮女子穿淺薰衣草紫荷葉邊款，側臉朝左閉眼；中排右側，深褐齊肩短髮女子穿純白荷葉邊款，向左微仰閉眼。前排最左，粉紅直長髮女子穿粉紫款，側坐於花叢向右微仰閉眼；前排中左，淺金波浪長髮女子穿白紗荷葉邊款，正面坐於草地微低頭閉眼、雙臂前垂；前排中右，深藍紫波浪長髮女子穿霧藍蕾絲款，側坐向左仰頭閉眼、雙手輕放膝上。背景為高大疏朗綠葉拱枝，周圍環繞黃花、紫粉羽扇豆、橘紅枝葉、粉紅玫瑰與濃密草叢。明亮溫暖的午後自然光穿透樹影灑落，具備柔和景深與前景散景，完整保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官。",
+      "source": "https://chatgpt.com/backend-anon/share/6b3909f8-1e7c-83e8-abfe-e28f5cbeff62/file/file_0000000065e49211898ea16b8cf88f49",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "promptReferenceFileIds": [
+        "file_0000000056709211a1527b7f10fbb9b2"
+      ],
+      "sha256": "54ec929dd87e5dfa81ba47ffe236717e29676a7cf61b92927c9a2da56d63f4c6",
+      "bytes": 3162051,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T14:31:11.952830+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-48.png",
+      "addedAt": "2027-01-02T14:31:11.960802+00:00",
+      "addedOrder": 48,
+      "promptFile": "images/Dress4/女團-48.md"
+    }
+  ]
+}

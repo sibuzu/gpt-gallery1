@@ -7,16 +7,17 @@
   "taskId": "t_b8d3a1440cc44c9981d7",
   "sourceJsonSHA256": "39184b1e592ac030e0f45944f189dd6f73af4873cc77dcbc356dd3d1f09f168c",
   "sourceFetchedAt": "2027-01-02T13:47:23.915015+00:00",
-  "selection": "only generated image at index 1, as requested",
+  "selection": "explicit correction: second generated image replaces previously selected first image",
   "sourceImageReferenceCount": 2,
   "sourceImageCount": 2,
   "checkedIndices": [
-    1
+    1,
+    2
   ],
   "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
   "imported": 1,
   "duplicateSkipped": 0,
-  "notSelectedCount": 1,
+  "notSelectedCount": 0,
   "assumedExistingPrefixCount": 0,
   "boundary": null,
   "images": [
@@ -36,11 +37,12 @@
       "bytes": 2320347,
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T13:47:28.722783+00:00",
-      "status": "imported",
-      "image": "images/Dress4/女團-41.png",
+      "status": "replaced_by_user_request",
       "addedAt": "2027-01-02T13:47:28.746920+00:00",
       "addedOrder": 41,
-      "promptFile": "images/Dress4/女團-41.md"
+      "previousImage": "images/Dress4/女團-41.png",
+      "previousPromptFile": "images/Dress4/女團-41.md",
+      "replacedAt": "2027-01-02T13:50:19.881110+00:00"
     },
     {
       "index": 2,
@@ -54,7 +56,22 @@
       "promptReferenceFileIds": [
         "file_000000005ba89211bbb444b0312cb89c"
       ],
-      "status": "not_selected"
+      "status": "imported",
+      "sha256": "3b582f89eaac549dc2e46c956d67541b2c7c10d2cbd0511b3e250545575b9e55",
+      "bytes": 2247048,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:50:17.307698+00:00",
+      "image": "images/Dress4/女團-41.png",
+      "promptFile": "images/Dress4/女團-41.md",
+      "replacedAt": "2027-01-02T13:50:19.881110+00:00",
+      "addedAt": "2027-01-02T13:47:28.746920+00:00",
+      "addedOrder": 41
     }
-  ]
+  ],
+  "correction": {
+    "replacedIndex": 1,
+    "selectedIndex": 2,
+    "replacedAt": "2027-01-02T13:50:19.881110+00:00",
+    "taskId": "t_6ac4bdabbd1b4f258985"
+  }
 }

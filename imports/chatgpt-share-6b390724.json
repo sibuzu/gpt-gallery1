@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b390724-209c-83e8-aa94-91f676703483",
+  "shareId": "6b390724-209c-83e8-aa94-91f676703483",
+  "title": "重畫畫面人物去文字\n",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_6f780056fa9f48f5b769",
+  "sourceJsonSHA256": "4ee237c97168faf218ae1f8a2e625488f3d8a178fd2e192cdef5d4666030c95d",
+  "sourceFetchedAt": "2027-01-02T14:19:47.695700+00:00",
+  "selection": "only generated image at index 1, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f5cc9211ac7d99ae35df5e02",
+      "messageId": "741d37ff-9617-4ebc-826e-dce22e838a9f",
+      "promptMessageId": "e1864bfd-ca03-4a07-8e88-c0e3397896bc",
+      "prompt": "將畫面與人物重新用 ai 重畫，text, UI, scroll removed\n將下面四人的腳補上，每個人都入鏡，去文字，將沒有人的區域 clip，還是用原背景",
+      "source": "https://chatgpt.com/backend-anon/share/6b390724-209c-83e8-aa94-91f676703483/file/file_00000000f5cc9211ac7d99ae35df5e02",
+      "declaredWidth": 1341,
+      "declaredHeight": 1173,
+      "promptReferenceFileIds": [
+        "file_0000000013bc91faa47a7d4e0b6293ea"
+      ],
+      "sha256": "5a754371212e56533529a52c7a7559399cb650d5bbae963e5283a540b3effc96",
+      "bytes": 2430519,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T14:19:52.346508+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-44.png",
+      "addedAt": "2027-01-02T14:19:52.372653+00:00",
+      "addedOrder": 44,
+      "promptFile": "images/Dress4/女團-44.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000e0a49211a49bf16631de162a",
+      "messageId": "4317963f-3f20-42a3-8531-d9b525022759",
+      "promptMessageId": "3e44e81f-eced-49d0-8265-8e68d90b7c9e",
+      "prompt": "@生圖 變木質假人，姿勢參考，保留頭髮、服飾",
+      "source": "https://chatgpt.com/backend-anon/share/6b390724-209c-83e8-aa94-91f676703483/file/file_00000000e0a49211a49bf16631de162a",
+      "declaredWidth": 1341,
+      "declaredHeight": 1173,
+      "status": "not_selected"
+    }
+  ]
+}
