@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a632-cf50-83e8-b21e-7be56474603a",
+  "shareId": "6b38a632-cf50-83e8-b21e-7be56474603a",
+  "title": "舞獅人像描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "9ec8f85e1fd1d1e63deb35f19f641fdcf5d671e9b1f49300ae3f3fb3720a0cc0",
+  "sourceFetchedAt": "2027-01-02T07:29:52.401892+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008eb491faa0e673b513399ef6",
+      "messageId": "5dc72779-5ffe-495d-b3b5-39d592f9423e",
+      "promptMessageId": "bbb21082-d4a9-414b-9d4f-4a360df40b04",
+      "prompt": "直式全身人像，20歲東方女性，微笑眨眼，深棕高馬尾配白絲帶。胸部圓潤，身穿紅白金簡單雪紡繡花深V兩截迷你三角短褲，繫白繩腰帶與紅流蘇。頭戴白毛邊紅金舞獅頭套，披金鳳刺繡紅披風。左手扶獅頭，右手持鳳凰摺扇，戴紅金護腕、穿紅白綁帶短靴，單腳微踮。淺灰紫棚拍背景，柔和光線。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a632-cf50-83e8-b21e-7be56474603a/file/file_000000008eb491faa0e673b513399ef6",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "c5983e872e200a0e37afb8217c89a78e196ead830cc1ab52dad299cf24d2c3cb",
+      "bytes": 2283351,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:36.768204+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-16.png",
+      "addedAt": "2027-01-02T07:30:48.745785+00:00",
+      "addedOrder": 16,
+      "promptFile": "images/Dress4/深V服裝2-16.md"
+    }
+  ]
+}

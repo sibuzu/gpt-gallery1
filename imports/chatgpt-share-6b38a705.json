@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a705-2708-83ec-8ea0-824dd31419ef",
+  "shareId": "6b38a705-2708-83ec-8ea0-824dd31419ef",
+  "title": "溫泉攝影提示\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "49da0207937f3acec39264edc11dd3a7efb6eff212303e6ec4c743f5ef049e57",
+  "sourceFetchedAt": "2027-01-02T07:29:54.031673+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000012809211a8b99edb4fc72b8e",
+      "messageId": "074f69b1-3a85-4f84-8873-a49499e93a1b",
+      "promptMessageId": "bbb21606-e785-4249-84d8-72587c6ea9e1",
+      "prompt": "直式9:16寫實攝影，20歲東方甜美女性，棕色長捲髮配空氣瀏海，微微歪頭甜笑看鏡頭，胸部圓潤。身穿簡單雪紡深V兩截迷你三角短褲，採霧灰、香檳白與焦糖棕的時尚風配色。半坐於日式露天溫泉中，左手倚靠覆雪深色岩石，右手輕觸水氣氤氳的水面，雙腿微浸水中。背景為木造旅館、暖光吊燈與深藍溫泉暖簾，旁有紅楓與印溫泉標誌的木桶白毛巾，冷暖交織柔光，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a705-2708-83ec-8ea0-824dd31419ef/file/file_0000000012809211a8b99edb4fc72b8e",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "990251852028843918dbd369939d9ebfaf882f96623c9bdf7db4ff670b2ea1f4",
+      "bytes": 2310202,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:42.411937+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-33.png",
+      "addedAt": "2027-01-02T07:30:48.790265+00:00",
+      "addedOrder": 33,
+      "promptFile": "images/Dress4/深V服裝2-33.md"
+    }
+  ]
+}

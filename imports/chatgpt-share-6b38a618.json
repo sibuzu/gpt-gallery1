@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a618-8044-83e8-8517-b738de74b6d5",
+  "shareId": "6b38a618-8044-83e8-8517-b738de74b6d5",
+  "title": "街拍人像描述\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "3af3eed17ea1fcb01576cae64fe8a1ab07d000ac3dc61c31f9713f293d64839f",
+  "sourceFetchedAt": "2027-01-02T07:29:52.321902+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f214920ba741d37095a4a053",
+      "messageId": "dcf22522-e96e-4948-a8c4-e6cbf352fe1c",
+      "promptMessageId": "bbb21e53-5357-4291-9ea2-6876424ad4dc",
+      "prompt": "直式構圖，寫實街拍人像。20歲東方女性，胸部圓潤，棕色長捲髮、甜美微笑，站在英式咖啡館黑框櫥窗外，手持白色咖啡杯。身穿白色簡單雪紡繡花深V兩截式短版上衣與淺藍色迷你三角短褲，搭配棕色肩背包與深棕色及膝皮靴。背景為粉色繡球花、英國國旗、黑色路燈、金黃秋樹與落葉石磚路，柔和暖色自然光，淺景深，純淨畫面無邊框。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a618-8044-83e8-8517-b738de74b6d5/file/file_00000000f214920ba741d37095a4a053",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "2c779f25dcb665c11604778f820327993cd91fd6831b88f2f9ddf623e2bd0aa8",
+      "bytes": 2426977,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:37.622039+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-15.png",
+      "addedAt": "2027-01-02T07:30:48.743348+00:00",
+      "addedOrder": 15,
+      "promptFile": "images/Dress4/深V服裝2-15.md"
+    }
+  ]
+}

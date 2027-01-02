@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5af-c330-83ee-bc46-ef1d454be320",
+  "shareId": "6b38a5af-c330-83ee-bc46-ef1d454be320",
+  "title": "奇幻鯨魚構圖",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "e01cbc8d0bab3481c5460ff3b9e4d673544d3bebd940539f27bfb955e128c6ab",
+  "sourceFetchedAt": "2027-01-02T07:29:51.581985+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cd049211bac55a6a42612ef2",
+      "messageId": "5e44a527-8e4e-4284-b53c-e7dc05a68186",
+      "promptMessageId": "bbb21c71-2216-469f-a9b3-54b320ce05ea",
+      "prompt": "直式9:16構圖，奇幻寫實風格。一名年輕東亞女子站在高空陽台，手扶生鏽鐵欄杆，全身仰望天空微笑。灰紫漸層長髮隨風飄散，身穿簡單的雪紡繡花深V兩截式上衣與迷你三角短褲。陽台旁點綴花朵，遠方是日落薄霧中的城市全景。暮色雲海與彎月間，巨大鯨魚與兩隻小鯨在空中遨遊，伴隨飛鳥。夕陽逆光映照，夢幻電影光影。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5af-c330-83ee-bc46-ef1d454be320/file/file_00000000cd049211bac55a6a42612ef2",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "a6e39f76ac97dedd1fe7c97b26cc57a5b67e6b0257a872c781cb4a3aa5aed747",
+      "bytes": 2891455,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:34.258767+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-07.png",
+      "addedAt": "2027-01-02T07:30:48.722294+00:00",
+      "addedOrder": 7,
+      "promptFile": "images/Dress4/深V服裝2-07.md"
+    }
+  ]
+}

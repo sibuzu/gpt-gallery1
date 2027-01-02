@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5fe-c1cc-83e8-8cee-c7f212d84b55",
+  "shareId": "6b38a5fe-c1cc-83e8-8cee-c7f212d84b55",
+  "title": "奇幻油畫插畫描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "f7c5f05a59bccad729ed6d8df953affd02184b33ec9689434442eb5620d0544a",
+  "sourceFetchedAt": "2027-01-02T07:29:52.151922+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000009bb891fabd60655fb12245c2",
+      "messageId": "20415903-5c75-42d9-a597-615f70bd8d85",
+      "promptMessageId": "bbb21115-93db-43d3-ab05-04938e7aec24",
+      "prompt": "直式奇幻油畫風（9:16），中長鏡頭構圖。一位20歲東方女性，胸部圓潤，留著火紅蓬鬆長捲髮、配戴綠松石垂墜耳環，身穿簡單的雪紡繡花深V兩截式上衣與迷你三角短褲。樹枝、常春藤與橘黃楓葉纏繞髮間形成冠冕，四隻橘黃色小鳥停棲枝頭。背景為青綠色奇幻森林，上方灑落光束，呈現冷暖對比光影。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5fe-c1cc-83e8-8cee-c7f212d84b55/file/file_000000009bb891fabd60655fb12245c2",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "568a9ac22ed05eb6faabb411849d82ce91cb95f63e99f442a5fe70d68524ab88",
+      "bytes": 2982741,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:35.508489+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-13.png",
+      "addedAt": "2027-01-02T07:30:48.737538+00:00",
+      "addedOrder": 13,
+      "promptFile": "images/Dress4/深V服裝2-13.md"
+    }
+  ]
+}

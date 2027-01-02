@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a4f0-d800-83e8-bf71-0495e472d523",
+  "shareId": "6b38a4f0-d800-83e8-bf71-0495e472d523",
+  "title": "奇幻攝影描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "5ac31f5d155dbfebe827aaf0cb110dda2f3e6a6b8bcf792e8224681547604c38",
+  "sourceFetchedAt": "2027-01-02T07:29:51.212023+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000072009246a83db73eba3d4393",
+      "messageId": "61dd16e1-f94c-4715-a123-5d23483f57e4",
+      "promptMessageId": "bbb2182d-dc66-4def-9e90-32c5f3fb6a1f",
+      "prompt": "仰角奇幻寫實攝影，一名棕捲髮、戴粉色髮飾的年輕東亞女性露出驚訝表情，被綴有粉色蝴蝶結的捲角毛絨綿羊氣球吊在半空，單手扶著右側歐式陽台黑鐵欄杆。她穿著簡單雪紡繡花深V兩截式上衣與迷你三角短褲，腳踩粉色毛邊綁帶厚底短靴。背景為藍天白雲、歐式圓頂建築、前景粉色花朵與飄散花瓣，自然光，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a4f0-d800-83e8-bf71-0495e472d523/file/file_0000000072009246a83db73eba3d4393",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "1f10e0b9193136cc4c8c24c46c1a8b4267d6e5480d05527c780d6dc88c7b69bb",
+      "bytes": 2168926,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:33.638902+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-01.png",
+      "addedAt": "2027-01-02T07:30:48.707087+00:00",
+      "addedOrder": 1,
+      "promptFile": "images/Dress4/深V服裝2-01.md"
+    }
+  ]
+}

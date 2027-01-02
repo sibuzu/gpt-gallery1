@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a6d7-1fd4-83e8-8291-e01dd2f777e7",
+  "shareId": "6b38a6d7-1fd4-83e8-8291-e01dd2f777e7",
+  "title": "巴黎旅遊插畫構圖",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "8f46dcf0d6e1a38b17b78e3d1c493a410feadec4325d50bd33a4e4adb5472307",
+  "sourceFetchedAt": "2027-01-02T07:29:53.681723+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cc2092a780776f835b7674fe",
+      "messageId": "a560a543-9515-4e20-a017-a11903c80d12",
+      "promptMessageId": "bbb210a8-fcaa-45fd-965c-0bbf52505e9d",
+      "prompt": "​直式構圖。主角為20歲東方甜美女性，深棕長捲髮、臉帶甜美微笑、胸部圓潤，頭頂架著黑色墨鏡，頸掛復古銀黑相機，肩背米白帆布托特包，腳穿白球鞋，穿著簡單雪紡深V兩截迷你三角短褲，時尚風格配色。她仰頭漫步於巴黎石板街頭，背景為艾菲爾鐵塔、復古黑路燈、行道樹與行人；一旁立著標示「Paris、Rome、London、Vienna」的木製路標與盆花，右側空白處點綴手寫英文字「Travel More ♡」。整體為卡其米、丹寧藍、米白、淺藍天空與暖灰街景配色，光線柔和自然。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a6d7-1fd4-83e8-8291-e01dd2f777e7/file/file_00000000cc2092a780776f835b7674fe",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "f31f60b0196aab15c1d6ce5f438d1eaa88103dcecdfd20a6cb444f1ce4c21a85",
+      "bytes": 2916599,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:41.431979+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-29.png",
+      "addedAt": "2027-01-02T07:30:48.779718+00:00",
+      "addedOrder": 29,
+      "promptFile": "images/Dress4/深V服裝2-29.md"
+    }
+  ]
+}

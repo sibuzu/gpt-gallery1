@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5f4-8d94-83ee-9e4a-fde53e0c2127",
+  "shareId": "6b38a5f4-8d94-83ee-9e4a-fde53e0c2127",
+  "title": "仙俠圖像描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "e187840c78bd8f816c92ec1ea757ee63bf1edff0afd4465bbb6849011bb49efd",
+  "sourceFetchedAt": "2027-01-02T07:29:52.161921+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007f9092119e0c4b189cea2f03",
+      "messageId": "32d67c58-a8b1-4d01-9d62-aca724fd3b98",
+      "promptMessageId": "bbb21eb6-bb52-4354-8f44-d910b63134fd",
+      "prompt": "直式構圖，夢幻東方仙俠風。20歲東方女性，胸部圓潤，額點花鈿，閉眼仰頭。高盤髮飾以金飾與紅粉牡丹，身穿簡單雪紡繡花深V兩截式與迷你三角短褲。雙手輕觸發光彩蝶與金色光絲，周圍環繞牡丹與飄帶。背景為星雲夜空與雲端仙宮，金色光柱自上方灑落，空靈唯美。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5f4-8d94-83ee-9e4a-fde53e0c2127/file/file_000000007f9092119e0c4b189cea2f03",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "ac99cebf2facbe9e0e28d3ce9671b691291ccadbebbecb864c7be21c70372782",
+      "bytes": 2640926,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:35.888403+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-12.png",
+      "addedAt": "2027-01-02T07:30:48.734172+00:00",
+      "addedOrder": 12,
+      "promptFile": "images/Dress4/深V服裝2-12.md"
+    }
+  ]
+}

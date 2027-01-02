@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a66e-1c54-83ee-815a-eec6a84a24f8",
+  "shareId": "6b38a66e-1c54-83ee-815a-eec6a84a24f8",
+  "title": "宮殿人像構圖",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "71c9628c457e7a4a979275187bcdf0c4eb17554124801db1dcb75484b19940f2",
+  "sourceFetchedAt": "2027-01-02T07:29:52.721852+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000087849211bb4ed0dd4b5385ac",
+      "messageId": "d2373e34-8a38-4174-8332-1e4b29be53bd",
+      "promptMessageId": "bbb21064-05b4-40d1-bba7-5628a0487cc5",
+      "prompt": "直式構圖，低角度仰拍，超寫實風格。一位20歲東方女性，胸部圓潤，深色盤髮配戴金色枝狀頭飾與耳環，單手輕扶金色雕花水晶太陽眼鏡，仰首神情高冷。她穿著簡單雪紡深V兩截迷你三角短褲，採用金色、琥珀棕、深褐與半透明虹彩配色。背景是宏偉的巴洛克金色宮殿，雕花金柱與拱窗外透出淺藍天空，白金大理石地板與空中透明稜鏡折射七彩光暈，整體華麗通透。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a66e-1c54-83ee-815a-eec6a84a24f8/file/file_0000000087849211bb4ed0dd4b5385ac",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "2f8a88dcc17c02c6c51336e29df25df6e5cfc8167fccf3b35efa882bb70e4d5a",
+      "bytes": 2604735,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:38.551990+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-20.png",
+      "addedAt": "2027-01-02T07:30:48.756230+00:00",
+      "addedOrder": 20,
+      "promptFile": "images/Dress4/深V服裝2-20.md"
+    }
+  ]
+}

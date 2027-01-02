@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5a0-3608-83ee-a822-ca98916512bc",
+  "shareId": "6b38a5a0-3608-83ee-a822-ca98916512bc",
+  "title": "新年人像攝影描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "2cbd341328a15fd23b5cd6c293c6e950a7ee1f41ca2d16139de1de642e948ef9",
+  "sourceFetchedAt": "2027-01-02T07:29:51.541989+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000038f491fabb897c7f9ebe38c2",
+      "messageId": "57c12e12-70b3-41a6-855d-f74cf44ae19a",
+      "promptMessageId": "bbb21a04-ff92-4857-ba20-654a90d0c584",
+      "prompt": "直式9:16人像攝影，一位微笑的年輕東亞女性，深棕長捲髮與空氣瀏海，頭戴雙髮髻中式頭飾，配白色毛絨耳飾、紅毛球、金飾與紅流蘇。身穿簡單的米白雪紡紅金繡花深V兩截式上衣，搭配同款迷你三角短褲。右手提著紅底金字「羊年大吉」直式捲軸春聯。背景為喜慶中式新年室內，有虛化的紅燈籠、金色花枝、暖色光斑與右下角白金羊擺飾。柔和暖光，淺景深，寫實風格，無介面文字與浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5a0-3608-83ee-a822-ca98916512bc/file/file_0000000038f491fabb897c7f9ebe38c2",
+      "declaredWidth": 940,
+      "declaredHeight": 1672,
+      "sha256": "843c3b0ff27f791d257866b0e5a51446cebdf0f8a5c1339b03f9caf1dee0e190",
+      "bytes": 2273038,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:33.958833+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-06.png",
+      "addedAt": "2027-01-02T07:30:48.719120+00:00",
+      "addedOrder": 6,
+      "promptFile": "images/Dress4/深V服裝2-06.md"
+    }
+  ]
+}

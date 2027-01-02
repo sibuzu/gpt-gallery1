@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a597-6a3c-83e8-97f6-586d126c2284",
+  "shareId": "6b38a597-6a3c-83e8-97f6-586d126c2284",
+  "title": "新年人像構圖意象",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "9b0a3d48b32b2082b808ae63bc9a951a80a53b87ba54128d480d1e627d9efdc4",
+  "sourceFetchedAt": "2027-01-02T07:29:51.491994+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000399492a7bcc6204afdd6c52a",
+      "messageId": "0702cd3f-2e8f-4b5d-a34b-03c16d8129f4",
+      "promptMessageId": "bbb213ae-a96e-4aa5-a093-16a97ad17bf7",
+      "prompt": "直式構圖，中式新年寫實人像。年輕東亞女性，空氣瀏海長捲髮盤起，飾以白絨耳飾、紅白毛球與金簪流蘇，左腕戴紅繩。身穿簡單的米白雪紡繡花深V兩截式短版上衣與迷你三角短褲，坐於紅毯上，雙手輕抱白色小山羊絨毛玩偶貼近臉頰，對鏡頭微笑。背景為紅金色調中式室內，有燈籠、紅扇與暖光散景。柔和自然光，淺景深，無文字浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a597-6a3c-83e8-97f6-586d126c2284/file/file_00000000399492a7bcc6204afdd6c52a",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "381653cc93c31d34a0b6b1af4490c63cec3275bcb92a8a9f0d7eb16b66a9afc6",
+      "bytes": 2234317,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:33.119015+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-05.png",
+      "addedAt": "2027-01-02T07:30:48.716757+00:00",
+      "addedOrder": 5,
+      "promptFile": "images/Dress4/深V服裝2-05.md"
+    }
+  ]
+}

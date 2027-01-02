@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a575-1084-83ec-8897-ed33ba3e1b45",
+  "shareId": "6b38a575-1084-83ec-8897-ed33ba3e1b45",
+  "title": "雪山人像構圖描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "ab7a5295eb841878bcbf36fd97ec92886841577b49b0baa99ed398ebb9f693df",
+  "sourceFetchedAt": "2027-01-02T07:29:51.312013+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000003d849211a9b5ae97de7abcdf",
+      "messageId": "2a3713f0-ef9e-4c4f-a6c8-ee9dcc2136c2",
+      "promptMessageId": "bbb215a2-5254-4098-8df1-1f711f4460e2",
+      "prompt": "直式 9:16 構圖，四分之三身。年輕成年東亞女子在雪山前側身回眸，精緻妝容，戴棕色毛皮帽（琥珀與綠松石飾品）及綠松石耳環，黑長辮纏繞紅帶與串飾，懷抱白色小羊羔。身穿簡單雪紡繡花深V兩截式上衣與迷你三角短褲。背景為覆雪群山與飄雪，柔和冷自然光，淺景深，唯美半寫實風格，無文字與浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a575-1084-83ec-8897-ed33ba3e1b45/file/file_000000003d849211a9b5ae97de7abcdf",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "be1cc3d6f162e0c44bf5d5a7fe4dfc16116915fd82d2dad3156184b9ca2031f6",
+      "bytes": 2510328,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:33.508930+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-03.png",
+      "addedAt": "2027-01-02T07:30:48.712207+00:00",
+      "addedOrder": 3,
+      "promptFile": "images/Dress4/深V服裝2-03.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5d1-65a8-83ec-85c7-8b2fd6110889",
+  "shareId": "6b38a5d1-65a8-83ec-85c7-8b2fd6110889",
+  "title": "奇幻人物圖像\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "50174b295c35cd9de190987d764ab915d54ab7bc337114fb8d2bc95dd60a8568",
+  "sourceFetchedAt": "2027-01-02T07:29:51.771965+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f79091fa99bcf23145fae35d",
+      "messageId": "10a9588d-5757-4ce0-b94f-dbcebdadea4f",
+      "promptMessageId": "bbb21da4-0de0-4ecf-8988-314705926331",
+      "prompt": "直式9:16，奇幻寫實風格。紅棕微捲短髮與空氣瀏海的年輕女子，戴銀色花飾、水滴項鍊與珍珠手鍊，穿淡銀藍色簡單雪紡繡花深V兩截迷你三角短褲。半蹲淺水中微傾直視鏡頭，右手輕觸水面激起漣漪。背景為滿月、瀑布、發光水晶、白花枝與漂浮花瓣，冷藍紫色月光氛圍。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5d1-65a8-83ec-85c7-8b2fd6110889/file/file_00000000f79091fa99bcf23145fae35d",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "fbc34649e0a971f421a66613a7e02107bec9b188fa2fc767a1d0f11dd9ebed22",
+      "bytes": 2386503,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:35.708444+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-09.png",
+      "addedAt": "2027-01-02T07:30:48.726852+00:00",
+      "addedOrder": 9,
+      "promptFile": "images/Dress4/深V服裝2-09.md"
+    }
+  ]
+}

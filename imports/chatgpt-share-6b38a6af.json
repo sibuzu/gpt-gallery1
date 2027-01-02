@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a6af-5868-83ee-b337-a068ec5c471e",
+  "shareId": "6b38a6af-5868-83ee-b337-a068ec5c471e",
+  "title": "奇幻雪地構圖\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "c021396c9611fd6fda9de1ab8ba87e95ecc704f903f5b41bd3ccff21a16d3849",
+  "sourceFetchedAt": "2027-01-02T07:29:53.151797+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000216891fa820ec0c6a72173a5",
+      "messageId": "59195d2a-224f-4452-9af5-76fa6a04f7d4",
+      "promptMessageId": "bbb21ed5-97eb-4a73-97ae-7a58ce5b8417",
+      "prompt": "直式構圖，奇幻寫實風。20歲東方女性，微捲藍灰長髮別著粉紅色小花，微笑跪坐雪地，胸部圓潤，身穿白銀配色與冰藍寶石點綴的簡單雪紡深V兩截迷你三角短褲。手持鑲嵌發光藍晶球與白羽的銀色法杖，身旁趴伏一隻配戴銀藍寶石胸甲的巨大白色獅鷲。背景為覆雪山林與遠方雪山，柔和冷調冬日自然光，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a6af-5868-83ee-b337-a068ec5c471e/file/file_00000000216891fa820ec0c6a72173a5",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "3e5f02cbca12fdde2d37f729848af0a97d03d2d45e85bbd68ef72ceab65b8bff",
+      "bytes": 2600401,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:40.821997+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-26.png",
+      "addedAt": "2027-01-02T07:30:48.772203+00:00",
+      "addedOrder": 26,
+      "promptFile": "images/Dress4/深V服裝2-26.md"
+    }
+  ]
+}

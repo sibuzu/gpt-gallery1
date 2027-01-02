@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5df-b090-83e8-9055-b61a36a01577",
+  "shareId": "6b38a5df-b090-83e8-9055-b61a36a01577",
+  "title": "低角度插畫構圖\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "90e329d2353ff2ccf15cfc99cd95be7b00afc27ff95a3535527ea8d52094d029",
+  "sourceFetchedAt": "2027-01-02T07:29:51.961945+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007c24920bad23c8afe0417fb1",
+      "messageId": "f3b4d091-d4a4-49f8-b9e9-a9fce6ee46f3",
+      "promptMessageId": "bbb21dba-0639-4b5b-8c73-140555f120cd",
+      "prompt": "直式低角度仰拍全身構圖。一位20歲東方女性，胸部圓潤，冷豔微紅眼眸，飄逸銀金色長髮配金色髮飾與垂墜耳環，雙手抱胸站立，腳穿米白色高跟鞋。身穿簡單雪紡繡花深V兩截迷你三角短褲。背景為夜晚高樓總裁辦公室，有深色大理石辦公桌、黃銅檯燈與球儀擺飾，大片落地窗外是城市夜景，反光地面映出暖色室內光與冷色夜光。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5df-b090-83e8-9055-b61a36a01577/file/file_000000007c24920bad23c8afe0417fb1",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "174af941f7d3a1c7c6b13c7b1ef2b8895dfe687bdab233fac72c393c1d30e570",
+      "bytes": 2315731,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:34.878630+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-10.png",
+      "addedAt": "2027-01-02T07:30:48.729233+00:00",
+      "addedOrder": 10,
+      "promptFile": "images/Dress4/深V服裝2-10.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a698-e254-83ee-ae2e-51af452eb1c9",
+  "shareId": "6b38a698-e254-83ee-ae2e-51af452eb1c9",
+  "title": "雨天街角插畫描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "4d9dd3762af5e8a554c87d58639868669c37dcd870106c4436c2dac9694c6092",
+  "sourceFetchedAt": "2027-01-02T07:29:53.251783+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000ae4c91fa83a3d909c01a5130",
+      "messageId": "4b412cc8-034b-4709-8f8b-cef13f2e8f1c",
+      "promptMessageId": "bbb214fd-250f-49a0-8614-3c266b2108cf",
+      "prompt": "直式，上方大片米白留白，整體採米白、棕褐、橘紅、深綠與灰藍配色。雨天台灣街角，一位20歲東方女性，胸部圓潤，綁微亂黑色高馬尾，側身右望，一手撐透明雨傘、一手拿咖啡紙杯，身穿簡單雪紡深V兩截迷你三角短褲，搭深棕長靴。她站在亮著暖黃燈光的7-11便利商店前，招牌具橘綠紅條紋，旁有停放機車、盆栽、貨箱與紅綠燈，遠處濕滑街道有一名穿橘色雨衣的騎士，細雨氛圍柔和。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a698-e254-83ee-ae2e-51af452eb1c9/file/file_00000000ae4c91fa83a3d909c01a5130",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "72efd7b2a4c6ca658ddd0ae2db37cb8d72793ade5542d74fa93d5cf933eace55",
+      "bytes": 2232018,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:39.712008+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-24.png",
+      "addedAt": "2027-01-02T07:30:48.767304+00:00",
+      "addedOrder": 24,
+      "promptFile": "images/Dress4/深V服裝2-24.md"
+    }
+  ]
+}

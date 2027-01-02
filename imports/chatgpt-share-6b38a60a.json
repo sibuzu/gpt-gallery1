@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a60a-3c54-83ee-b2ad-2db9be94d261",
+  "shareId": "6b38a60a-3c54-83ee-b2ad-2db9be94d261",
+  "title": "武道場構圖描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "53f5242916247d7252b6cb0ddb627d3bb9cd1c3b335e6ce5271cb695cf64d754",
+  "sourceFetchedAt": "2027-01-02T07:29:52.111928+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000005644920b9df64f760cf6ca1e",
+      "messageId": "f02e8138-2368-4f58-95dd-e19742ec1944",
+      "promptMessageId": "bbb21677-2e2f-4f2c-b4f2-d379db369058",
+      "prompt": "直式構圖（9:16）。一位20歲東方女性，胸部圓潤，黑長髮高馬尾隨風飄揚，身穿簡單雪紡繡花深V兩截迷你三角短褲，搭配黑色長手套與亮面過膝高跟長靴。她於戶外木造武道場大跨步弓步站立，雙手高舉武士刀橫於頭頂，直視鏡頭。背景為傳統木構庭院，含木人樁、紫色家紋旗、燈籠、兵器架與樹林山石，自然陽光透入。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a60a-3c54-83ee-b2ad-2db9be94d261/file/file_000000005644920b9df64f760cf6ca1e",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "5384a9e3c7579feebf7bed8d7b149cc52df2ceba0cb820fd19d0d0e309fe18ee",
+      "bytes": 2579518,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:38.131976+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-14.png",
+      "addedAt": "2027-01-02T07:30:48.740912+00:00",
+      "addedOrder": 14,
+      "promptFile": "images/Dress4/深V服裝2-14.md"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a688-48f8-83e8-b599-2addbd910e8a",
+  "shareId": "6b38a688-48f8-83e8-b599-2addbd910e8a",
+  "title": "復古冰箱場景繪圖\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "4bba33804ab14912d814bf13c10b4480ee05693838101868d37644bbbff501bd",
+  "sourceFetchedAt": "2027-01-02T07:29:53.011817+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000574c91fabd7f0994df450297",
+      "messageId": "c223ca11-4377-45a4-8561-f245713a4a63",
+      "promptMessageId": "bbb21662-d6e5-4ec9-b0af-7dbac99fd913",
+      "prompt": "直式構圖，夢幻復古寫實風。20歲東方女性，胸部圓潤，灰粉金色長捲髮配空氣瀏海、淡黃蝴蝶結與珍珠飾品，穿著簡單雪紡深V兩截迷你三角短褲，採灰、淡奶油黃與粉玫瑰配色，搭酒紅色高跟鞋。她手拿粉色冰淇淋、另一手扶著敞開的米白彩繪復古冰箱門，微微弓身，露出微驚神情。背景為昏暗復古房間與彩繪玻璃，左側深棕色鋼琴上有暖光檯燈、燭台、粉玫瑰與白貓，左下角有小狗。冷藍冰箱光與暖黃燭光交映，飄散柔光星塵，無任何文字與介面。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a688-48f8-83e8-b599-2addbd910e8a/file/file_00000000574c91fabd7f0994df450297",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "1fb680a11561ceb500fe44a87e9d0d1e51f6fce9e9b5eb471e241a38c49c8280",
+      "bytes": 2497173,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:39.342006+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-22.png",
+      "addedAt": "2027-01-02T07:30:48.762642+00:00",
+      "addedOrder": 22,
+      "promptFile": "images/Dress4/深V服裝2-22.md"
+    }
+  ]
+}

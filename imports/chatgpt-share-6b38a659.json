@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a659-b124-83e8-88b4-e373f8c8bbcc",
+  "shareId": "6b38a659-b124-83e8-88b4-e373f8c8bbcc",
+  "title": "繡球花海人像構圖",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "76b891b3f76dbae8b57ff775b67bb32505d10be0548bea5a2c01d2ea7057ec5b",
+  "sourceFetchedAt": "2027-01-02T07:29:52.731851+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000004e6c91faa0f916dfaf3bf013",
+      "messageId": "dae6e28c-0ba0-414d-971a-06ab86517ea2",
+      "promptMessageId": "bbb2167a-ba15-4a3d-bd18-92725dae3fbb",
+      "prompt": "直式構圖（9:16），一位20歲東方女性以四分之三微側身立於夢幻繡球花海前，胸口朝向左前方，頭部微傾、面向鏡頭輕笑，身形纖細、胸部圓潤。象牙白、淺薰衣草紫與淡藍的雪紡深V兩截迷你三角短褲。優雅盤髮上裝飾紫白繡球花、珍珠髮飾與垂墜耳環，背後披著輕盈的象牙白蕾絲長頭紗，她手撐彩繪紫白花朵的油紙傘，傘柄垂掛紅色中國結流蘇。背景鋪滿層疊的藍紫、粉紫與奶白繡球花及深綠葉片。柔美漫射光，兼具浪漫寫真與細膩插畫的唯美質感，色調柔和清新，無文字與浮水印。\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a659-b124-83e8-88b4-e373f8c8bbcc/file/file_000000004e6c91faa0f916dfaf3bf013",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "c883a5ca9d2c42064510487a825a303334dd5135e39cd68b63404dc1a650b0f7",
+      "bytes": 2611857,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:38.001972+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-19.png",
+      "addedAt": "2027-01-02T07:30:48.753420+00:00",
+      "addedOrder": 19,
+      "promptFile": "images/Dress4/深V服裝2-19.md"
+    }
+  ]
+}

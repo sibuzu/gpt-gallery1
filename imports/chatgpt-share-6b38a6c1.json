@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a6c1-8418-83e8-b67f-6a5b51063602",
+  "shareId": "6b38a6c1-8418-83e8-b67f-6a5b51063602",
+  "title": "健身房寫實攝影\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "562af4958d06076d9cad3ecdb8590e2d7e23908370cbe7e9095fb52ea08f87e4",
+  "sourceFetchedAt": "2027-01-02T07:29:53.501748+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000db5491faba03283cae0bd959",
+      "messageId": "31910ec4-8f31-4926-9e93-6ec00181b8e6",
+      "promptMessageId": "bbb21fd0-7bfa-4d95-a9c5-8b26ba011470",
+      "prompt": "直式寫實攝影，20歲東方女性，深棕色短髮，胸部圓潤，身穿簡單雪紡深V兩截迷你三角短褲，配色為上身淺灰白、下身深藏青色。赤腳跪坐在藍色瑜珈墊上，右臂靠著黑色瑜珈球，左手輕撩頭髮，望向右上方。旁有白毛巾與裝有少許粉紅液體的透明水壺，背景為微暗現代健身房、木地板與虛化器材。柔和光線，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a6c1-8418-83e8-b67f-6a5b51063602/file/file_00000000db5491faba03283cae0bd959",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "7e4c96a4e41cd3f5bd1b5ba0c3ce72f5a8ef7ffdabbed6fc318aab0ef5235d40",
+      "bytes": 2138605,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:41.251986+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-27.png",
+      "addedAt": "2027-01-02T07:30:48.774396+00:00",
+      "addedOrder": 27,
+      "promptFile": "images/Dress4/深V服裝2-27.md"
+    }
+  ]
+}

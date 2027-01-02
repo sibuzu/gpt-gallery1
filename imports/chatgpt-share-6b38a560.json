@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a560-ca1c-83ec-bf2f-6987cf2a96f7",
+  "shareId": "6b38a560-ca1c-83ec-bf2f-6987cf2a96f7",
+  "title": "影像提示詞\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "2bc82acec8ef09a000a7f86865507d07842928dde494606133e24d2be1c58f9e",
+  "sourceFetchedAt": "2027-01-02T07:29:51.222022+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008334921199a8eae89f484026",
+      "messageId": "165a78f3-9f5f-459c-b517-2c27d30732db",
+      "promptMessageId": "bbb21add-8d7e-4c1d-aa10-c9463eaac63b",
+      "prompt": "直式 寫實動態攝影，一名嘴叼吐司、長髮飄揚的20歲東亞成年女性騎藍色單車，身穿簡單雪紡繡花深V兩截上衣與迷你三角短褲、粉運動鞋。背景為櫻花街道，自然光，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a560-ca1c-83ec-bf2f-6987cf2a96f7/file/file_000000008334921199a8eae89f484026",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "9c4ad595b84d6338400f76cf65b513b81e36943da90d68e504c13c7e80a80823",
+      "bytes": 2426977,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:32.919058+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-02.png",
+      "addedAt": "2027-01-02T07:30:48.709611+00:00",
+      "addedOrder": 2,
+      "promptFile": "images/Dress4/深V服裝2-02.md"
+    }
+  ]
+}

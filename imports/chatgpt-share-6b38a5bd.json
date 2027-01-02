@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a5bd-aae0-83ee-96c6-665f38c9ca6b",
+  "shareId": "6b38a5bd-aae0-83ee-96c6-665f38c9ca6b",
+  "title": "生成排球扣球影像",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "4f67d9978f878cbd125cea693a1bfb7c204124d172173d4bdcbdeacaf8bba15a",
+  "sourceFetchedAt": "2027-01-02T07:29:51.581985+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000005b3c91faac20047c5d8da630",
+      "messageId": "062a756b-6f0f-403d-9bf8-e9649761cda6",
+      "promptMessageId": "bbb2182b-6152-4b3f-a0a7-ccb733e48419",
+      "prompt": "直式 9:16，低角度動態攝影。一名短棕髮年輕東亞女子於室內體育館躍起準備扣球，身體後仰、右臂後拉蓄力、左手前伸，仰望上方懸空的藍黃白排球。她身穿簡單雪紡繡花深V迷你三角短褲，配戴白色護腕與護膝。背景為排球網、鋼架天花板與頂燈，寫實光影與淺景深，無任何文字或介面圖示。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a5bd-aae0-83ee-96c6-665f38c9ca6b/file/file_000000005b3c91faac20047c5d8da630",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "8b6d89a2d60965b7425eb80fa764289f81b07656495855272e4e72cfeff4d09e",
+      "bytes": 1983784,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:34.358745+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-08.png",
+      "addedAt": "2027-01-02T07:30:48.724449+00:00",
+      "addedOrder": 8,
+      "promptFile": "images/Dress4/深V服裝2-08.md"
+    }
+  ]
+}

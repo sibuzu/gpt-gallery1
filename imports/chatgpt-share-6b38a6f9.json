@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a6f9-3f10-83ee-9294-7209e9b1e83c",
+  "shareId": "6b38a6f9-3f10-83ee-9294-7209e9b1e83c",
+  "title": "健身房時尚攝影\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "2ff21602751e950ec40105e4c9a7f56510c896b484ac594d2c7aaaab6107c270",
+  "sourceFetchedAt": "2027-01-02T07:29:53.811704+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000002e6491fa8b5fc58cb979b08d",
+      "messageId": "9c8ab0e1-1ebb-425e-94b6-a28362fb71db",
+      "promptMessageId": "bbb21ab7-0983-444b-93ff-dc0d3d292181",
+      "prompt": "直式構圖，寫實時尚攝影。一位20歲東方甜美女性，微捲棕髮與空氣瀏海，身形勻稱、胸部圓潤，穿著簡單雪紡深V兩截迷你三角短褲，搭配低飽和時尚風配色。她輕靠黑色深蹲架旁，微笑凝視鏡頭，雙手纏繞白色運動繃帶。背景為明亮現代健身房與虛化器材，柔和自然光灑落，淺景深。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a6f9-3f10-83ee-9294-7209e9b1e83c/file/file_000000002e6491fa8b5fc58cb979b08d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "17ec627d339790dbb29d7a24f1f9721332b865e00944a4c294eec5b806d1e478",
+      "bytes": 2183811,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:42.131952+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-32.png",
+      "addedAt": "2027-01-02T07:30:48.787628+00:00",
+      "addedOrder": 32,
+      "promptFile": "images/Dress4/深V服裝2-32.md"
+    }
+  ]
+}

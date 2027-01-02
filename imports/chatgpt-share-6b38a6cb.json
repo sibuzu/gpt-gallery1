@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a6cb-5428-83ec-88f1-0833e8cada8f",
+  "shareId": "6b38a6cb-5428-83ec-88f1-0833e8cada8f",
+  "title": "瑜伽寫實攝影描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "c5119761a308af279872efafdacabb0ad7442bc3cf3a2de0ee6b7a83238c7856",
+  "sourceFetchedAt": "2027-01-02T07:29:53.591735+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000009a20921186085fdbd5a617e6",
+      "messageId": "6fbaf74b-dc25-44ba-950e-d22cfdbff150",
+      "promptMessageId": "bbb219f6-76f8-47a4-9e45-da79643fbcbc",
+      "prompt": "直式構圖，寫實攝影。一位20歲東方甜美女性，深棕長捲髮、胸部圓潤，簡單雪紡深V兩截迷你三角短褲。她赤腳坐在藍色瑜伽墊上，右腿伸直、左腿屈膝踩地，右手撐地、左手舉過頭頂向右側伸展，微仰頭平靜看向鏡頭。背景為柔和光線的健身房，深木地板與深灰牆面，旁有水壺與摺疊白毛巾，後方有紫色瑜伽墊、米色健身包與啞鈴架。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a6cb-5428-83ec-88f1-0833e8cada8f/file/file_000000009a20921186085fdbd5a617e6",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "4993203a6abf618509ef21cbf32970d2827eeab42beb0e9605aca822cda6fac9",
+      "bytes": 2195300,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:41.311984+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-28.png",
+      "addedAt": "2027-01-02T07:30:48.776621+00:00",
+      "addedOrder": 28,
+      "promptFile": "images/Dress4/深V服裝2-28.md"
+    }
+  ]
+}

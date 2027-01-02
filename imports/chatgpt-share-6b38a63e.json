@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38a63e-91c0-83e8-a29b-ccdba8aa4002",
+  "shareId": "6b38a63e-91c0-83e8-a29b-ccdba8aa4002",
+  "title": "唯美夜色人像攝影",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_1d140f5ae2f1476ba84f",
+  "sourceJsonSHA256": "7488676974d95e71e9cca58a25e0654b23fd4321ba22566bc85f3665c5f7987a",
+  "sourceFetchedAt": "2027-01-02T07:29:52.741850+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000008b3c91faa38265e4414116a0",
+      "messageId": "170bf069-f526-4d84-be13-9daa14ee7d01",
+      "promptMessageId": "bbb21e42-1f91-4b97-90d6-38a71412dda6",
+      "prompt": "直式構圖，唯美夜色人像攝影。一名20歲東方女性，胸部圓潤，側身低眸專注吹奏附有白色流蘇的深色竹笛。長黑髮半盤，綴白花與金飾髮簪，配戴小巧耳墜，臉帶淡雅粉色妝容。身穿米白與灰藍簡單雪紡深V兩截迷你三角短褲。背景為朦朧夜景、散焦圓月、暖黃光暈與模糊綠葉前景。夢幻逆光穿透髮絲與薄紗，淺景深柔和質感。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38a63e-91c0-83e8-a29b-ccdba8aa4002/file/file_000000008b3c91faa38265e4414116a0",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "398e3158c7933cb9a4242ee1300eb885cf5fb628ad708d670b1666a82c25b604",
+      "bytes": 2135643,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:30:38.131976+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-17.png",
+      "addedAt": "2027-01-02T07:30:48.747878+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/Dress4/深V服裝2-17.md"
+    }
+  ]
+}
