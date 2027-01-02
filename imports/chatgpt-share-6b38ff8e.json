@@ -1,0 +1,60 @@
+{
+  "source": "https://chatgpt.com/share/6b38ff8e-6dec-83e8-b479-011325ac82ea",
+  "shareId": "6b38ff8e-6dec-83e8-b479-011325ac82ea",
+  "title": "演唱會舞台描述",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_b8d3a1440cc44c9981d7",
+  "sourceJsonSHA256": "39184b1e592ac030e0f45944f189dd6f73af4873cc77dcbc356dd3d1f09f168c",
+  "sourceFetchedAt": "2027-01-02T13:47:23.915015+00:00",
+  "selection": "only generated image at index 1, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000003a5c92119c64fe3f4779fdd9",
+      "messageId": "18823eff-5b0b-4b47-bcb2-ee8cd5cac0b5",
+      "promptMessageId": "982044e5-cc4a-4f78-8435-1a9f788922b9",
+      "prompt": "橫式低角度超寫實攝影，六位20歲東方甜美女性橫排於暗色舞台邊緣，胸部圓潤，保留真人肌膚質感、細微毛孔與細膩臉部五官，穿著各自代表色的雪紡深V兩截迷你三角短褲，皆手持黑色麥克風。由左至右：粉紅組髮戴粉髮帶與蝴蝶結，側身朝右甜笑、右手臉旁比V、左手握麥、雙膝微彎；亮藍組配藍髮飾，微仰露齒大笑、右手握麥、左臂高舉張掌；薄荷綠組戴綠蝴蝶結，轉頭向左笑、右臂向左伸直比V、左手握麥豎食指；亮橘組戴橘髮飾，正面燦笑、右手朝前比V、左手握麥、雙腿併攏微彎；深紅組披長褐髮配大紅蝴蝶結，微向左靠微笑、右手臉旁比V、左手握麥指向鏡頭；黃黑格紋組戴格紋髮飾，正面嘟嘴、左臂高舉握麥比V，右腿站立、左腿後勾露黃襪與黑色厚底靴。背景為深藍色演唱會場館，頂部一排暖白聚光燈投射藍色光束，遠處散落模糊彩光。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ff8e-6dec-83e8-b479-011325ac82ea/file/file_000000003a5c92119c64fe3f4779fdd9",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000005ba89211bbb444b0312cb89c"
+      ],
+      "sha256": "e51fe3d4a8ff87392ed31acc8573ae7316b7191d1a463758a21b471b9981f195",
+      "bytes": 2320347,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:47:28.722783+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-41.png",
+      "addedAt": "2027-01-02T13:47:28.746920+00:00",
+      "addedOrder": 41,
+      "promptFile": "images/Dress4/女團-41.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000f05891faa39c327b94adfbe2",
+      "messageId": "61f8e3e7-5e56-4104-a8ff-9457dce4212a",
+      "promptMessageId": "982044e5-cc4a-4f78-8435-1a9f788922b9",
+      "prompt": "橫式低角度超寫實攝影，六位20歲東方甜美女性橫排於暗色舞台邊緣，胸部圓潤，保留真人肌膚質感、細微毛孔與細膩臉部五官，穿著各自代表色的雪紡深V兩截迷你三角短褲，皆手持黑色麥克風。由左至右：粉紅組髮戴粉髮帶與蝴蝶結，側身朝右甜笑、右手臉旁比V、左手握麥、雙膝微彎；亮藍組配藍髮飾，微仰露齒大笑、右手握麥、左臂高舉張掌；薄荷綠組戴綠蝴蝶結，轉頭向左笑、右臂向左伸直比V、左手握麥豎食指；亮橘組戴橘髮飾，正面燦笑、右手朝前比V、左手握麥、雙腿併攏微彎；深紅組披長褐髮配大紅蝴蝶結，微向左靠微笑、右手臉旁比V、左手握麥指向鏡頭；黃黑格紋組戴格紋髮飾，正面嘟嘴、左臂高舉握麥比V，右腿站立、左腿後勾露黃襪與黑色厚底靴。背景為深藍色演唱會場館，頂部一排暖白聚光燈投射藍色光束，遠處散落模糊彩光。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ff8e-6dec-83e8-b479-011325ac82ea/file/file_00000000f05891faa39c327b94adfbe2",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000005ba89211bbb444b0312cb89c"
+      ],
+      "status": "not_selected"
+    }
+  ]
+}

@@ -16405,6 +16405,18 @@
       "source": "import:chatgpt-share-6b38fd88.json",
       "sha256": "95ff11836564c3376a7036c5bcfccdf25c4ec6c3a1ef8d43810bf9c2d8989f23"
     },
+    "images/Dress4/女團-40.png": {
+      "addedAt": "2027-01-02T13:47:27.817980+00:00",
+      "addedOrder": 40,
+      "source": "import:chatgpt-share-6b38ff82.json",
+      "sha256": "c1ddc193d1405bbf75849efdb72b198e4b8a7c2102f5edf3952cc4932473a21c"
+    },
+    "images/Dress4/女團-41.png": {
+      "addedAt": "2027-01-02T13:47:28.746920+00:00",
+      "addedOrder": 41,
+      "source": "import:chatgpt-share-6b38ff8e.json",
+      "sha256": "e51fe3d4a8ff87392ed31acc8573ae7316b7191d1a463758a21b471b9981f195"
+    },
     "images/Dress4/水彩插畫-01.png": {
       "addedAt": "2026-12-30T17:41:01.320810+00:00",
       "addedOrder": 1,

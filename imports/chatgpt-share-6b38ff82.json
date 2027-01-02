@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b38ff82-3a60-83ee-92e9-5e172146683a",
+  "shareId": "6b38ff82-3a60-83ee-92e9-5e172146683a",
+  "title": "AI重畫畫面與人物",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_b8d3a1440cc44c9981d7",
+  "sourceJsonSHA256": "1b0fcec7825a27a73bfc8c970ec94629cb63ab4711270bb84417f1e35f00f831",
+  "sourceFetchedAt": "2027-01-02T13:47:23.345239+00:00",
+  "selection": "only generated image at index 1, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f7e491fab7e9713f5225acc5",
+      "messageId": "bbbd0ac1-5bec-4baa-bec4-9802d325327a",
+      "promptMessageId": "4fb5e3b5-3e24-47ce-859f-217b7aa8a319",
+      "prompt": "將畫面與人物重新用 ai 重畫，text, UI, scroll removed",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ff82-3a60-83ee-92e9-5e172146683a/file/file_00000000f7e491fab7e9713f5225acc5",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000005e90921189c24db65dd963e5"
+      ],
+      "sha256": "c1ddc193d1405bbf75849efdb72b198e4b8a7c2102f5edf3952cc4932473a21c",
+      "bytes": 2325350,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:47:27.753255+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-40.png",
+      "addedAt": "2027-01-02T13:47:27.817980+00:00",
+      "addedOrder": 40,
+      "promptFile": "images/Dress4/女團-40.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000003c78921190cc9497049a7e1f",
+      "messageId": "74e77761-5c71-45d3-b836-ad62f4d8ff99",
+      "promptMessageId": "ba460a1c-3bdb-4382-ac76-6c11bec0c0ec",
+      "prompt": "@生圖 變木質假人，姿勢參考，保留頭髮、服飾",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ff82-3a60-83ee-92e9-5e172146683a/file/file_000000003c78921190cc9497049a7e1f",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "status": "not_selected"
+    }
+  ]
+}
