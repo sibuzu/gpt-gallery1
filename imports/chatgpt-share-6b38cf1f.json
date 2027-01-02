@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38cf1f-05d4-83e8-8209-e4f4938db367",
+  "shareId": "6b38cf1f-05d4-83e8-8209-e4f4938db367",
+  "title": "聖誕舞台畫面描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_10ac5c7f20cd41faa4c5",
+  "sourceJsonSHA256": "e7d90a211322e0c7464a482f6760c9e5c34f114f4f0bac5edfcacb03eed14f00",
+  "sourceFetchedAt": "2027-01-02T10:20:13.995446+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000fcf892118b5d32c9a13a4143",
+      "messageId": "6fcf424b-711c-44ac-8ee9-b1496cd044f1",
+      "promptMessageId": "ef1977ea-b1d1-486a-851a-78564b4a39c3",
+      "prompt": "橫式16:9高畫質電視音樂節目聖誕舞台實拍照片，光亮白色放射條紋地板。背景大型LED螢幕左側有紫粉色雪花、巨大金球與紅色發光弧形星拱門，中央是紅蝴蝶結、松枝與紅金球飾環繞的米白空白方框，右側為紫藍底色發光螺旋聖誕樹。畫面共有十位20歲甜美東方女性偶像，胸部圓潤、身形勻稱，全員戴紅白聖誕帽、穿紅色高跟鞋，統一身穿紅白配色雪紡深V兩截式服裝。十人站位與動作：左前外側棕髮女（半身）微笑並舉右手於頭旁揮手；左前內側深棕髮女（半身）甜笑，左手橫持黑色麥克風於下巴旁；左後弧門左側棕髮女右手張開舉耳旁、左手持麥克風於胸前；左中後弧門右側深棕髮女右手微曲舉臉旁、左手持麥克風；正中前排粉色短髮女（半身）開懷大笑，右手微曲舉臉旁、左手橫持麥克風於嘴邊；其正後方深棕髮女站立露腿，右手微曲舉臉旁、左手持麥克風；右中後棕髮女（全身）右手高舉張開、左手持麥克風於胸前；右側中後深棕髮女（全身）微屈膝站立，右手張開舉臉旁、左手伸展持麥克風；右後棕髮女被右前女子部分遮擋，微笑露出臉肩，一旁見橫向麥克風；最右前景棕髮女（大腿以上）燦笑，右手張開舉臉頰旁、左手持麥克風於嘴邊。明亮均勻的舞台燈光，自然寫實膚質與輕盈雪紡質感，畫面清晰無文字。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38cf1f-05d4-83e8-8209-e4f4938db367/file/file_00000000fcf892118b5d32c9a13a4143",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000050189211ac2c060940af0398"
+      ],
+      "sha256": "aab413729b5c48a4f4e02749b89a2c25526b14eb2e96498bc7f671acc9fae83d",
+      "bytes": 2882955,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T10:20:18.675140+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-60.png",
+      "addedAt": "2027-01-02T10:20:18.695655+00:00",
+      "addedOrder": 60,
+      "promptFile": "images/Dress4/深V服裝2-60.md"
+    }
+  ]
+}
