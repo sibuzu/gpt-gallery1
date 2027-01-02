@@ -1,0 +1,31 @@
+{
+  "source": "ChatGPT Library original supplied as a local PNG",
+  "sourceFilename": "a.png",
+  "taskId": "t_79e3b51c8fd74e479661",
+  "category": "Dress4",
+  "basename": "女團",
+  "selection": "single user-provided image",
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "images": [
+    {
+      "index": 1,
+      "status": "imported",
+      "image": "images/Dress4/女團-18.png",
+      "prompt": null,
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "mimeType": "image/png",
+      "bytes": 2174626,
+      "sha256": "7ce085d351c2efb713f5a3f505c8b7c8ec58eb57fc1134464c269252e2f147cb",
+      "retrievedAt": "2027-01-02T11:55:58.404120+00:00",
+      "addedAt": "2027-01-02T11:55:58.404120+00:00",
+      "addedOrder": 18
+    }
+  ]
+}
