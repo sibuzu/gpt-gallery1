@@ -1,0 +1,44 @@
+{
+  "source": "https://chatgpt.com/share/6b38ab4c-fd58-83ee-a32a-605f99464aa7",
+  "shareId": "6b38ab4c-fd58-83ee-a32a-605f99464aa7",
+  "title": "幻想武士人像生成",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_ca75c78167164bea8058",
+  "sourceJsonSHA256": "b2b488dc795b511fa5665eaf9ea270b0059e05affffb84d65300e9495d3001a8",
+  "sourceFetchedAt": "2027-01-02T07:50:53.817705+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000026c491fa8dcbc2feb40be181",
+      "messageId": "0d45cdd8-852f-40a4-8971-1d7179e4ea58",
+      "promptMessageId": "bbb21d04-bf36-4e6a-b6b9-5c6a9d848003",
+      "prompt": "A full-body vertical portrait photograph of a 20-year-old East Asian woman with delicate, attractive facial features and a curvaceous, shapely, rounded bust, standing full-length in the center of an ancient stone rotunda.\n\nShe is dressed in \"簡單雪紡深V兩截迷你三角短褲\" (a simple chiffon deep V-neck two-piece outfit consisting of a cropped deep V-neck top and matching mini triangle shorts), rendered in the original color palette of soft cream, beige, ivory, and champagne gold, adorned with delicate traditional golden embroidery, crane and floral motifs, flowing light chiffon sleeves and draped accents, paired with rugged dark brown leather double-buckle belts around her waist featuring hanging gold ornaments and tassels.\n\nShe has long, flowing wavy brown hair, adorned with an ornate cat-ear hairpiece with delicate gold floral jewelry and dangling tassel ornaments. She wears intricate dangling earrings and delicate strappy sandals. She faces the camera with a calm, confident, and ethereal expression, looking directly forward. \n\nShe holds a traditional Japanese katana sword horizontally straight out in front of her with her right hand extending the ornate hilt, blade pointing to the side, while her left hand rests naturally at her side. \n\nSitting on the sandy stone floor directly beside her feet on the bottom right is a fluffy, long-haired white-and-cream Persian cat wearing a black ribbon bowtie with a gold pendant bell, sitting calmly and looking toward the viewer.\n\nSetting: Interior of an ancient grand sandstone circular temple/rotunda with a massive carved circular zen/yin-yang stone relief on the back wall. Soft natural daylight pours down from an open circular skylight/dome ceiling, illuminating floating dust particles and casting gentle, warm natural light. Muted beige, sand, and warm ivory tones throughout. \n\nPhotography style: Vertical composition, full-length shot, 35mm lens, natural daylight, soft cinematic lighting, detailed fabric texture of chiffon and embroidery, realistic skin texture, sharp focus, 8k resolution, photorealistic, fantasy oriental warrior aesthetic. --ar 9:16\n",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ab4c-fd58-83ee-a32a-605f99464aa7/file/file_0000000026c491fa8dcbc2feb40be181",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "bc02e9aa907bc1c447a52d6db7d8ce92607bd8610682458f256c929dd766cb9c",
+      "bytes": 2807338,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:50:58.645241+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-35.png",
+      "addedAt": "2027-01-02T07:50:58.670216+00:00",
+      "addedOrder": 35,
+      "promptFile": "images/Dress4/深V服裝2-35.md",
+      "promptFileNormalization": "Removed three single trailing spaces. The prompt field preserves the source text."
+    }
+  ]
+}

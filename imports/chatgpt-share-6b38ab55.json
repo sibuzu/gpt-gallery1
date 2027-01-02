@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38ab55-215c-83ee-b798-d211c4eeb80d",
+  "shareId": "6b38ab55-215c-83ee-b798-d211c4eeb80d",
+  "title": "奇幻插畫生成",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_ca75c78167164bea8058",
+  "sourceJsonSHA256": "a640fffd98a0518c60ac8ce671cc3e5c166152196ce79850798ce36480eb97ce",
+  "sourceFetchedAt": "2027-01-02T07:50:53.817705+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f2e892119aa61568279f4425",
+      "messageId": "fc096601-fc12-43c3-9532-e0696988b695",
+      "promptMessageId": "bbb21b3f-7f6b-4ef0-bcbb-f2c678803de4",
+      "prompt": "直式9:16，奇幻寫實插畫。20歲東方女性，胸部圓潤，眼神銳利，棕色長捲髮隨風飄揚。身穿簡單雪紡深V兩截迷你三角短褲，象牙白、米白與香檳金配色，點綴深黑飾帶；配戴金花珍珠貓耳髮箍、雕花護腕、黑金流蘇腰帶與金色綁帶涼鞋。低蹲衝刺姿勢，雙手斜握黑柄金護手武士刀橫於身前。背景為陽光穿透的歐式玻璃穹頂大廳與反光大理石地面，左側石台坐著繫黑色蝴蝶結的米白長毛貓，溫暖逆光，動態電影感。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ab55-215c-83ee-b798-d211c4eeb80d/file/file_00000000f2e892119aa61568279f4425",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "9e1281a5d6a2fd04b34b1d9f4232460dadfeada7b3b37aa90bdffd0226466d57",
+      "bytes": 2703030,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:51:00.114929+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-36.png",
+      "addedAt": "2027-01-02T07:51:00.134627+00:00",
+      "addedOrder": 36,
+      "promptFile": "images/Dress4/深V服裝2-36.md"
+    }
+  ]
+}

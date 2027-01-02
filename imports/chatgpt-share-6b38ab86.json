@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38ab86-8a30-83e8-b89a-8d4da22d74d9",
+  "shareId": "6b38ab86-8a30-83e8-b89a-8d4da22d74d9",
+  "title": "生成直式全身寫真\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_ca75c78167164bea8058",
+  "sourceJsonSHA256": "3be785160b55e02961a08d5b049a110caed08aaa237e78019ddc062d26dd1d1a",
+  "sourceFetchedAt": "2027-01-02T07:50:54.367589+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000dfe09211adb1f2e79ae790ad",
+      "messageId": "d68d1fcc-ca35-4e74-902e-5857db13b612",
+      "promptMessageId": "6c0609c7-1683-472f-a8bc-f9fd28c65e57",
+      "prompt": "直式全身寫真，20歲東方甜美女性靠在粗糙石牆左側，胸部圓潤，微捲棕髮帶淡粉挑染與白色花飾，身穿米白色簡單雪紡深V兩截式短版上衣與迷你三角短褲，微笑看鏡頭。左上角垂掛粉紅玫瑰，灑下斑駁日光。右側牆面為大型Q版粉筆壁畫，相同髮型與花飾的女孩雙手比愛心微笑，服裝同步改為相同的米白色雪紡深V兩截式上衣與迷你三角短褲，周圍有粉紅愛心、金色星星與小皇冠塗鴉，右下角保留金色簽名「Serra」。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ab86-8a30-83e8-b89a-8d4da22d74d9/file/file_00000000dfe09211adb1f2e79ae790ad",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "1c3038d119e4abb12daf64a40739e733562eb795d61367e65f225d40f0d4199a",
+      "bytes": 3538424,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:51:04.324109+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-40.png",
+      "addedAt": "2027-01-02T07:51:04.348714+00:00",
+      "addedOrder": 40,
+      "promptFile": "images/Dress4/深V服裝2-40.md"
+    }
+  ]
+}

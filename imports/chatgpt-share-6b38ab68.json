@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38ab68-0434-83ee-a924-1df137bbcde8",
+  "shareId": "6b38ab68-0434-83ee-a924-1df137bbcde8",
+  "title": "撰寫人像圖像描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_ca75c78167164bea8058",
+  "sourceJsonSHA256": "3663ee9a32541244fef767d2ba2dfab40fe897fd2da4ad4eaf80786d2f5871a4",
+  "sourceFetchedAt": "2027-01-02T07:50:54.117673+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000001e0891fab394fcaf60ab205d",
+      "messageId": "c131b517-ed8c-43d2-ba15-c39f6216886a",
+      "promptMessageId": "bbb21c06-00f0-4c2d-be0a-97943b226743",
+      "prompt": "直式構圖，高角度俯拍寫實人像。20歲東方女性，白皙精緻五官，微傾頭微笑直視鏡頭，胸部圓潤，雙臂輕展。淺金色長捲髮隨風飄動。身穿簡單雪紡深V兩截迷你三角短褲，採象牙白、奶油白與香檳金配色，搭配細緻金飾與珍珠項鍊手鍊。身處歐式宮殿大理石露台，四周有石欄白玫瑰盆栽，背景為花園噴泉與古典建築。柔和自然日光，淺景深，夢幻唯美風格。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ab68-0434-83ee-a924-1df137bbcde8/file/file_000000001e0891fab394fcaf60ab205d",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "3032535dbe0065b344cbe34ee1697f13749e0b06e1f75a95bff2698d0107bc0c",
+      "bytes": 2418900,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:51:02.614387+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-38.png",
+      "addedAt": "2027-01-02T07:51:02.630940+00:00",
+      "addedOrder": 38,
+      "promptFile": "images/Dress4/深V服裝2-38.md"
+    }
+  ]
+}

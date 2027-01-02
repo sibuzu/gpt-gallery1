@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38ab5e-dd44-83ee-8624-4c8d9633720e",
+  "shareId": "6b38ab5e-dd44-83ee-8624-4c8d9633720e",
+  "title": "角色圖像描述\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_ca75c78167164bea8058",
+  "sourceJsonSHA256": "ec2770d11eccfcd7c2d2ab9b03fadef0c0428dcf9d35fdfdffd4f49e300573e9",
+  "sourceFetchedAt": "2027-01-02T07:50:53.767710+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000c0a09209854903c8a33ec934",
+      "messageId": "2c08e564-4899-47bf-a619-2c7b6d602113",
+      "promptMessageId": "bbb218db-a073-4c1e-a35e-1f9710c3290b",
+      "prompt": "直式構圖。20歲東方女性，深紫色凌亂層次髮、琥珀金眼眸，胸部圓潤，神情沉靜。身穿簡單雪紡深V兩截迷你三角短褲，採深紫色與橄欖綠配色，搭深棕色皮帶、小皮包、紫色水晶吊墜、護腕與長靴，背負木弓與紫羽箭筒。單手輕扶青苔樹幹，立於佈滿爪印的泥徑上。背景為迷霧森林、發光巨型紫色蘑菇與蕨類，氛圍神秘幽暗，紫光與暗綠棕對比色調。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ab5e-dd44-83ee-8624-4c8d9633720e/file/file_00000000c0a09209854903c8a33ec934",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "14cfd06f25187707e9dce693cb181c537ae4985d6d4bc6ec8be8ed97ba7d06de",
+      "bytes": 2801922,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:51:00.994733+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-37.png",
+      "addedAt": "2027-01-02T07:51:01.012643+00:00",
+      "addedOrder": 37,
+      "promptFile": "images/Dress4/深V服裝2-37.md"
+    }
+  ]
+}
