@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38d13a-1f38-83ee-84dc-167a12c1f02b",
+  "shareId": "6b38d13a-1f38-83ee-84dc-167a12c1f02b",
+  "title": "撰寫城堡花海攝影描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_aa6d124cf5a848d099f3",
+  "sourceJsonSHA256": "a9e0928111d4c626b42fa2a1cb9d2a5e80efc135a40fff3b288d7030b58273e2",
+  "sourceFetchedAt": "2027-01-02T10:29:04.042423+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000165891faaebbc0239b627516",
+      "messageId": "4265f8ec-9c01-4cca-acb8-e620bf629ba9",
+      "promptMessageId": "5e0337a6-00f8-44b8-b615-5a3d60335ed2",
+      "prompt": "橫式寬幅寫實攝影，晴朗淺藍天空右上方點綴數朵白色愛心雲，後方是宏偉歐式米白石造尖塔城堡與深灰藍尖頂城牆，兩側及中段立著高聳稀疏白樺樹，前景大片盛開白色花海（花高及膝以露出雙腿與服裝）。九名20歲東方甜美女性由左至右錯落站立，身形勻稱、胸部圓潤，統一配戴白色蕾絲頭飾，身穿白色雪紡深V兩截迷你三角短褲，明亮柔和自然光由左上方灑落。最左前景：粉紅微捲長髮、白色花朵軟帽，雙手斜抱長莖白花束；左二中景：深棕低雙馬尾、荷葉邊軟帽，微側身望鏡頭、雙手輕疊胸前；左三後排：深棕綁髮，微笑直視鏡頭、雙手置於腰前；左四前景：淺棕微捲中長髮，右手高舉大型白色雕花權杖、左手斜持細白短杖；中央後排：深棕短捲髮，雙手合放胸前直視鏡頭；中右前景：深棕束髮，腰跨白色小軍鼓，右手持鼓棒靠鼓、左手輕抬近下巴，後方高聳旗桿掛著巨大白旗向右隨風飄揚；右三中景（旗幟下方）：深棕微捲長髮，雙手於腰側扶著銀白裝飾小鼓；右二中景：暖棕中長髮，微側身回望鏡頭，雙手斜持銀白長笛；最右前景：棕色微捲長髮，雙手於胸前輕抱白色小花束。夢幻清透色調，自然景深，高畫質細節。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38d13a-1f38-83ee-84dc-167a12c1f02b/file/file_00000000165891faaebbc0239b627516",
+      "declaredWidth": 1770,
+      "declaredHeight": 889,
+      "promptReferenceFileIds": [
+        "file_00000000a02091fa9544efe0ed20eb20"
+      ],
+      "sha256": "d95257790e0c98560e04a8e13530ee65ce7c52964faa96777f0845ff04ad0694",
+      "bytes": 2916402,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T10:29:08.802743+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-63.png",
+      "addedAt": "2027-01-02T10:29:08.819223+00:00",
+      "addedOrder": 63,
+      "promptFile": "images/Dress4/深V服裝2-63.md"
+    }
+  ]
+}
