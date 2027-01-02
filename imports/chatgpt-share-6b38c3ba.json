@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38c3ba-9548-83ee-a560-64265a00aaff",
+  "shareId": "6b38c3ba-9548-83ee-a560-64265a00aaff",
+  "title": "舞台攝影提示詞\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_6537792e8e6547229c22",
+  "sourceJsonSHA256": "3a2af9c179c7a01dfa45a6bb799daf3a6a4156b7e152707a1d30df9afe88235f",
+  "sourceFetchedAt": "2027-01-02T09:31:21.766990+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000048e491fa98cd427dd6bcb52b",
+      "messageId": "7648d360-cc08-4007-a50b-4b11dca721c8",
+      "promptMessageId": "17b20edb-7a0e-4f1f-9fdf-53dd093f652d",
+      "prompt": "直式 9:16 寫實舞台攝影，五位 20 歲甜美東方女性同框合照，胸部圓潤。全員身穿白色雪紡深V兩截式短版上衣與迷你三角短褲，搭配白色靴。前排兩人蹲跪，左右互相背對、轉頭微笑看鏡頭，長髮搭配白色毛絨帽；後排三人並排站立，左側長直髮、雙手放身後，中間微捲雙馬尾配白毛球髮飾，右側半紮長髮別白花、手持銀色麥克風，背景為發光紫白色水平燈條牆與反光舞台地板，柔和舞台光影。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38c3ba-9548-83ee-a560-64265a00aaff/file/file_0000000048e491fa98cd427dd6bcb52b",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "promptReferenceFileIds": [
+        "file_00000000f68c91fa894694437cb91708"
+      ],
+      "sha256": "c5c01b4741edc9b46fe588ce1f5960a1285ea7249ef3591ef9d49438eac6ab5c",
+      "bytes": 2167402,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T09:31:28.025556+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-54.png",
+      "addedAt": "2027-01-02T09:31:28.048532+00:00",
+      "addedOrder": 54,
+      "promptFile": "images/Dress4/深V服裝2-54.md"
+    }
+  ]
+}
