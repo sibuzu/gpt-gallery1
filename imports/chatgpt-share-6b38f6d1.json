@@ -1,0 +1,53 @@
+{
+  "source": "https://chatgpt.com/share/6b38f6d1-33e4-83ee-96bc-4c08caf66a57",
+  "shareId": "6b38f6d1-33e4-83ee-96bc-4c08caf66a57",
+  "title": "海灘人像攝影描述",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_2e3a21282fee48ae9f12",
+  "sourceJsonSHA256": "8cbbfbc2bca423f3f6d893e9474ef164d68d5ce8858c2062cf50c0ff102c295e",
+  "sourceFetchedAt": "2027-01-02T13:10:30.103956+00:00",
+  "selection": "replace the existing image at the user-specified path",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "replaces": {
+    "shareId": "6b38df99-b640-83ec-b0f1-066729b6033b",
+    "index": 1,
+    "sha256": "8e08b492dced16a1a7005cfda6ad9c37361eb83e7daa01c6b0184b6dcb845080",
+    "image": "images/Dress4/女團-27.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000005da092118cff912020f8b57f",
+      "messageId": "b090c456-53a4-441e-9130-95524db5fa47",
+      "promptMessageId": "9e53cbad-1db9-42ab-a380-48a887564958",
+      "prompt": "16:9橫式超寫實戶外人像攝影，10位20歲東方甜美女性於黃昏海灘錯落站立，皆具圓潤胸部、超寫實真人肌膚質感、細微毛孔與細膩五官，神情自然甜美並直視鏡頭；全員身穿各自主題色搭配金邊的雪紡深V兩截迷你三角短褲，腳踩白色高筒繫帶厚底高跟長靴。由左至右依序為：(1)最左中景，棕長髮、淺綠主題，站在旗桿左側微側身；(2)左二中景，金髮側編、淺紫主題，舉右手握住銀色旗桿，左手伸向右側第三人身後；(3)左三偏前景，黑長髮戴淺藍花飾、天藍主題，右腳斜跨向前，雙手垂放腰側；(4)中央最前景，深褐微捲長髮戴雙側粉紅花飾、亮粉紅主題，雙腿大步張開站立，雙臂沿腿側垂放；(5)中後景，棕髮、黃色主題，高舉右手拉住飄揚大旗下緣；(6)中右後景，黑長髮戴淡粉緞帶髮箍、淡粉主題，雙腿微開挺立，雙手下垂；(7)右偏後景，深褐直髮戴黃綠髮飾、黃綠主題，雙腳併攏站直；(8)右前最前景，微捲棕長髮戴白貝雷帽、米白金主題配飄逸白紗，站姿筆直，雙腿與肩同寬；(9)右後景，短黑髮戴冰藍花飾、淺藍主題，雙腳微開直立；(10)最右前景，黑髮雙馬尾戴薄荷綠花飾、水藍薄荷主題，雙腿微開、雙手略微外展。銀色長桿高舉巨大白色旗幟斜向右上方飄揚，染有粉、黃、藍、紫放射狀水彩條紋。背景為深藍暮色天空與層層暗雲，左側海平線透出暖橘夕陽餘暉，後方為海浪沙灘，右側遠方有深色山丘；採正面偏右補光，沙灘留下向左延伸的長影，廣角單眼寫實銳利畫質。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38f6d1-33e4-83ee-96bc-4c08caf66a57/file/file_000000005da092118cff912020f8b57f",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000001bc091fa96071a41b505ef1a"
+      ],
+      "sha256": "17ad927cb54e0f8beca398b52e0013c2a4e7c7d6854f1787051cccb902bf80c7",
+      "bytes": 2694756,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:10:31.043680+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-27.png",
+      "promptFile": "images/Dress4/女團-27.md",
+      "replacedAt": "2027-01-02T13:10:33.624632+00:00",
+      "addedAt": "2027-01-02T11:31:24.663989+00:00",
+      "addedOrder": 72
+    }
+  ]
+}
