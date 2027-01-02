@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b38df7e-e4a4-83ee-ab20-b3bc491bacc9",
+  "shareId": "6b38df7e-e4a4-83ee-ab20-b3bc491bacc9",
+  "title": "AI重畫畫面與人物",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_46b77ea4ca44401a805e",
+  "sourceJsonSHA256": "6f1b87132b9762e6c59c9ce87aad7f7d19b6c1faf94013dc5ec63d23921a962e",
+  "sourceFetchedAt": "2027-01-02T11:30:36.205420+00:00",
+  "selection": "only generated image at index 1, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cd989211a3f5b7789bff7842",
+      "messageId": "1d3180e0-4266-478a-8076-2d1a71c314f4",
+      "promptMessageId": "572cf0b0-f317-48f4-868b-9def3d98310d",
+      "prompt": "將畫面與人物重新用 ai 重畫，text, UI, scroll removed",
+      "source": "https://chatgpt.com/backend-anon/share/6b38df7e-e4a4-83ee-ab20-b3bc491bacc9/file/file_00000000cd989211a3f5b7789bff7842",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000001e6891fa8c93018cd3edde35"
+      ],
+      "sha256": "d2a59f2adc1591bedc4f8fd2256cd4d9e937e0b9aef24965d1f22d80c8c37118",
+      "bytes": 2615524,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T11:31:22.647678+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-70.png",
+      "addedAt": "2027-01-02T11:31:22.667360+00:00",
+      "addedOrder": 70,
+      "promptFile": "images/Dress4/深V服裝2-70.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000d1a09211a44ed87381ccbae1",
+      "messageId": "7fa76256-82b5-4ed9-85c7-868992cfdd1d",
+      "promptMessageId": "694f9094-29bb-4555-963d-6735e797b0c4",
+      "prompt": "@生圖 變成假人，姿勢參考，保留頭髮、服飾。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38df7e-e4a4-83ee-ab20-b3bc491bacc9/file/file_00000000d1a09211a44ed87381ccbae1",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "status": "not_selected"
+    }
+  ]
+}

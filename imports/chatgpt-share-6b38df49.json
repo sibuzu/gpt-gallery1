@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38df49-1ebc-83e8-8843-2298b3bd21da",
+  "shareId": "6b38df49-1ebc-83e8-8843-2298b3bd21da",
+  "title": "AI重繪畫面人物",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_46b77ea4ca44401a805e",
+  "sourceJsonSHA256": "9768e0ec929c4ec4d82a349e176e74ff6481bff9901d709c302032208649fca4",
+  "sourceFetchedAt": "2027-01-02T11:30:36.255403+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d04892119543623bf20b2564",
+      "messageId": "fb56843d-5f18-4620-9fea-6c083466312d",
+      "promptMessageId": "de70a375-2a49-46f3-889d-b66ed04f99e2",
+      "prompt": "將畫面與人物重新用 ai 重畫，text, UI, scroll removed",
+      "source": "https://chatgpt.com/backend-anon/share/6b38df49-1ebc-83e8-8843-2298b3bd21da/file/file_00000000d04892119543623bf20b2564",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000c7a0921199c2e92efe77d183"
+      ],
+      "sha256": "910d70f1e33fee16ca348c3fb49a39df65c4bc5e6872e7c43ad9774aa34639f5",
+      "bytes": 3208394,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T11:31:21.867839+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-67.png",
+      "addedAt": "2027-01-02T11:31:21.893778+00:00",
+      "addedOrder": 67,
+      "promptFile": "images/Dress4/深V服裝2-67.md"
+    }
+  ]
+}

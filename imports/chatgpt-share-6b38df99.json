@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38df99-b640-83ec-b0f1-066729b6033b",
+  "shareId": "6b38df99-b640-83ec-b0f1-066729b6033b",
+  "title": "海灘團體人像攝影\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_46b77ea4ca44401a805e",
+  "sourceJsonSHA256": "9cde9c4b88f4048ae2d30c1f07f4a5fa615afcc779739a16099485aee0690d74",
+  "sourceFetchedAt": "2027-01-02T11:30:36.285393+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f06892119d4368490d1f6a87",
+      "messageId": "5818d3b7-a34e-48cb-bfa6-c2e0791095b4",
+      "promptMessageId": "0f48e4df-dffa-4016-a0ff-0797a75a10dc",
+      "prompt": "橫式16:9低角度全身廣角寫實攝影，黃昏海邊沙灘。背景為深藍暮色雲海、左側橘金夕陽與右側海岸山丘，微浪拍岸。左側斜插高旗桿，白色巨幅透膚旗幟向右上方飄揚，帶放射狀粉黃藍紫彩紋。左下暖金側光打亮人物並向右拉出長影。十位20歲東方甜美女性，皆具圓潤胸部，穿對應色系的簡單雪紡深V兩截迷你三角短褲及白色及膝綁帶粗跟長靴，直視鏡頭，由左至右錯落站位：最左後排黑長髮淡綠款，正面開腳垂手；左二後排金短鮑伯頭薰衣草紫款配紫髮飾，右手握旗桿、左手右伸；左三中前黑長髮藍款配藍白髮飾，身微右轉、前後開腿、右手近腰側；左四前排主位黑捲髮桃粉款配雙側粉白髮飾，大幅A字開腿前站、雙手微垂；中左後排及肩黑髮黃款配黃髮飾，右手高舉向天、雙腳微開；中央中排黑長髮淡粉款配粉白垂帶髮箍，身微右轉開腳垂手；中右後排直黑髮淡黃款配黃髮夾，直立略開腳垂手；右前排主位黑捲髮白金款戴白貝雷帽，挺立開腳垂手；右後排深髮淺藍款配藍白髮飾，正面直立略開腳垂手；最右中前排雙馬尾黑髮藍綠款配藍綠髮飾，身微左轉、前後開腿、右手微屈腰旁。高畫質人像，電影感暮色光影。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38df99-b640-83ec-b0f1-066729b6033b/file/file_00000000f06892119d4368490d1f6a87",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000005d909211930c14f65fa95eb9"
+      ],
+      "sha256": "8e08b492dced16a1a7005cfda6ad9c37361eb83e7daa01c6b0184b6dcb845080",
+      "bytes": 2694452,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T11:31:24.647209+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-72.png",
+      "addedAt": "2027-01-02T11:31:24.663989+00:00",
+      "addedOrder": 72,
+      "promptFile": "images/Dress4/深V服裝2-72.md"
+    }
+  ]
+}
