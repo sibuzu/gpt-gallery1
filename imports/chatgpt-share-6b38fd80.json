@@ -14,7 +14,7 @@
     1
   ],
   "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
-  "imported": 1,
+  "imported": 0,
   "duplicateSkipped": 0,
   "notSelectedCount": 0,
   "assumedExistingPrefixCount": 0,
@@ -36,11 +36,13 @@
       "bytes": 2937272,
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T13:38:07.869259+00:00",
-      "status": "imported",
-      "image": "images/Dress4/女團-38.png",
+      "status": "removed",
       "addedAt": "2027-01-02T13:38:07.883302+00:00",
       "addedOrder": 38,
-      "promptFile": "images/Dress4/女團-38.md"
+      "previousImage": "images/Dress4/女團-38.png",
+      "previousPromptFile": "images/Dress4/女團-38.md",
+      "removedAt": "2027-01-02T15:53:27.127924+00:00"
     }
-  ]
+  ],
+  "removed": 1
 }

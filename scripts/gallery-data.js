@@ -1,6 +1,16 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/深V服裝2-56.png",
+    "hasDescription": true,
+    "title": "深V服裝2-56",
+    "width": 942,
+    "height": 1670,
+    "addedAt": "2027-01-02T15:53:30.592280+00:00",
+    "addedOrder": 56
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/深V服裝2-55.png",
     "hasDescription": true,
     "title": "深V服裝2-55",
@@ -181,23 +191,13 @@ window.__GALLERY_IMAGES__ = [
   },
   {
     "category": "Dress4",
-    "src": "images/Dress4/女團-39.png",
-    "hasDescription": true,
-    "title": "女團-39",
-    "width": 1672,
-    "height": 941,
-    "addedAt": "2027-01-02T13:38:09.067921+00:00",
-    "addedOrder": 39
-  },
-  {
-    "category": "Dress4",
     "src": "images/Dress4/女團-38.png",
     "hasDescription": true,
     "title": "女團-38",
     "width": 1672,
     "height": 941,
-    "addedAt": "2027-01-02T13:38:07.883302+00:00",
-    "addedOrder": 38
+    "addedAt": "2027-01-02T13:38:09.067921+00:00",
+    "addedOrder": 39
   },
   {
     "category": "Dress4",

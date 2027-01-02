@@ -16394,12 +16394,6 @@
       "sha256": "5b2e3ba88a93bf0d4a5d6a31f4180cb9e03a123eccc12bc8624108e85ab43c07"
     },
     "images/Dress4/女團-38.png": {
-      "addedAt": "2027-01-02T13:38:07.883302+00:00",
-      "addedOrder": 38,
-      "source": "import:chatgpt-share-6b38fd80.json",
-      "sha256": "08bdb5a7b9a8ea3b0635ae77d6ba350481ffc92015075538551fccf4b67656b7"
-    },
-    "images/Dress4/女團-39.png": {
       "addedAt": "2027-01-02T13:38:09.067921+00:00",
       "addedOrder": 39,
       "source": "import:chatgpt-share-6b38fd88.json",
@@ -16884,6 +16878,12 @@
       "addedOrder": 55,
       "source": "import:chatgpt-share-6b39193f.json",
       "sha256": "3a71789c52fabf734cafc0429410429aecee330e744d3b2251d9f485df2ace51"
+    },
+    "images/Dress4/深V服裝2-56.png": {
+      "addedAt": "2027-01-02T15:53:30.592280+00:00",
+      "addedOrder": 56,
+      "source": "import:chatgpt-share-6b391ccb.json",
+      "sha256": "94380b7d919a1d145c71a743be7e841ae9c89f81c3aed7b463c13440d9973110"
     },
     "images/Dress4/雪紡-01.png": {
       "addedAt": "2027-01-01T11:46:45.500049+00:00",

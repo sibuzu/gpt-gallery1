@@ -1,0 +1,82 @@
+{
+  "source": "https://chatgpt.com/share/6b391ccb-5bd8-83ec-af2b-5413c8d6c441",
+  "shareId": "6b391ccb-5bd8-83ec-af2b-5413c8d6c441",
+  "title": "生成服裝圖\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_ccee4c0361b942929f3b",
+  "sourceJsonSHA256": "4b75b075b651439834f31dce572d18376984dc7dec40be447d2db8a888d96a87",
+  "sourceFetchedAt": "2027-01-02T15:53:27.035609+00:00",
+  "selection": "only generated image at index 4, as requested",
+  "sourceImageReferenceCount": 4,
+  "sourceImageCount": 4,
+  "checkedIndices": [
+    4
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 3,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b2049211ac53cb7f6d01f963",
+      "messageId": "9a86427b-68bf-476f-8f96-5e5b32546ab5",
+      "promptMessageId": "e8f43ab6-2e29-496a-94dc-26ea37b0ee6c",
+      "prompt": "好",
+      "source": "https://chatgpt.com/backend-anon/share/6b391ccb-5bd8-83ec-af2b-5413c8d6c441/file/file_00000000b2049211ac53cb7f6d01f963",
+      "declaredWidth": 941,
+      "declaredHeight": 1671,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000052109211b10c2a595ab9abd6",
+      "messageId": "5d8fe89e-c687-4417-83af-75d2658319af",
+      "promptMessageId": "c5536afd-96b8-49c8-8465-abf6fd069c2a",
+      "prompt": "圖像 1：\n僅進行要求的編輯。保持構圖、風格、光線及所有與編輯無關的細節不變。以圖像左上角為起點，向右測量 x、向下測量 y，分別以整張圖像寬度與高度的百分比表示。\n1.（x：17.1%，y：48.6%）手不見了",
+      "source": "https://chatgpt.com/backend-anon/share/6b391ccb-5bd8-83ec-af2b-5413c8d6c441/file/file_0000000052109211b10c2a595ab9abd6",
+      "declaredWidth": 941,
+      "declaredHeight": 1671,
+      "promptReferenceFileIds": [
+        "file_00000000b2049211ac53cb7f6d01f963"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 3,
+      "fileId": "file_00000000a7549211a00df1c55ea62aca",
+      "messageId": "4ec159f1-26f4-46d0-b8b6-30d5337180c9",
+      "promptMessageId": "cd60c728-bcae-42c7-8f06-34ddbe172073",
+      "prompt": "圖像 1：\n僅進行要求的編輯。保持構圖、風格、光線及所有與編輯無關的細節不變。以圖像左上角為起點，向右測量 x、向下測量 y，分別以整張圖像寬度與高度的百分比表示。\n1.（x：17.8%，y：49.4%）這要應該要有手，原圖是有的",
+      "source": "https://chatgpt.com/backend-anon/share/6b391ccb-5bd8-83ec-af2b-5413c8d6c441/file/file_00000000a7549211a00df1c55ea62aca",
+      "declaredWidth": 941,
+      "declaredHeight": 1670,
+      "promptReferenceFileIds": [
+        "file_00000000b2049211ac53cb7f6d01f963"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 4,
+      "fileId": "file_000000001bc09211aade6c33bef077f0",
+      "messageId": "dd527b1c-3279-423c-abb3-66e3e16e7948",
+      "promptMessageId": "19a9b44e-8f3a-435e-bc5b-39deddd0ed02",
+      "prompt": ">這次仍修錯位置，你指定的是後方角色另一隻向畫面左側伸展的手臂，而不是兩人相握的手。\n\n那繼續修正她的右手",
+      "source": "https://chatgpt.com/backend-anon/share/6b391ccb-5bd8-83ec-af2b-5413c8d6c441/file/file_000000001bc09211aade6c33bef077f0",
+      "declaredWidth": 942,
+      "declaredHeight": 1670,
+      "sha256": "94380b7d919a1d145c71a743be7e841ae9c89f81c3aed7b463c13440d9973110",
+      "bytes": 2386647,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T15:53:30.574304+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-56.png",
+      "addedAt": "2027-01-02T15:53:30.592280+00:00",
+      "addedOrder": 56,
+      "promptFile": "images/Dress4/深V服裝2-56.md"
+    }
+  ]
+}
