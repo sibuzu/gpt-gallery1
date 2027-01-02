@@ -1,0 +1,57 @@
+{
+  "source": "https://chatgpt.com/share/6b38be6e-7df8-83ee-a083-94a69ed12756",
+  "shareId": "6b38be6e-7df8-83ee-a083-94a69ed12756",
+  "title": "雪紡舞台服設計",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_71bc56eea0114482bd33",
+  "sourceJsonSHA256": "d989ec43ec30deb48f0861a82088891603a98f0cbaae066f8b7b6a9fe75227fa",
+  "sourceFetchedAt": "2027-01-02T09:08:59.881216+00:00",
+  "selection": "only generated image at index 2, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000feac9211897f13e304ad4801",
+      "messageId": "ff630732-007f-464c-94b6-ef8a0e48861f",
+      "promptMessageId": "cfe45efc-ca9e-4eba-9b15-485ff37e5455",
+      "prompt": "重畫，將年齡改為20歲成年",
+      "source": "https://chatgpt.com/backend-anon/share/6b38be6e-7df8-83ee-a083-94a69ed12756/file/file_00000000feac9211897f13e304ad4801",
+      "declaredWidth": 1768,
+      "declaredHeight": 890,
+      "promptReferenceFileIds": [
+        "file_0000000064d4921181f7c9dab97557ec"
+      ],
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000537c92119e2a6597f22ff0b9",
+      "messageId": "9698ad93-d4ca-4c45-9876-8b5e93af8792",
+      "promptMessageId": "d74303b5-5299-4542-afd5-a2e0524f457b",
+      "prompt": "@生圖 全部是雪紡深V兩截迷你三角短褲",
+      "source": "https://chatgpt.com/backend-anon/share/6b38be6e-7df8-83ee-a083-94a69ed12756/file/file_00000000537c92119e2a6597f22ff0b9",
+      "declaredWidth": 1768,
+      "declaredHeight": 890,
+      "sha256": "d624c79c5c9e977d250d0a3c4f15d39f7a0d360bc16f886b7e8a9fa8892069fe",
+      "bytes": 2599147,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T09:09:04.610367+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-50.png",
+      "addedAt": "2027-01-02T09:09:04.624591+00:00",
+      "addedOrder": 50,
+      "promptFile": "images/Dress4/深V服裝2-50.md"
+    }
+  ]
+}
