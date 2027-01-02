@@ -1,6 +1,26 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/女團-34.png",
+    "hasDescription": true,
+    "title": "女團-34",
+    "width": 1672,
+    "height": 941,
+    "addedAt": "2027-01-02T13:00:48.634470+00:00",
+    "addedOrder": 34
+  },
+  {
+    "category": "Dress4",
+    "src": "images/Dress4/女團-33.png",
+    "hasDescription": true,
+    "title": "女團-33",
+    "width": 1672,
+    "height": 941,
+    "addedAt": "2027-01-02T13:00:47.696161+00:00",
+    "addedOrder": 33
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/女團-32.png",
     "hasDescription": true,
     "title": "女團-32",

@@ -1,0 +1,53 @@
+{
+  "source": "https://chatgpt.com/share/6b38f5e8-5034-83e8-8459-995c4ce230a4",
+  "shareId": "6b38f5e8-5034-83e8-8459-995c4ce230a4",
+  "title": "舞台團體照生成",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_6272b3d732a84574ad14",
+  "sourceJsonSHA256": "07b4d09b290606a2309f975f2ae16243388157b9683af90418483f9591bc668c",
+  "sourceFetchedAt": "2027-01-02T13:06:03.000577+00:00",
+  "selection": "replace the existing image at the user-specified path",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "replaces": {
+    "shareId": "6b38ef8a-bb90-83ec-8aaf-0e0841feb399",
+    "index": 1,
+    "sha256": "21e1c8006033e4aa82469e9dd19ac7cb2411c3e83910fd0df017cef6ce41b508",
+    "image": "images/Dress4/女團-30.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000c76491faa3754d4fdfabec84",
+      "messageId": "1b7bc0f2-6ef7-44bf-bca0-dc4f0ec2a638",
+      "promptMessageId": "e3f794bc-8a97-47b9-a0e5-a01fc0b4a530",
+      "prompt": "橫式16:9舞台實拍團體照，保留超寫實的真人肌膚質感、細微毛孔與細膩的臉部五官，七位20歲東方甜美女性緊密排成微弧形合照，體態纖細、胸部圓潤，皆穿著輕盈的雪紡深V兩截迷你三角短褲。由左至右：最左女性著淺紫款，深棕空氣瀏海側編髮，身體右傾甜笑、右手舉胸前食指朝上；左二著純白款，棕齊瀏海及肩直髮，右靠露齒燦笑、手舉臉側食指朝上；左三著亮紅款，深棕齊瀏海長直髮，微右傾淺笑、右手抬胸側比手勢；中央女性著純白款配白色羽毛頭飾與白色膝上長靴，粉橘棕漸層長捲髮，正面挺立、頭微右歪燦笑，左臂橫抱腰前、右手舉下巴旁食指朝上；右一著天藍款，黑棕半綁髮，甜笑左傾貼近中央女性並環抱其腰臂；右二著亮橘款，黑棕馬尾薄瀏海，淺笑左前傾微翹臀、手抬胸前比手勢；最右著亮黃款，棕瀏海編髮，雙腳微開左傾微笑、右手舉頰旁食指朝上。左右六人皆穿蝴蝶結白色泡泡襪套。背景為深色布幕與上方巨幅粉橘髮女性白禮服特寫海報，黑色反光舞台放有黑色監聽喇叭，柔和白光打亮人物，底部兩側向上射出綠色舞台光束，畫質清晰自然。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38f5e8-5034-83e8-8459-995c4ce230a4/file/file_00000000c76491faa3754d4fdfabec84",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000027fc91fa9230a4deca574e40"
+      ],
+      "sha256": "db1a05479c544cf96efe3d6bc5c107002e7cccf75674099dbccef1fc25e95a9a",
+      "bytes": 2370009,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:06:05.349615+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-30.png",
+      "promptFile": "images/Dress4/女團-30.md",
+      "replacedAt": "2027-01-02T13:06:07.911049+00:00",
+      "addedAt": "2027-01-02T12:39:48.348800+00:00",
+      "addedOrder": 30
+    }
+  ]
+}
