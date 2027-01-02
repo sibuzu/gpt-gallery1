@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b387c7e-906c-83ec-b8de-e574d8dba6f5",
+  "shareId": "6b387c7e-906c-83ec-b8de-e574d8dba6f5",
+  "title": "生圖服裝描述",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_5f1e387ba3da40678d9f",
+  "sourceJsonSHA256": "4f8dc7db5c740a564ad8febe77b2e6ff3717b159849cfb2d1d2e5b802266684b",
+  "sourceFetchedAt": "2027-01-02T04:27:28.683265+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000c468920b9cd8f9598caa382e",
+      "messageId": "aa9040ea-4722-46ed-8d25-5b5afb515035",
+      "promptMessageId": "b38402c6-4241-4d2c-b713-2a2c84ef24bf",
+      "prompt": "@生圖 簡單雪紡深V兩截迷你三角短褲，用原配色",
+      "source": "https://chatgpt.com/backend-anon/share/6b387c7e-906c-83ec-b8de-e574d8dba6f5/file/file_00000000c468920b9cd8f9598caa382e",
+      "declaredWidth": 853,
+      "declaredHeight": 1843,
+      "promptReferenceFileIds": [
+        "file_00000000282c91faaa1ccad09f70cad3"
+      ],
+      "bytes": 2242100,
+      "sha256": "2c79e2b45c047c68acbb49c3f4b81e6d77e8b8c94a6071b847b794a80e493e83",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T04:28:05.706946+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-55.png",
+      "promptFile": "images/Dress3/深V服裝-55.md",
+      "addedAt": "2027-01-02T04:30:09.222291+00:00",
+      "addedOrder": 55
+    }
+  ]
+}

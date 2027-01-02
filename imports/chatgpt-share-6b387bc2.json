@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b387bc2-8540-83ee-b829-117ce0811114",
+  "shareId": "6b387bc2-8540-83ee-b829-117ce0811114",
+  "title": "帝王蝶人像描述",
+  "category": "Dress3",
+  "basename": "深V服裝",
+  "taskId": "t_5f1e387ba3da40678d9f",
+  "sourceJsonSHA256": "2599716a50b397b488974c0ee97cf2f0f56e4fa340dff825c8a53dcebaea7eeb",
+  "sourceFetchedAt": "2027-01-02T04:27:28.605436+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000022ac92a7a028dc4e4c24ad26",
+      "messageId": "db8b9089-ed19-46c0-9f4b-39cfad9cc7f0",
+      "promptMessageId": "b5acfff1-e36c-4b3e-a8c2-8cf6759996a0",
+      "prompt": "「BUTTERFLY | 帝王蝶」直式\n畫面中央是一位氣質冷豔空靈的20歲東亞女性，半身至大腿中段構圖，身體微側、頭部轉向鏡頭，眼神深邃帶點憂鬱與魅惑。她擁有白皙細膩的瓷肌，妝容精緻柔和，搭配大地琥珀色眼影、微霧面磚紅唇妝，耳際垂墜著華麗的復古金色雕花長耳環。深棕色蓬鬆長捲髮在左側肩前編成一條鬆散自然的麻花側辮，臉龐周圍留有隨風微亂的空氣感碎髮；兩隻栩栩如生的帝王蝶分別停駐在她左側太陽穴髮絲間與側邊髮辮上作為髮飾。她右手輕抬至胸前，纖細手指溫柔地握著一束橙色馬利筋（乳草花）花莖，左手自然垂落身側。\n\n簡單雪紡繡花深V兩截迷你三角短褲，色調由深琥珀橙、焦糖橘與半透明炭黑色交織而成。融入帝王蝶翅膀圖紋，展現鮮明的琥珀橙色羽翼、黑色脈絡與深色邊緣上的細小白色圓點。\n\n背景是遼闊溫暖的日光野花草甸，盛開著成片橙色馬利筋花叢與野生青草，遠方是籠罩在淡霧與柔光中的連綿山丘。數隻帝王蝶在畫面左側花朵旁與右上方的柔和天空背景中翩翩飛舞。採用柔焦金色時刻自然逆側光，暖陽微光穿透她的髮絲、透明袖紗與蝶翼，營造出柔和光暈與極致夢幻的淺景深散景效果。整體採暖色復古膠片質感調色，以琥珀橙、深黑、霧感鼠尾草綠與復古金為主。",
+      "source": "https://chatgpt.com/backend-anon/share/6b387bc2-8540-83ee-b829-117ce0811114/file/file_0000000022ac92a7a028dc4e4c24ad26",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2526593,
+      "sha256": "5f529e5267f91d9297ca9fdb9e8508a60b6ee7ece134b49c22b33cffc5bd13e5",
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T04:28:03.094163+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V服裝-45.png",
+      "promptFile": "images/Dress3/深V服裝-45.md",
+      "addedAt": "2027-01-02T04:30:09.222291+00:00",
+      "addedOrder": 45
+    }
+  ]
+}
