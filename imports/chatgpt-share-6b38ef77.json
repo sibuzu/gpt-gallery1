@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b38ef77-f6c0-83ee-81f4-d20c6a9daabf",
+  "shareId": "6b38ef77-f6c0-83ee-81f4-d20c6a9daabf",
+  "title": "AI重畫畫面人物",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_19e7a9c7ab5146aca1b3",
+  "sourceJsonSHA256": "68d671349a5b15456e0eda50a4ea8557def5a0be29627206aa87a37e0cebbf01",
+  "sourceFetchedAt": "2027-01-02T12:39:26.171382+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000009c9211a47301752dcdb07d",
+      "messageId": "52a5f62d-bb53-4f51-b6f2-0f8ca594091c",
+      "promptMessageId": "10af8a3b-1d4c-4757-9990-2f2dc87b41bf",
+      "prompt": "將畫面與人物重新用 ai 重畫，text, UI, scroll removed",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ef77-f6c0-83ee-81f4-d20c6a9daabf/file/file_00000000009c9211a47301752dcdb07d",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000fa1c921180bf0111b905b485"
+      ],
+      "sha256": "64ff63a948045793d193380b9c5532f68c0a42bec5224373550f5b498cab7caf",
+      "bytes": 2300713,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T12:39:47.452455+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-28.png",
+      "addedAt": "2027-01-02T12:39:47.477749+00:00",
+      "addedOrder": 28,
+      "promptFile": "images/Dress4/女團-28.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000003ab89211ab9cf263c92fdb57",
+      "messageId": "80f2012c-298d-4754-822f-feb74c26b8cd",
+      "promptMessageId": "56ae7c6b-1d40-44b0-85c5-4fc55a35a715",
+      "prompt": "@生圖 變假人，姿勢參考，保留頭髮、服飾",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ef77-f6c0-83ee-81f4-d20c6a9daabf/file/file_000000003ab89211ab9cf263c92fdb57",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "sha256": "65ad29f802b80e0b2ae70536736b8c1a4fc0bdfc06911b4ea2277aa41b37bb62",
+      "bytes": 2356782,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T12:39:46.432442+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-29.png",
+      "addedAt": "2027-01-02T12:39:47.477762+00:00",
+      "addedOrder": 29,
+      "promptFile": "images/Dress4/女團-29.md"
+    }
+  ]
+}
