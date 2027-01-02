@@ -16243,6 +16243,12 @@
       "source": "import:chatgpt-share-6b37fde2.json",
       "sha256": "79a0f2db506ec5400a3762bc472be87471caec1c96d4359292f7f546456d26be"
     },
+    "images/Dress4/水彩插畫-16.png": {
+      "addedAt": "2027-01-02T07:53:28.016090+00:00",
+      "addedOrder": 16,
+      "source": "import:chatgpt-share-6b38ac2a.json",
+      "sha256": "08c4ec8cca511e1ca3269397b8bb7b790c617071ef8ef678c1787ab9ddd27161"
+    },
     "images/Dress4/深V服裝2-01.png": {
       "addedAt": "2027-01-02T07:30:48.707087+00:00",
       "addedOrder": 1,

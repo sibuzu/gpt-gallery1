@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b38ac2a-eb84-83e8-8926-79259e8207ed",
+  "shareId": "6b38ac2a-eb84-83e8-8926-79259e8207ed",
+  "title": "健身人像生成限制",
+  "category": "Dress4",
+  "basename": "水彩插畫",
+  "taskId": "t_47af6ca5d4694ebf9cac",
+  "sourceJsonSHA256": "fdb553919f10f47354fb6575cdf5f78cc87bd45321a5c05570120ddc869e6453",
+  "sourceFetchedAt": "2027-01-02T07:53:24.534179+00:00",
+  "selection": "only generated image at index 2, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f5f49211865599e8b0189d61",
+      "messageId": "2b5c1e07-9beb-4d6b-a594-5f3d8a09270b",
+      "promptMessageId": "bbb21641-e9f5-4d3d-933e-d5ba1897c07c",
+      "prompt": "直式人像攝影，20歲東方女性，長捲棕髮配瀏海與十字耳環，胸部圓潤，輕笑直視鏡頭。她倚靠黑色多孔深蹲架，雙手在左手腕纏繞白色運動繃帶。人物服裝是霓虹手绘线条构成的艺术涂鸦。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，人物面部和服装细节清晰，人物面部和服装细节清晰，让人物看起来像穿着由霓虹线条构成的 cosplay outfit，避免呈现为真实布料服装。背景虚化自然。日光健身房場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ac2a-eb84-83e8-8926-79259e8207ed/file/file_00000000f5f49211865599e8b0189d61",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000872c91fabf43723a4a43dd3c",
+      "messageId": "1d2662d6-090d-4f27-84ef-537d69a45a0b",
+      "promptMessageId": "bdb4b6c6-6975-4819-9179-baab6967a6c5",
+      "prompt": "這張是你產生的，請改為流動水彩暈染與墨點，清新淡雅夢幻，細緻畫風。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ac2a-eb84-83e8-8926-79259e8207ed/file/file_00000000872c91fabf43723a4a43dd3c",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "imported",
+      "sha256": "08c4ec8cca511e1ca3269397b8bb7b790c617071ef8ef678c1787ab9ddd27161",
+      "bytes": 2783923,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T07:53:27.996984+00:00",
+      "image": "images/Dress4/水彩插畫-16.png",
+      "addedAt": "2027-01-02T07:53:28.016090+00:00",
+      "addedOrder": 16,
+      "promptFile": "images/Dress4/水彩插畫-16.md"
+    }
+  ]
+}
