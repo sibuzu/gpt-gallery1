@@ -3,7 +3,7 @@
   "shareId": "6b38cf1f-05d4-83e8-8209-e4f4938db367",
   "title": "聖誕舞台畫面描述",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_10ac5c7f20cd41faa4c5",
   "sourceJsonSHA256": "e7d90a211322e0c7464a482f6760c9e5c34f114f4f0bac5edfcacb03eed14f00",
   "sourceFetchedAt": "2027-01-02T10:20:13.995446+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T10:20:18.675140+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-60.png",
+      "image": "images/Dress4/女團-60.png",
       "addedAt": "2027-01-02T10:20:18.695655+00:00",
       "addedOrder": 60,
-      "promptFile": "images/Dress4/深V服裝2-60.md"
+      "promptFile": "images/Dress4/女團-60.md"
     }
   ]
 }

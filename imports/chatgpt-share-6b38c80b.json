@@ -3,7 +3,7 @@
   "shareId": "6b38c80b-c904-83ee-9887-2b0f2319d773",
   "title": "雪紡服裝生圖",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_2b3a17f7cbb9453393f6",
   "sourceJsonSHA256": "d2b4339b7c5d4af4374a404db525887862754c0519bf20b706f2ddd26a644f59",
   "sourceFetchedAt": "2027-01-02T09:49:48.264689+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T09:49:52.984839+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-56.png",
+      "image": "images/Dress4/女團-56.png",
       "addedAt": "2027-01-02T09:49:53.001231+00:00",
       "addedOrder": 56,
-      "promptFile": "images/Dress4/深V服裝2-56.md"
+      "promptFile": "images/Dress4/女團-56.md"
     }
   ]
 }

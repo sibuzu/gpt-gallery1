@@ -3,7 +3,7 @@
   "shareId": "6b38dc5e-9ca4-83e8-8bea-910a03b9cbc5",
   "title": "圖像提示拒絕",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_974cd4b8cddb49ddb369",
   "sourceJsonSHA256": "3ec5877fa88b13999a4048ab89aff9bfa79c3aa03e700461eea394f951a18bc7",
   "sourceFetchedAt": "2027-01-02T11:17:59.108200+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T11:18:02.897542+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-68.png",
+      "image": "images/Dress4/女團-68.png",
       "addedAt": "2027-01-02T11:18:02.925186+00:00",
       "addedOrder": 67,
-      "promptFile": "images/Dress4/深V服裝2-68.md"
+      "promptFile": "images/Dress4/女團-68.md"
     }
   ]
 }

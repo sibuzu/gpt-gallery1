@@ -3,7 +3,7 @@
   "shareId": "6b38df90-e02c-83e8-9dac-57563372546f",
   "title": "海灘團體寫真描述",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_46b77ea4ca44401a805e",
   "sourceJsonSHA256": "cf2e210ca987dc4ddb283b283bdffb45d00ac526ebac56acb1ead0564c289658",
   "sourceFetchedAt": "2027-01-02T11:30:36.245406+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T11:31:23.727434+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-71.png",
+      "image": "images/Dress4/女團-71.png",
       "addedAt": "2027-01-02T11:31:23.744888+00:00",
       "addedOrder": 71,
-      "promptFile": "images/Dress4/深V服裝2-71.md"
+      "promptFile": "images/Dress4/女團-71.md"
     }
   ]
 }

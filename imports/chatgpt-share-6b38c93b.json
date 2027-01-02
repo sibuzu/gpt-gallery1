@@ -3,7 +3,7 @@
   "shareId": "6b38c93b-78e4-83ec-999d-275bf57f7fbc",
   "title": "生成圖片限制\n",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_2583aa68fb6747f59afd",
   "sourceJsonSHA256": "4dc3e38ef18091af3cee96d6ad44def80979d021660ba537db7f59f7d659fdb9",
   "sourceFetchedAt": "2027-01-02T09:54:52.103195+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T09:54:57.052169+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-58.png",
+      "image": "images/Dress4/女團-58.png",
       "addedAt": "2027-01-02T09:54:57.072308+00:00",
       "addedOrder": 58,
-      "promptFile": "images/Dress4/深V服裝2-58.md"
+      "promptFile": "images/Dress4/女團-58.md"
     }
   ]
 }

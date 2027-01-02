@@ -3,7 +3,7 @@
   "shareId": "6b38c7fb-b840-83ec-9eae-27673ae5d303",
   "title": "AI重新繪圖",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_2b3a17f7cbb9453393f6",
   "sourceJsonSHA256": "f5929c4d6b3c494a24bdff4170e53b6861011bb6815275228789273d47cbfd5b",
   "sourceFetchedAt": "2027-01-02T09:49:48.394700+00:00",
@@ -37,10 +37,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T09:49:51.894845+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-55.png",
+      "image": "images/Dress4/女團-55.png",
       "addedAt": "2027-01-02T09:49:51.923315+00:00",
       "addedOrder": 55,
-      "promptFile": "images/Dress4/深V服裝2-55.md"
+      "promptFile": "images/Dress4/女團-55.md"
     }
   ]
 }

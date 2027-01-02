@@ -3,7 +3,7 @@
   "shareId": "6b38c396-f508-83ee-910e-8caa5d787c11",
   "title": "撰寫舞台攝影提示\n",
   "category": "Dress4",
-  "basename": "深V服裝2",
+  "basename": "女團",
   "taskId": "t_6537792e8e6547229c22",
   "sourceJsonSHA256": "1824fa346626217632e99dd28c82acb17c3f2a3e650914a50757701762510135",
   "sourceFetchedAt": "2027-01-02T09:31:21.427052+00:00",
@@ -34,10 +34,10 @@
       "mimeType": "image/png",
       "retrievedAt": "2027-01-02T09:31:27.085966+00:00",
       "status": "imported",
-      "image": "images/Dress4/深V服裝2-53.png",
+      "image": "images/Dress4/女團-53.png",
       "addedAt": "2027-01-02T09:31:27.109605+00:00",
       "addedOrder": 53,
-      "promptFile": "images/Dress4/深V服裝2-53.md"
+      "promptFile": "images/Dress4/女團-53.md"
     }
   ]
 }
