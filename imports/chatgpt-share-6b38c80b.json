@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b38c80b-c904-83ee-9887-2b0f2319d773",
+  "shareId": "6b38c80b-c904-83ee-9887-2b0f2319d773",
+  "title": "雪紡服裝生圖",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_2b3a17f7cbb9453393f6",
+  "sourceJsonSHA256": "d2b4339b7c5d4af4374a404db525887862754c0519bf20b706f2ddd26a644f59",
+  "sourceFetchedAt": "2027-01-02T09:49:48.264689+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d8209211ac991c7c9c527d61",
+      "messageId": "155fe633-b58e-4304-b7f8-dad1c01d9c6d",
+      "promptMessageId": "bbabb6e0-d07f-48fa-a758-b439172714c4",
+      "prompt": "好",
+      "source": "https://chatgpt.com/backend-anon/share/6b38c80b-c904-83ee-9887-2b0f2319d773/file/file_00000000d8209211ac991c7c9c527d61",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "sha256": "db4d66869b54dd18b66c5e2b6b26d924edc267ef113af735ad62e6fb9bd2f3fd",
+      "bytes": 2505572,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T09:49:52.984839+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-56.png",
+      "addedAt": "2027-01-02T09:49:53.001231+00:00",
+      "addedOrder": 56,
+      "promptFile": "images/Dress4/深V服裝2-56.md"
+    }
+  ]
+}
