@@ -16645,6 +16645,12 @@
       "source": "import:chatgpt-share-6b38d13a.json",
       "sha256": "d95257790e0c98560e04a8e13530ee65ce7c52964faa96777f0845ff04ad0694"
     },
+    "images/Dress4/深V服裝2-64.png": {
+      "addedAt": "2027-01-02T10:30:54.143653+00:00",
+      "addedOrder": 64,
+      "source": "import:chatgpt-share-6b38d197.json",
+      "sha256": "a311ffe8b580d014475f02f12ad7d748f1a0b8d38d1477fb23966735f7564ef6"
+    },
     "images/Dress4/雪紡-01.png": {
       "addedAt": "2027-01-01T11:46:45.500049+00:00",
       "addedOrder": 1,

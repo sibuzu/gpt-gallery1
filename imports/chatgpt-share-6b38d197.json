@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38d197-07c8-83ec-8957-609c81247ffb",
+  "shareId": "6b38d197-07c8-83ec-8957-609c81247ffb",
+  "title": "撰寫合影圖像描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_e0674b1260bc49b697b3",
+  "sourceJsonSHA256": "987287291a1c7163fcbdb878f2c6182a75a8d6f49c1c65c8db70d6dd4b2af191",
+  "sourceFetchedAt": "2027-01-02T10:30:48.892248+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000eb5c92118dfc6aaa4ce92a01",
+      "messageId": "df9a7bef-5ccd-4637-8e69-b3d5cc648eea",
+      "promptMessageId": "5963524a-086f-4d88-9061-8b82a816988b",
+      "prompt": "橫式16:9寫實攝影，晴朗日光下的海港頂樓天台，背景為藍天白雲、金屬欄杆及微虛化的藍色港灣與城市建築，淺景深聚焦人物。10位20歲東方甜美女性分為前後兩排面向鏡頭燦笑合影，皆具圓潤胸型，統一穿著白色雪紡深V兩截式短版上衣與深藍色雪紡迷你三角短褲，露出腰身與修長雙腿。後排4人站立，由左至右：(1) 淺棕低馬尾、空氣瀏海，右手舉頭側比YA；(2) 紅棕高半紮髮、薄瀏海，微歪頭，右手於臉旁比YA；(3) 深棕側辮垂右肩、薄瀏海，右臂斜高舉向左上比YA，左手輕托下巴；(4) 棕半紮長髮、空氣瀏海，右手於臉旁比YA，左臂筆直高舉過頭比YA。前排6人微屈膝前傾，由左至右：(5) 深棕高雙馬尾、齊薄瀏海，右手前伸比YA，左手於臉旁比YA；(6) 紅棕長直髮披肩、薄瀏海，右手靠臉旁比YA，左手扶膝；(7) 黑棕低馬尾、空氣瀏海，居中略靠前，右手伸近鏡頭比YA，左手於臉旁比YA；(8) 黑長直髮中分薄瀏海，左手前伸比YA，右臂自然垂放；(9) 深棕半紮中長髮、薄瀏海，微側頭，左手斜前伸比YA，右臂自然下垂；(10) 粉紅微編髮長髮、空氣瀏海，右手靠臉旁比YA，左手朝右下前伸比YA。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38d197-07c8-83ec-8957-609c81247ffb/file/file_00000000eb5c92118dfc6aaa4ce92a01",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000bac8921192c55ec7a97bef58"
+      ],
+      "sha256": "a311ffe8b580d014475f02f12ad7d748f1a0b8d38d1477fb23966735f7564ef6",
+      "bytes": 2193671,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T10:30:54.121770+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-64.png",
+      "addedAt": "2027-01-02T10:30:54.143653+00:00",
+      "addedOrder": 64,
+      "promptFile": "images/Dress4/深V服裝2-64.md"
+    }
+  ]
+}
