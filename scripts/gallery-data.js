@@ -1,6 +1,16 @@
 window.__GALLERY_IMAGES__ = [
   {
     "category": "Dress4",
+    "src": "images/Dress4/深V服裝2-55.png",
+    "hasDescription": true,
+    "title": "深V服裝2-55",
+    "width": 954,
+    "height": 1648,
+    "addedAt": "2027-01-02T15:36:27.542692+00:00",
+    "addedOrder": 55
+  },
+  {
+    "category": "Dress4",
     "src": "images/Dress4/深V服裝2-54.png",
     "hasDescription": true,
     "title": "深V服裝2-54",

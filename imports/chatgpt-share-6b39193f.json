@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b39193f-f4f0-83e8-a46e-62f79c33321a",
+  "shareId": "6b39193f-f4f0-83e8-a46e-62f79c33321a",
+  "title": "雪紡穿搭生圖拒絕\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_9e61de1292624c1e8bd4",
+  "sourceJsonSHA256": "73c791490a5023c131e4269e23e60dcb7d2df8b1b88b16c4e383c8d25fb2d743",
+  "sourceFetchedAt": "2027-01-02T15:36:23.895218+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000007bd0921192775c9c628826ca",
+      "messageId": "21fa5169-3fee-4fb1-a1e5-655d9d4f1c8c",
+      "promptMessageId": "3259cee0-d323-401d-b7fe-fc13a8fde4c2",
+      "prompt": "@生圖 全部雪紡深V兩截迷你三角短裙",
+      "source": "https://chatgpt.com/backend-anon/share/6b39193f-f4f0-83e8-a46e-62f79c33321a/file/file_000000007bd0921192775c9c628826ca",
+      "declaredWidth": 954,
+      "declaredHeight": 1648,
+      "promptReferenceFileIds": [
+        "file_000000007a7491fa8a095a27227486be"
+      ],
+      "sha256": "3a71789c52fabf734cafc0429410429aecee330e744d3b2251d9f485df2ace51",
+      "bytes": 2464383,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T15:36:27.514184+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-55.png",
+      "addedAt": "2027-01-02T15:36:27.542692+00:00",
+      "addedOrder": 55,
+      "promptFile": "images/Dress4/深V服裝2-55.md"
+    }
+  ]
+}
