@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38d444-2cd8-83e8-a286-b3dcc0c3eb2f",
+  "shareId": "6b38d444-2cd8-83e8-a286-b3dcc0c3eb2f",
+  "title": "海灘寫真描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_6bcb571d5dc342abb9e5",
+  "sourceJsonSHA256": "be8175e4747c00073c22dfd5155362771d5c3fabb83cc399273f554cd8ef6350",
+  "sourceFetchedAt": "2027-01-02T10:41:55.339116+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f1fc9211bc2e76480881f9bf",
+      "messageId": "08c7c0a3-3da1-4157-8993-b388cdd5ab32",
+      "promptMessageId": "a53c16fd-d4d2-4969-a9aa-8a7421890b99",
+      "prompt": "橫式陽光海灘寫真，明亮自然光，五位20歲東方甜美女性在濕潤反光的淺水沙灘上直視鏡頭，神情溫柔甜美，皆胸部圓潤、身穿雪紡深V兩截迷你三角短褲，分前後兩排合照：後排左側為黑髮高馬尾與空氣瀏海女子，戴白花髮飾與長耳環，穿淺藍色款，向右側跪姿前傾並單手撐沙；後排中央為金色短鮑伯女子，戴側邊花飾，穿碎花款，跪坐微前傾並左手托腮；後排右側為深棕長捲髮女子，戴銀灰花飾與小耳環，穿深藍色款，向左側跪姿前傾並左手撐沙；前排左側為深棕短鮑伯女子，戴白花髮夾，穿鵝黃色款，俯臥沙灘上、雙腿彎曲翹起雙腳、單手托腮；前排右側為深棕捲髮雙馬尾女子，戴黑白花朵蝴蝶結髮飾，穿棕色碎花款，俯臥沙灘上、雙腳向後翹起、雙手托腮。背景為閃耀波光的藍綠色大海、白色浪花、淡藍晴空與遠方右側綠色海岸山丘。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38d444-2cd8-83e8-a286-b3dcc0c3eb2f/file/file_00000000f1fc9211bc2e76480881f9bf",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000000d789211a9ba8f177e7a5bdd"
+      ],
+      "sha256": "03cab5288b34e72ba876ff0088976da7b71458744672ca6b832a8be2bf30c293",
+      "bytes": 2491396,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T10:41:59.866300+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-66.png",
+      "addedAt": "2027-01-02T10:41:59.877791+00:00",
+      "addedOrder": 66,
+      "promptFile": "images/Dress4/深V服裝2-66.md"
+    }
+  ]
+}
