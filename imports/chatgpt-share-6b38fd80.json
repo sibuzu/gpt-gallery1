@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38fd80-c674-83ee-9262-bc2b279ded77",
+  "shareId": "6b38fd80-c674-83ee-9262-bc2b279ded77",
+  "title": "舞台圖像提示拒絕\n",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_119259f4b6e24cfd8a5f",
+  "sourceJsonSHA256": "5900f54f5e925fd25c3b9fb50a738036fed4b63e3b53ef82eb626aad9d3fb8c9",
+  "sourceFetchedAt": "2027-01-02T13:38:02.380863+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000cc3491fa9cf93e8dda02c396",
+      "messageId": "7232b915-0851-4df5-9b54-b4f63ee2b7c8",
+      "promptMessageId": "9938b070-9901-4d85-8757-0cf6939c525c",
+      "prompt": "16:9橫式廣角超寫實棚拍攝影，25位20歲東方甜美女性呈對稱V字弧形團體陣列合影於華麗偶像電視舞台上，全員臉型甜美、五官細膩、神態溫柔微笑，保留真實自然的真人肌膚質感、細微毛孔與柔和光澤，體態纖細且胸部圓潤飽滿。全員皆身穿對應各自色系的輕盈「雪紡深V兩截式短版上衣與迷你三角短褲」套裝，依角色搭配蕾絲、荷葉邊、蓬袖、刺繡織帶或蝴蝶結飾邊。\n\n\n\n**前排跪姿（10人，自中向外雙膝跪於反光地板，皆雙手胸前比愛心）：**\n\n\n\n1. 正中前鋒：柔粉綴垂直刺繡緞帶，深色長髮配粉花飾。\n2. 正中左：淺粉綴白蕾絲，深髮配白髮箍。\n3. 左二：亮粉多層荷葉邊，紮馬尾配粉花飾。\n4. 左三：橘紅綴金白織帶，深髮配紅蝴蝶結。\n5. 左四：深酒紅蕾絲，深色長微捲髮配紅飾。\n6. 最左：亮紅粉荷葉邊，深髮。\n7. 正中右：淡紫綴白蕾絲，深髮配白髮箍。\n8. 右二：深紫羅蘭多層荷葉，白金金髮齊瀏海。\n9. 右三：深鈷藍白刺繡碎花（略靠後），深髮。\n10. 最右：深寶藍層次荷葉，深髮配藍飾。\n\n**中排（9人，站姿或半跪錯落於前排後方，除特別註明外皆雙手胸前比愛心）：**\n\n11\\. 最左後（左紅拱門圓環前）：紅白荷葉，深髮。\n\n12\\. 左二：紅白印花，深髮配白髮箍。\n\n13\\. 左三：柔桃粉白蕾絲，深長髮。\n\n14\\. 左四：亮金黃，深髮，頭微傾，雙手於臉側胸前比愛心。\n\n15\\. 左中：奶油米白，深長髮配小白蝴蝶結。\n\n16\\. 右中：薄荷綠，深髮配白薄荷蝴蝶結。\n\n17\\. 右二：祖母綠白蕾絲，深髮配白飾。\n\n18\\. 右三（紫金髮左後）：中紫蓬袖白飾，深髮。\n\n19\\. 右四（祖母綠右後略低）：淺粉藍，深髮配白飾。\n\n\n\n**後排站姿（6人，自左至右）：**\n\n20\\. 左一：亮橘荷葉，深髮配橘蝴蝶結，胸前比愛心。\n\n21\\. 左二：鮭魚桃粉，深髮配小髮飾，胸前比愛心。\n\n22\\. 左三：檸檬黃，深髮配黃白飾，胸前比愛心。\n\n23\\. 右一（薄荷綠後方）：冰淺藍，深髮配白蝴蝶結，雙臂高舉頭頂比出大愛心。\n\n24\\. 右二：淺藍紫（長春花紫），深髮配白蝴蝶結，胸前比愛心。\n\n25\\. 右三：天空藍白荷葉，深髮配淺藍蝴蝶結，胸前比愛心。\n\n\n\n背景與光影：光滑淺紫白色鏡面舞台地板，繪有弧形深色定位邊線並映出柔和倒影；舞台中央矗立纏繞粉、紫、藍、黃彩色燈點緞帶的亮粉紅螺旋塔，塔頂飾白色光芒星芒；左右兩側為嵌滿白燈泡的桃紅半圓拱門，內嵌深藍底發光白圓環；上方左右懸掛紫粉燈泡框LED螢幕，顯示彩繪幾何「LAB.」字樣（中央塔後隱現「B.」）；深海軍藍背板佈滿水平發光霓虹燈條與四顆同心金黃圓環燈。均勻明亮的前側與頂部棚拍光線，自然景深、細節銳利、電影級真實質感?",
+      "source": "https://chatgpt.com/backend-anon/share/6b38fd80-c674-83ee-9262-bc2b279ded77/file/file_00000000cc3491fa9cf93e8dda02c396",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000ba4c921194c4dd06fc975de8"
+      ],
+      "sha256": "08bdb5a7b9a8ea3b0635ae77d6ba350481ffc92015075538551fccf4b67656b7",
+      "bytes": 2937272,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:38:07.869259+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-38.png",
+      "addedAt": "2027-01-02T13:38:07.883302+00:00",
+      "addedOrder": 38,
+      "promptFile": "images/Dress4/女團-38.md"
+    }
+  ]
+}

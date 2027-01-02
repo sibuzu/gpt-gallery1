@@ -1,0 +1,68 @@
+{
+  "source": "https://chatgpt.com/share/6b38fd65-2c28-83e8-8067-f56bd56ee32c",
+  "shareId": "6b38fd65-2c28-83e8-8067-f56bd56ee32c",
+  "title": "AI重畫畫面人物\n",
+  "category": "Dress4",
+  "basename": "女團",
+  "taskId": "t_119259f4b6e24cfd8a5f",
+  "sourceJsonSHA256": "dad12d18e7e232bd632b04d10181315d7879452f7a134ec4be8e37ebcdd5e25c",
+  "sourceFetchedAt": "2027-01-02T13:38:01.821021+00:00",
+  "selection": "only generated image at index 1, as requested",
+  "sourceImageReferenceCount": 3,
+  "sourceImageCount": 3,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 2,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000085c0921196136628e9cd31b9",
+      "messageId": "573c5a70-1b7a-4804-aab3-3630b4daf0bf",
+      "promptMessageId": "9fadc813-156f-4e78-9e7d-5c61370d344d",
+      "prompt": "將畫面與人物重新用 ai 重畫，text, UI, scroll removed",
+      "source": "https://chatgpt.com/backend-anon/share/6b38fd65-2c28-83e8-8067-f56bd56ee32c/file/file_0000000085c0921196136628e9cd31b9",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000b25892118d96b641eb1711b8"
+      ],
+      "sha256": "5b2e3ba88a93bf0d4a5d6a31f4180cb9e03a123eccc12bc8624108e85ab43c07",
+      "bytes": 2573463,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T13:38:06.689611+00:00",
+      "status": "imported",
+      "image": "images/Dress4/女團-37.png",
+      "addedAt": "2027-01-02T13:38:06.710486+00:00",
+      "addedOrder": 37,
+      "promptFile": "images/Dress4/女團-37.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000324492119ca660de57f2de31",
+      "messageId": "c2937401-20c8-4480-a69f-7c675a91c8aa",
+      "promptMessageId": "372af384-83a6-49e5-8502-7b5be1bb94e0",
+      "prompt": "作 clip，把沒有人物的背景 clip 掉一些",
+      "source": "https://chatgpt.com/backend-anon/share/6b38fd65-2c28-83e8-8067-f56bd56ee32c/file/file_00000000324492119ca660de57f2de31",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "status": "not_selected"
+    },
+    {
+      "index": 3,
+      "fileId": "file_00000000050c91faacb3df6a8313eac4",
+      "messageId": "821e60e2-4268-4a4f-bc28-2fc4d8f001c5",
+      "promptMessageId": "674045a3-da8e-4f0a-8733-e6710f6ede43",
+      "prompt": "@生圖 變木質假人，姿勢參考，保留頭髮、服飾",
+      "source": "https://chatgpt.com/backend-anon/share/6b38fd65-2c28-83e8-8067-f56bd56ee32c/file/file_00000000050c91faacb3df6a8313eac4",
+      "declaredWidth": 1670,
+      "declaredHeight": 941,
+      "status": "not_selected"
+    }
+  ]
+}
