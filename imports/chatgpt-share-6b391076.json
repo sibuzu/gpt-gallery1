@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b391076-b61c-83ec-85df-76419cee400c",
+  "shareId": "6b391076-b61c-83ec-85df-76419cee400c",
+  "title": "水下人像攝影描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_5823cf4b1d414aa58b3a",
+  "sourceJsonSHA256": "4b9ebbaa6858eeaba72328efecc0a815dbe5d34419e2aee1fba3298d7a6caad9",
+  "sourceFetchedAt": "2027-01-02T15:23:30.355542+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000249491fab5293270c3d5bd7f",
+      "messageId": "8d10e71a-505d-4236-97ce-e170d7592b15",
+      "promptMessageId": "3a60c93b-9546-4618-9a52-db06cf390063",
+      "prompt": "直式構圖，9:16超寫實水下人像攝影。畫面中央偏右為一名20歲東方甜美女性，胸部圓潤，具超寫實真人肌膚質感、細微毛孔與細膩五官，頭微微低垂偏向左側，雙眼輕閉、雙唇微張，神情恬靜柔美；深棕色長捲髮隨水流向上與向左飄散。她呈四分之三側面朝左微仰懸浮於水中，左臂高舉過頭屈肘、手腕輕彎向右上方，右臂斜向左下前景伸展、掌心朝上指尖微張，腰部輕轉，右腿微屈向前。她身穿香檳米色半透明雪紡深V兩截迷你三角短褲，肩帶與邊緣綴有細緻金色葉紋刺繡，長條薄紗飄帶隨水流在身周環繞飛舞。場景為幽深翠綠水底，左側及左上角蔓延覆蓋苔蘚的暗色樹枝；頂端水面微晃，溫暖金黃陽光自右上角斜射入水形成光束，照亮透光雪紡、漂浮髮絲與細膩膚質，冷暖對比鮮明，無文字浮水印。",
+      "source": "https://chatgpt.com/backend-anon/share/6b391076-b61c-83ec-85df-76419cee400c/file/file_00000000249491fab5293270c3d5bd7f",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "eec549a297792095b482e81553d69e51358101e93c5620f22f0c1f6ce1cba9ca",
+      "bytes": 2517501,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T15:23:40.281691+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-51.png",
+      "addedAt": "2027-01-02T15:23:40.299975+00:00",
+      "addedOrder": 51,
+      "promptFile": "images/Dress4/深V服裝2-51.md"
+    }
+  ]
+}

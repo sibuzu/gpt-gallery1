@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b390fbe-a8ac-83e8-bb98-490ac69b2975",
+  "shareId": "6b390fbe-a8ac-83e8-bb98-490ac69b2975",
+  "title": "奇幻雙重曝光人像人體藝術",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_5823cf4b1d414aa58b3a",
+  "sourceJsonSHA256": "9924af5566d2d1e826547df19f740fdd4c58224c1d52e5377cb8281a1ce0c9a0",
+  "sourceFetchedAt": "2027-01-02T15:23:29.885706+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000d3f091fab5145cd7d569d563",
+      "messageId": "4df3770b-6334-46f8-b2a7-f183c93605d6",
+      "promptMessageId": "49d123cf-0468-49f2-9461-d8d6b5a2a100",
+      "prompt": "直式9:16超寫實奇幻人像攝影，雙重曝光合成，明亮粉紫與冰藍光暈氛圍，保留真實真人肌膚質感、細微毛孔與細膩五官。前景中偏左下方為一名20歲甜美東方女性全身像，正面直視鏡頭，紅潤雙唇，金色長捲髮中混鮮紅挑染與髮尾，戴閃亮長耳環；胸部圓潤，身穿雪紡深V兩截迷你三角短褲，腳踩透明銀色細帶高跟涼鞋；姿勢正面邁步，右腳向前微交叉於左腳前，雙臂微張自然下垂、手指放鬆，背後展半透明虹彩水晶蝶翼，腰際延伸大幅捲曲的虹光透明薄紗飄帶鋪滿反光地面。背景右上方疊合同一女性的巨型側面半透明肖像，臉朝右仰望天際，髮絲向外化為粉紅櫻花枝葉、飛舞花瓣與鮮紅光霧，輪廓內融合漂浮尖塔城堡、紫色雲霧山巒瀑布、柔光滿月與閃爍星雲微光，柔和逆光將兩層人物與仙境無縫融合。",
+      "source": "https://chatgpt.com/backend-anon/share/6b390fbe-a8ac-83e8-bb98-490ac69b2975/file/file_00000000d3f091fab5145cd7d569d563",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "71efacc7df92c91629c62dbe8e6f12a186377878b5efd418a161b82f439c2ae2",
+      "bytes": 2716156,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T15:23:38.372467+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-50.png",
+      "addedAt": "2027-01-02T15:23:38.391739+00:00",
+      "addedOrder": 50,
+      "promptFile": "images/Dress4/深V服裝2-50.md"
+    }
+  ]
+}

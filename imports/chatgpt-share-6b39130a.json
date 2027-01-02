@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b39130a-c54c-83ec-8bdc-ead5bf6bb619",
+  "shareId": "6b39130a-c54c-83ec-8bdc-ead5bf6bb619",
+  "title": "超寫實團體攝影描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_5823cf4b1d414aa58b3a",
+  "sourceJsonSHA256": "4f3fb5c16b234c00dfbb83378e5c8e31e849b0d3b813bdb5c894054e2a063556",
+  "sourceFetchedAt": "2027-01-02T15:23:31.195244+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000eb8092118a4f844758d5cb6e",
+      "messageId": "257e9ecf-12c9-4a01-9709-50221797cb73",
+      "promptMessageId": "ec1cc209-953d-4f00-befc-74ea864314e8",
+      "prompt": "直式超寫實團體攝影，11位20歲東方甜美女性依三排（後4、中4、前3）聚在淺灰石階上，背景為深棕木門與淺色石牆，柔和戶外自然光。全員胸部圓潤，留輕薄瀏海，穿雪紡深V兩截迷你三角短褲，每個人顏色都不相同，裸腿搭黑色低跟鞋，具備超寫實真人肌膚質感、細微毛孔與細膩臉部五官。後排站立：左一長直髮微笑、右手舉臉旁比橫向YA；左二長直髮露齒甜笑；左三短髮塞耳後燦笑、右手於下巴旁比YA；右一高紮髮微笑、左手舉臉旁食指向上。中排半坐階梯：左一低綁髮歪頭淡笑、雙腿斜向左、雙手疊於大腿；左二高盤髮露齒大笑；左三綁髮前傾靠向左側微笑、右手輕貼胸前鎖骨；右一長直髮淡笑、左臂前伸開掌、雙腿斜向右。前排坐下層並併攏雙腿：左一低側馬尾露齒笑、右臂朝前開掌、左手放腿上；中段長直髮甜笑、雙手胸前比雙YA；右一綁髮微歪頭淡笑、左臂朝前開掌、右手放腿上。層次自然，神態清晰生動。",
+      "source": "https://chatgpt.com/backend-anon/share/6b39130a-c54c-83ec-8bdc-ead5bf6bb619/file/file_00000000eb8092118a4f844758d5cb6e",
+      "declaredWidth": 1055,
+      "declaredHeight": 1491,
+      "promptReferenceFileIds": [
+        "file_00000000886c91fab695cf3022a05bda"
+      ],
+      "sha256": "c98e07ba07db3792ec2292d408dfdf337bb29a00d66179f1d6100af6f1e304d6",
+      "bytes": 2868905,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T15:23:42.412549+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-53.png",
+      "addedAt": "2027-01-02T15:23:42.431391+00:00",
+      "addedOrder": 53,
+      "promptFile": "images/Dress4/深V服裝2-53.md"
+    }
+  ]
+}

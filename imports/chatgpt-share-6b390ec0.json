@@ -1,0 +1,43 @@
+{
+  "source": "https://chatgpt.com/share/6b390ec0-8cb4-83ec-9277-91605d7acb64",
+  "shareId": "6b390ec0-8cb4-83ec-9277-91605d7acb64",
+  "title": "街拍寫真描述",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_5823cf4b1d414aa58b3a",
+  "sourceJsonSHA256": "a082311f0ecca4427b35499e9f0d942a5edf72e7ed35c8676f46adb0d6bc41a8",
+  "sourceFetchedAt": "2027-01-02T15:23:29.395873+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000a85c921191499218791d6dc3",
+      "messageId": "60928532-e4bb-4a90-a94d-6eb1baef5f24",
+      "promptMessageId": "df7f77c6-5dcf-4e20-9df6-c335d315f530",
+      "prompt": "直式街拍寫真，自然日光。深黑色磚牆繪有藍、粉、黃、橘抽象彩繪流線，下方為水泥人行道與牆縫雜草。左側前景站著一名20歲東方甜美女性，胸部圓潤，具超寫實真人肌膚質感、細微毛孔與細膩五官，及肩微捲髮、戴焦橘貝雷帽，穿雪紡深V兩截迷你三角短褲，右肩背黃包、穿白球鞋；她左腳著地、右腿後勾，甜笑看鏡頭，左手舉高腳杯至中央。右側滿版巨大壁畫同步繪製同一名女性，透出磚縫與筆觸肌理，戴焦橘貝雷帽、微捲髮，穿同款雪紡深V兩截迷你三角短褲且胸型圓潤，低頭甜笑，左臂垂落，右臂舉起傾倒透明玻璃酒瓶。金黃酒液自瓶口傾瀉入左側酒杯，形成錯位互動，光影均勻銳利。",
+      "source": "https://chatgpt.com/backend-anon/share/6b390ec0-8cb4-83ec-9277-91605d7acb64/file/file_00000000a85c921191499218791d6dc3",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "sha256": "994b76b77325afd25984e6c8c7091d3187bb4712901f46500da414aa633e366f",
+      "bytes": 3679645,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T15:23:37.372868+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-49.png",
+      "addedAt": "2027-01-02T15:23:37.387514+00:00",
+      "addedOrder": 49,
+      "promptFile": "images/Dress4/深V服裝2-49.md"
+    }
+  ]
+}
