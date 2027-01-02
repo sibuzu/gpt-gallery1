@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b38dc24-de48-83ec-8a9e-b77db5865f65",
+  "shareId": "6b38dc24-de48-83ec-8a9e-b77db5865f65",
+  "title": "生成秋日合照\n",
+  "category": "Dress4",
+  "basename": "深V服裝2",
+  "taskId": "t_974cd4b8cddb49ddb369",
+  "sourceJsonSHA256": "e39bf4ff98dae23c604c66aedcd6b46a597da6f54c37f5a5e88adf6e68b705d2",
+  "sourceFetchedAt": "2027-01-02T11:17:59.158192+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000e218921194573247af1b0343",
+      "messageId": "0a5042dc-6ecc-4ca3-a0d5-8ec32ba97b0d",
+      "promptMessageId": "0a3556cd-0765-4264-9e1c-193e3c55a450",
+      "prompt": "橫式16:9戶外寫實合照，十位20歲甜美東方女性於秋日暖陽下的復古紅磚建築庭院前分成前後兩排，背景左側有白框格窗與木長椅，右側磚柱垂掛橘紅黃秋花串與枯黃灌木，不規則石板地散落秋葉。全員身材勻稱、胸部圓潤，身穿雪紡深V兩截式短版上衣與迷你三角短褲，搭配白色及膝長襪與黑色厚底樂福鞋，直視鏡頭。後排五人站立（左至右）：最左深棕長髮別側邊黑蝴蝶結，微歪頭淺笑，右手五指張開舉耳旁、左手微彎貼左頰；左二淺棕直髮戴米白貝雷帽，微笑，右臂外展五指張開於太陽穴旁、左手貼左頰；中間黑長髮齊劉海，微傾燦笑，右手張開舉耳旁、左手貼左頰；右二金棕髮側戴紅花飾，露齒甜笑，右手高舉張開、左手貼左頰；最右黑微捲長髮，雙腳略開微笑，鏡像姿勢為右手貼右頰、左手張開舉左耳旁。前排五人蹲跪（左至右）：最左淺棕長髮戴深色髮箍，膝朝左跪坐微笑，右手張開舉耳旁、左手貼左頰；左二深棕長髮戴黑髮箍，低蹲膝朝左淺笑，右手張開舉耳側、左手貼左頰；正中前景黑中短髮戴黑貝雷帽，燦笑露齒，右膝跪地左足踩穩，白襪帶雙深色橫條，右手張開舉耳旁、左手貼左頰；右二紅棕長髮頂戴深紅大蝴蝶結，神情恬靜微抿嘴，跪蹲膝朝左，右手張開舉耳側、左手貼左頰；最右黑長髮空氣劉海，跪坐挺胸微笑，右手張開舉耳旁、左手貼左頰。暖金色側光，柔和淺景深，清晰呈現所有人物與服裝細節。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38dc24-de48-83ec-8a9e-b77db5865f65/file/file_00000000e218921194573247af1b0343",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000941c92119f6574a4d0b79337"
+      ],
+      "sha256": "c537199a4bed0a71e34d7c1d5deab38af1c954b5e1909f2a79bc9b3fa101119a",
+      "bytes": 2877065,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T11:18:03.837371+00:00",
+      "status": "imported",
+      "image": "images/Dress4/深V服裝2-68.png",
+      "addedAt": "2027-01-02T11:18:03.853932+00:00",
+      "addedOrder": 68,
+      "promptFile": "images/Dress4/深V服裝2-68.md"
+    }
+  ]
+}
