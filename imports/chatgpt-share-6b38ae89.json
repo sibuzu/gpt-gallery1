@@ -1,0 +1,54 @@
+{
+  "source": "https://chatgpt.com/share/6b38ae89-0588-83ec-9ae0-1f9a88ddbaff",
+  "shareId": "6b38ae89-0588-83ec-9ae0-1f9a88ddbaff",
+  "title": "分支 · 健身人像生成限制",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_1721bd3f6e214697be0a",
+  "sourceJsonSHA256": "12451aab7af04bdce6a0074985f05c2f89475b1a9f93de7b9b2be64971f1bdba",
+  "sourceFetchedAt": "2027-01-02T08:02:21.966216+00:00",
+  "selection": "only generated image at index 2, as requested",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 1,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000f5f49211865599e8b0189d61",
+      "messageId": "2b5c1e07-9beb-4d6b-a594-5f3d8a09270b",
+      "promptMessageId": "bbb21641-e9f5-4d3d-933e-d5ba1897c07c",
+      "prompt": "直式人像攝影，20歲東方女性，長捲棕髮配瀏海與十字耳環，胸部圓潤，輕笑直視鏡頭。她倚靠黑色多孔深蹲架，雙手在左手腕纏繞白色運動繃帶。人物服裝是霓虹手绘线条构成的艺术涂鸦。画面中的 doodle graphics 形成若隐若现的视觉错觉感，突出身体线条和优美轮廓，人物面部和服装细节清晰，人物面部和服装细节清晰，让人物看起来像穿着由霓虹线条构成的 cosplay outfit，避免呈现为真实布料服装。背景虚化自然。日光健身房場景",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ae89-0588-83ec-9ae0-1f9a88ddbaff/file/file_00000000f5f49211865599e8b0189d61",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "status": "not_selected"
+    },
+    {
+      "index": 2,
+      "fileId": "file_000000004970920b90021d8864c5370c",
+      "messageId": "7a5cea90-33a9-42d2-95d1-03e733eedd6d",
+      "promptMessageId": "c272a302-c739-4241-a8f0-c54a6b9d01d2",
+      "prompt": "這張是你產生的，請改為 當代數位水墨混合故障藝術插畫風格。\n\n【2. 主體特徵與結構元素】：- 主體特徵：年輕女性肖像，女子之五官輪廓、髮型與髮色完全按照墊圖設定還原。- 特殊結構與細節：人物臉頰、頸部與髮絲邊緣融合大量幾何像素方塊與數位故障解構元素，由黑、灰、白與鮮紅小方塊重疊交錯；臉部下方與頸部延伸出垂直白色發光光束與細微光點流蘇，結合豪邁的水墨筆觸與幾何線條切割質感。- 環境背景：極簡純淨米白色紙張質感背景，散落零星半透明灰色幾何方塊。\n【3. 色彩與光影】：- 強烈黑白明暗對比與垂直高光光束，細膩凸顯水墨暈染與幾何像素的銳利邊緣。- 主要配色為水墨黑、冷暖灰階、米白留白與點綴性鮮紅色，整體氛圍前衛、神祕且具超現實數位解構張力。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38ae89-0588-83ec-9ae0-1f9a88ddbaff/file/file_000000004970920b90021d8864c5370c",
+      "declaredWidth": 1083,
+      "declaredHeight": 1453,
+      "sha256": "6a66813e6b1941d948de03faac573fbaaa920137924d19838e825c8155fec39c",
+      "bytes": 3277275,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:02:25.515974+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-64.png",
+      "addedAt": "2027-01-02T08:02:25.540270+00:00",
+      "addedOrder": 64,
+      "promptFile": "images/Dress3/水墨解構-64.md"
+    }
+  ]
+}

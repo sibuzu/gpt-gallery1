@@ -1,0 +1,64 @@
+{
+  "source": "https://chatgpt.com/share/6b38aecd-1f34-83ec-b2fe-0ad8d83e1b6d",
+  "shareId": "6b38aecd-1f34-83ec-b2fe-0ad8d83e1b6d",
+  "title": "聖誕合照畫面生成",
+  "category": "Dress3",
+  "basename": "水墨解構",
+  "taskId": "t_1721bd3f6e214697be0a",
+  "sourceJsonSHA256": "73979c94496e33bd5fe604dfe28e346df70c0f2b891e6524f2350bc46ff70dc8",
+  "sourceFetchedAt": "2027-01-02T08:02:21.986214+00:00",
+  "selection": "all generated images; check from the end and stop at the first existing gallery1 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery1 only; content SHA-256, including earlier batch images",
+  "imported": 1,
+  "duplicateSkipped": 1,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": {
+    "index": 1,
+    "sha256": "c2e82a6e1d52dd5bf7c64e0b5455c2d695cb5791d7b3aee183ddb75103f760b8",
+    "duplicateOf": "images/Dress4/深V服裝2-39.png"
+  },
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000a72091faa40a8c7ca608be28",
+      "messageId": "826c8b2c-fe81-41d7-97d0-975dfb458a64",
+      "promptMessageId": "a5fcb0a4-0115-480b-b65a-eb8f5f1ee79b",
+      "prompt": "直式 9:16 寫實攝影，六位20歲甜美東方女性的單一畫面合照（前後錯落，非六宮格或拼貼）。六人面容甜美、胸部圓潤，皆穿雪紡深V兩截上衣與迷你三角短褲，各依特色配色並飾白毛滾邊：後左淺金棕波浪髮，駝色搭棕腰帶，戴聖誕帽捧紅金禮盒；後中黑短髮，黑色搭紅緞帶與金紋，戴麋鹿角與頸環；後右銀白長直髮，冰藍搭雪花紋與白毛球結；前左淺粉長直髮，淺粉搭雪花紋、白毛球與粉結；前中酒紅棕雙馬尾，紅格紋搭白毛球、棕腰帶與紅格髮結；前右金長直髮，坐禮盒上，焦糖金棕搭金交叉綁帶與橄欖綠結。背景為飄雪歐風聖誕夜廣場，巨型聖誕樹掛暖燈彩球、樹下堆禮盒，兩側亮燈建築飾花環與頭頂燈串，柔和夜景光影。",
+      "source": "https://chatgpt.com/backend-anon/share/6b38aecd-1f34-83ec-b2fe-0ad8d83e1b6d/file/file_00000000a72091faa40a8c7ca608be28",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "c2e82a6e1d52dd5bf7c64e0b5455c2d695cb5791d7b3aee183ddb75103f760b8",
+      "bytes": 2855446,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:02:28.755795+00:00",
+      "status": "duplicate_skipped",
+      "duplicateOf": "images/Dress4/深V服裝2-39.png"
+    },
+    {
+      "index": 2,
+      "fileId": "file_0000000078a8921193837cfaa72630d2",
+      "messageId": "424e46d2-62e7-4d9e-a778-50466c2cd0cf",
+      "promptMessageId": "c7d5d61c-2070-4355-8b4a-5f9d57429017",
+      "prompt": "全部女子都要的合圖",
+      "source": "https://chatgpt.com/backend-anon/share/6b38aecd-1f34-83ec-b2fe-0ad8d83e1b6d/file/file_0000000078a8921193837cfaa72630d2",
+      "declaredWidth": 941,
+      "declaredHeight": 1672,
+      "sha256": "d07800946ac6376ebf4322e7f96161fe8738865ec6dd2acb292e1e628578084c",
+      "bytes": 3371540,
+      "mimeType": "image/png",
+      "retrievedAt": "2027-01-02T08:02:27.915843+00:00",
+      "status": "imported",
+      "image": "images/Dress3/水墨解構-66.png",
+      "addedAt": "2027-01-02T08:02:28.772977+00:00",
+      "addedOrder": 66,
+      "promptFile": "images/Dress3/水墨解構-66.md"
+    }
+  ]
+}
